@@ -1,0 +1,21 @@
+{
+ "family": "olmo2_7b",
+ "post": "final",
+ "layer": 22,
+ "discovery_file": "results_phase1/budget/olmo2_7b__final__base__discovery.pt",
+ "n_passages": 204,
+ "n_generic_prompts": 408,
+ "cut_points": [
+  0.5,
+  1.0
+ ],
+ "norm_v": 9.586647987365723,
+ "norm_v_g_raw": 5.256790637969971,
+ "cos_v_vg": 0.25803688168525696,
+ "cos_null_q99": 0.03972509130835533,
+ "cos_null_mean": 0.012811968103051186,
+ "mu_g_along_v": 1.8038890361785889,
+ "mu_g_norm": 5.486848831176758,
+ "seconds": 340.78029584884644,
+ "gpu": "NVIDIA RTX 6000 Ada Generation"
+}

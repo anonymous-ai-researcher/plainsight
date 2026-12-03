@@ -1,0 +1,12 @@
+{
+ "family": "gemma2_9b",
+ "n_instances": 24,
+ "tol": 0.001,
+ "reference": "split3",
+ "split_vs_single": {
+  "seq_logp": 0.0,
+  "first_token_logp": 0.0,
+  "lens_logN1": 0.0
+ },
+ "ok": true
+}

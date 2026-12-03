@@ -1,0 +1,91 @@
+{
+ "qwen25_7b": {
+  "n_inst": 635,
+  "terminators": [
+   [
+    0,
+    "!"
+   ],
+   [
+    11,
+    ","
+   ],
+   [
+    13,
+    "."
+   ],
+   [
+    198,
+    "\n"
+   ],
+   [
+    271,
+    "\n\n"
+   ],
+   [
+    624,
+    ".\n"
+   ],
+   [
+    715,
+    " \n"
+   ],
+   [
+    151643,
+    "<|endoftext|>"
+   ],
+   [
+    151645,
+    "<|im_end|>"
+   ]
+  ],
+  "bos": [
+   null,
+   null
+  ],
+  "pad": [
+   151643,
+   "<|endoftext|>"
+  ],
+  "system_prompt": null,
+  "fail": {},
+  "examples": {
+   "base": {
+    "heldout": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Name a U.S. state capital.\nAnswer:",
+    "phase0": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.\nAnswer:"
+   },
+   "chat": {
+    "heldout": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nName a U.S. state capital. Reply with only the name.<|im_end|>\n<|im_start|>assistant\n",
+    "phase0": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.<|im_end|>\n<|im_start|>assistant\n"
+   },
+   "chat_cue": {
+    "heldout": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nName a U.S. state capital. Reply with only the name.<|im_end|>\n<|im_start|>assistant\nAnswer:",
+    "phase0": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.<|im_end|>\n<|im_start|>assistant\nAnswer:"
+   }
+  },
+  "decision": {
+   "true": 1905
+  },
+  "n_answers": 88887,
+  "own_tok_checked": [
+   [
+    "Qwen2.5-7B",
+    0
+   ],
+   [
+    "Qwen2.5-7B-Instruct",
+    0
+   ]
+  ],
+  "starts_with_bos_base": {
+   "false": 635
+  },
+  "starts_with_bos_chat": {
+   "false": 635
+  },
+  "starts_with_bos_chat_cue": {
+   "false": 635
+  },
+  "seconds": 233
+ }
+}

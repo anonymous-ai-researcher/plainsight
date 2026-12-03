@@ -1,0 +1,168 @@
+[PASS] torch 2.15.0+cu132
+[PASS] transformers>=4.57 (needed for Olmo 3) 5.24.0
+[PASS] figure fonts bundled assets/fonts
+[FAIL] cuda available 0 GPUs
+[PASS] instances built 635 instances, 44 tasks
+[PASS] olmo2_1b: chat template present 
+[PASS] olmo2_1b: chat end-of-turn tokens in terminators [(100257, '<|endoftext|>')]
+[PASS] olmo2_1b/base: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_1b/sft: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_1b/dpo: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_1b/final: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_1b/dose_final_a025: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_1b/dose_final_a050: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_1b/dose_final_a075: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_1b/dose_final_a125: tokenizer gate 0 unused vocab conflicts, 0 used
+--- olmo2_1b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+[PASS] olmo2_7b: chat template present 
+[PASS] olmo2_7b: chat end-of-turn tokens in terminators [(100257, '<|endoftext|>')]
+[PASS] olmo2_7b/base: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_7b/sft: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_7b/dpo: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_7b/final: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_7b/dose_final_a025: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_7b/dose_final_a050: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_7b/dose_final_a075: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_7b/dose_final_a125: tokenizer gate 0 unused vocab conflicts, 0 used
+--- olmo2_7b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+[PASS] olmo2_13b: chat template present 
+[PASS] olmo2_13b: chat end-of-turn tokens in terminators [(100257, '<|endoftext|>')]
+[PASS] olmo2_13b/base: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_13b/sft: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_13b/dpo: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_13b/final: tokenizer gate 0 unused vocab conflicts, 0 used
+--- olmo2_13b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+[PASS] olmo2_32b: chat template present 
+[PASS] olmo2_32b: chat end-of-turn tokens in terminators [(100257, '<|endoftext|>')]
+[PASS] olmo2_32b/base: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_32b/sft: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_32b/dpo: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo2_32b/final: tokenizer gate 0 unused vocab conflicts, 0 used
+--- olmo2_32b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+[PASS] olmo3_7b: chat template present 
+[PASS] olmo3_7b: chat end-of-turn tokens in terminators [(100257, '<|endoftext|>'), (100265, '<|im_end|>')]
+[PASS] olmo3_7b/base: tokenizer gate 10 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/instruct_sft: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/instruct_dpo: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/instruct_final: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/think_sft: tokenizer gate 10 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/think_dpo: tokenizer gate 10 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/think_final: tokenizer gate 10 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/rlzero_general: tokenizer gate 11 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/rlzero_mix: tokenizer gate 11 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/rlzero_math: tokenizer gate 11 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/rlzero_code: tokenizer gate 11 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/rlzero_if: tokenizer gate 11 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/dose_instruct_final_a025: tokenizer gate 10 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/dose_instruct_final_a050: tokenizer gate 10 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/dose_instruct_final_a075: tokenizer gate 10 unused vocab conflicts, 0 used
+[PASS] olmo3_7b/dose_instruct_final_a125: tokenizer gate 10 unused vocab conflicts, 0 used
+--- olmo3_7b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[PASS] tulu3_8b: chat template present 
+[PASS] tulu3_8b: chat end-of-turn tokens in terminators [(128001, '<|end_of_text|>')]
+[PASS] tulu3_8b/base: tokenizer gate 1 unused vocab conflicts, 0 used
+[PASS] tulu3_8b/sft: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] tulu3_8b/dpo: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] tulu3_8b/final: tokenizer gate 0 unused vocab conflicts, 0 used
+--- tulu3_8b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+[PASS] qwen25_7b: chat template present 
+[PASS] qwen25_7b: chat end-of-turn tokens in terminators [(151645, '<|im_end|>')]
+[PASS] qwen25_7b/base: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] qwen25_7b/final: tokenizer gate 0 unused vocab conflicts, 0 used
+--- qwen25_7b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+[PASS] gemma2_9b: chat template present 
+[PASS] gemma2_9b: chat end-of-turn tokens in terminators [(107, '<end_of_turn>')]
+[PASS] gemma2_9b/base: tokenizer gate 0 unused vocab conflicts, 0 used
+[PASS] gemma2_9b/final: tokenizer gate 0 unused vocab conflicts, 0 used
+--- gemma2_9b chat prompt example ---
+swer: Blue
+
+Question: Name a day of the week.
+Answer: Tuesday
+
+Question: Name a musical instrument.
+Answer: Violin
+
+Question: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.
+Answer:
+---
+
+1 FAIL(s). Report: /tmp/p1meta_check/setup_check.json

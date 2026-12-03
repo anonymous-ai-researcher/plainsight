@@ -1,0 +1,16 @@
+torch>=2.3
+transformers>=4.57
+accelerate>=0.33
+huggingface_hub>=0.24
+tokenizers>=0.19
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+pyyaml>=6.0
+matplotlib>=3.8
+pillow>=10.0
+pytest>=8.0
+# figure, table, and contents checks (reproduce/) and the figure tests
+pymupdf>=1.24
+# optional: the H2a answer-set resolver and its tests (simplified to traditional Chinese)
+opencc-python-reimplemented>=0.1.7

@@ -1,0 +1,61 @@
+{
+ "family": "qwen25_7b",
+ "base": "Qwen/Qwen2.5-7B@d149729398750b98c0af14eb82c78cfe92750796",
+ "base_commit": "unavailable: Cannot reach https://huggingface.co/api/models/Qwen/Qwen2.5-7B/revision/d149729398750b98c0af14eb82c78cfe92750796: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+ "n_layers": 28,
+ "posts": {
+  "final": {
+   "name": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+   "commit": "unavailable: Cannot reach https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct/revision/a09a35458c702b33eeacc393d103063234e8bc28: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+   "tensors": {
+    "model.embed_tokens.weight": {
+     "rel": 0.01722417026758194,
+     "cos_med": 0.9998606443405151,
+     "cos_w": 0.9998599886894226,
+     "zero_rows_base": 2360
+    },
+    "lm_head.weight": {
+     "rel": 0.03947345167398453,
+     "cos_med": 0.9995200037956238,
+     "cos_w": 0.9992580413818359,
+     "zero_rows_base": 0
+    },
+    "model.norm.weight": {
+     "rel": 0.0,
+     "cos_med": 1.000002384185791
+    },
+    "model.layers.0.self_attn.q_proj.weight": {
+     "rel": 0.012403449974954128,
+     "cos_med": 0.9999117255210876,
+     "cos_w": 0.9999241232872009,
+     "zero_rows_base": 0
+    },
+    "model.layers.0.mlp.down_proj.weight": {
+     "rel": 0.018256042152643204,
+     "cos_med": 0.9998382329940796,
+     "cos_w": 0.999835729598999,
+     "zero_rows_base": 0
+    },
+    "model.layers.14.self_attn.o_proj.weight": {
+     "rel": 0.017274588346481323,
+     "cos_med": 0.9998457431793213,
+     "cos_w": 0.999851644039154,
+     "zero_rows_base": 0
+    },
+    "model.layers.14.mlp.up_proj.weight": {
+     "rel": 0.01753297634422779,
+     "cos_med": 0.9998436570167542,
+     "cos_w": 0.9998472929000854,
+     "zero_rows_base": 0
+    },
+    "model.layers.27.mlp.down_proj.weight": {
+     "rel": 0.01607658341526985,
+     "cos_med": 0.9998713731765747,
+     "cos_w": 0.9998738765716553,
+     "zero_rows_base": 0
+    }
+   }
+  }
+ },
+ "base_branches": "unavailable: Cannot reach https://huggingface.co/api/models/Qwen/Qwen2.5-7B/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable."
+}

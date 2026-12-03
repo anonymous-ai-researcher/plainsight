@@ -1,0 +1,21 @@
+{
+ "family": "qwen25_7b",
+ "post": "final",
+ "layer": 22,
+ "discovery_file": "results_phase1/budget/qwen25_7b__final__base__discovery.pt",
+ "n_passages": 204,
+ "n_generic_prompts": 408,
+ "cut_points": [
+  0.5,
+  1.0
+ ],
+ "norm_v": 44.09440231323242,
+ "norm_v_g_raw": 17.992679595947266,
+ "cos_v_vg": 0.5289537906646729,
+ "cos_null_q99": 0.04251374676823616,
+ "cos_null_mean": 0.013079036958515644,
+ "mu_g_along_v": 9.488889694213867,
+ "mu_g_norm": 18.770050048828125,
+ "seconds": 328.50862097740173,
+ "gpu": "NVIDIA RTX 6000 Ada Generation"
+}

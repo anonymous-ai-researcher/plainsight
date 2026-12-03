@@ -1,0 +1,220 @@
+{
+ "olmo2_32b": {
+  "n_inst": 635,
+  "terminators": [
+   [
+    0,
+    "!"
+   ],
+   [
+    11,
+    ","
+   ],
+   [
+    13,
+    "."
+   ],
+   [
+    198,
+    "\n"
+   ],
+   [
+    271,
+    "\n\n"
+   ],
+   [
+    627,
+    ".\n"
+   ],
+   [
+    720,
+    " \n"
+   ],
+   [
+    100257,
+    "<|endoftext|>"
+   ]
+  ],
+  "bos": [
+   100257,
+   "<|endoftext|>"
+  ],
+  "pad": [
+   100277,
+   "<|pad|>"
+  ],
+  "system_prompt": null,
+  "fail": {},
+  "examples": {
+   "base": {
+    "heldout": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Name a U.S. state capital.\nAnswer:",
+    "phase0": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.\nAnswer:"
+   },
+   "chat": {
+    "heldout": "<|user|>\nName a U.S. state capital. Reply with only the name.\n<|assistant|>\n",
+    "phase0": "<|user|>\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.\n<|assistant|>\n"
+   },
+   "chat_cue": {
+    "heldout": "<|user|>\nName a U.S. state capital. Reply with only the name.\n<|assistant|>\nAnswer:",
+    "phase0": "<|user|>\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.\n<|assistant|>\nAnswer:"
+   }
+  },
+  "decision": {
+   "true": 1905
+  },
+  "n_answers": 88887,
+  "own_tok_checked": [
+   [
+    "OLMo-2-0325-32B",
+    0
+   ],
+   [
+    "OLMo-2-0325-32B-DPO",
+    0
+   ],
+   [
+    "OLMo-2-0325-32B-Instruct",
+    0
+   ]
+  ],
+  "starts_with_bos_base": {
+   "false": 635
+  },
+  "starts_with_bos_chat": {
+   "false": 635
+  },
+  "starts_with_bos_chat_cue": {
+   "false": 635
+  },
+  "seconds": 209
+ },
+ "olmo3_7b": {
+  "n_inst": 635,
+  "terminators": [
+   [
+    0,
+    "!"
+   ],
+   [
+    11,
+    ","
+   ],
+   [
+    13,
+    "."
+   ],
+   [
+    198,
+    "\n"
+   ],
+   [
+    271,
+    "\n\n"
+   ],
+   [
+    627,
+    ".\n"
+   ],
+   [
+    720,
+    " \n"
+   ],
+   [
+    100257,
+    "<|endoftext|>"
+   ],
+   [
+    100265,
+    "<|im_end|>"
+   ]
+  ],
+  "bos": [
+   100257,
+   "<|endoftext|>"
+  ],
+  "pad": [
+   100277,
+   "<|pad|>"
+  ],
+  "system_prompt": "You are a helpful function-calling AI assistant. You do not currently have access to any functions.",
+  "fail": {},
+  "examples": {
+   "base": {
+    "heldout": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Name a U.S. state capital.\nAnswer:",
+    "phase0": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.\nAnswer:"
+   },
+   "chat": {
+    "heldout": "<|im_start|>system\nYou are a helpful function-calling AI assistant. You do not currently have access to any functions.<|im_end|>\n<|im_start|>user\nName a U.S. state capital. Reply with only the name.<|im_end|>\n<|im_start|>assistant\n",
+    "phase0": "<|im_start|>system\nYou are a helpful function-calling AI assistant. You do not currently have access to any functions.<|im_end|>\n<|im_start|>user\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.<|im_end|>\n<|im_start|>assistant\n"
+   },
+   "chat_cue": {
+    "heldout": "<|im_start|>system\nYou are a helpful function-calling AI assistant. You do not currently have access to any functions.<|im_end|>\n<|im_start|>user\nName a U.S. state capital. Reply with only the name.<|im_end|>\n<|im_start|>assistant\nAnswer:",
+    "phase0": "<|im_start|>system\nYou are a helpful function-calling AI assistant. You do not currently have access to any functions.<|im_end|>\n<|im_start|>user\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.<|im_end|>\n<|im_start|>assistant\nAnswer:"
+   }
+  },
+  "decision": {
+   "true": 1905
+  },
+  "n_answers": 88887,
+  "own_tok_checked": [
+   [
+    "Olmo-3-1025-7B",
+    0
+   ],
+   [
+    "Olmo-3-7B-Instruct-SFT",
+    0
+   ],
+   [
+    "Olmo-3-7B-Instruct-DPO",
+    0
+   ],
+   [
+    "Olmo-3-7B-Instruct",
+    0
+   ],
+   [
+    "Olmo-3-7B-Think-SFT",
+    0
+   ],
+   [
+    "Olmo-3-7B-Think-DPO",
+    0
+   ],
+   [
+    "Olmo-3-7B-Think",
+    0
+   ],
+   [
+    "Olmo-3-7B-RL-Zero-General",
+    0
+   ],
+   [
+    "Olmo-3-7B-RL-Zero-Mix",
+    0
+   ],
+   [
+    "Olmo-3-7B-RL-Zero-Math",
+    0
+   ],
+   [
+    "Olmo-3-7B-RL-Zero-Code",
+    0
+   ],
+   [
+    "Olmo-3-7B-RL-Zero-IF",
+    0
+   ]
+  ],
+  "starts_with_bos_base": {
+   "false": 635
+  },
+  "starts_with_bos_chat": {
+   "false": 635
+  },
+  "starts_with_bos_chat_cue": {
+   "false": 635
+  },
+  "seconds": 147
+ }
+}

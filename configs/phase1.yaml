@@ -1,0 +1,226 @@
+# Phase 1 configuration (design doc Section 11: decomposition for all models and stages, plus the dose response).
+# Registered 2026-11-25, before any phase-1 task was scored:
+#   A4  patching adds a cross-task donor control (variant cross_task); C3 under A4 = recovery >= 50%, valid-mass loss
+#       <= 2 points, and beats the random-direction and cross-task controls (Holm across layers, p < 0.01).
+#       The same-task shuffle is kept and reported as a test of wording specificity.
+#   A5  shares of the gap, and C2, are evaluated only where the 95% CI of G excludes zero.
+#   Both apply to the new held-out tasks only (tasks.knowledge_heldout; split = "heldout" in every output row).
+# Revisions: every repository is pinned to a commit by scripts/fetch_meta.py before any GPU run (see README).
+seed: 13
+dtype: bfloat16
+results_dir: results_phase1
+system_prompt: null
+
+lineage:
+  required: true          # scoring and patching refuse to run until check_lineage.py shows every post descends from base
+  min_cos: 0.5            # median (over checked weight matrices) of the median row cosine; descendants ~0.9+, unrelated ~0
+
+families:
+  olmo2_1b:
+    tokenizer: allenai/OLMo-2-0425-1B-Instruct
+    base: allenai/OLMo-2-0425-1B@f83cd641d4f00954eb25c781e0ac360debb3239e   # = stage2-ingredient3 final (A3)
+    post:
+      sft: allenai/OLMo-2-0425-1B-SFT
+      dpo: allenai/OLMo-2-0425-1B-DPO
+      final: allenai/OLMo-2-0425-1B-Instruct
+    main_post: final
+    lines: {instruct: [sft, dpo, final]}
+    gpus: 1
+
+  olmo2_7b:
+    tokenizer: allenai/OLMo-2-1124-7B-Instruct
+    base: allenai/OLMo-2-1124-7B
+    post:
+      sft: allenai/OLMo-2-1124-7B-SFT
+      dpo: allenai/OLMo-2-1124-7B-DPO
+      final: allenai/OLMo-2-1124-7B-Instruct
+    main_post: final
+    lines: {instruct: [sft, dpo, final]}
+    gpus: 1
+
+  olmo2_13b:
+    tokenizer: allenai/OLMo-2-1124-13B-Instruct
+    base: allenai/OLMo-2-1124-13B
+    post:
+      sft: allenai/OLMo-2-1124-13B-SFT
+      dpo: allenai/OLMo-2-1124-13B-DPO
+      final: allenai/OLMo-2-1124-13B-Instruct
+    main_post: final
+    lines: {instruct: [sft, dpo, final]}
+    gpus: 2                # ~27 GB in bf16: 2 x A4500 (srvA) or 1 x A6000 (srvB)
+
+  olmo2_32b:
+    tokenizer: allenai/OLMo-2-0325-32B-Instruct
+    base: allenai/OLMo-2-0325-32B
+    post:
+      sft: allenai/OLMo-2-0325-32B-SFT
+      dpo: allenai/OLMo-2-0325-32B-DPO
+      final: allenai/OLMo-2-0325-32B-Instruct
+    main_post: final
+    lines: {instruct: [sft, dpo, final]}
+    gpus: 4                # ~64 GB in bf16: 4 x A4500 (srvA) or 2 x A6000 (srvB)
+    purge_after_scoring: false  # cache is on the network share (8.15), so the 32B weights are kept for reruns
+
+  olmo3_7b:
+    tokenizer: allenai/Olmo-3-7B-Instruct
+    base: allenai/Olmo-3-1025-7B
+    post:
+      instruct_sft: allenai/Olmo-3-7B-Instruct-SFT
+      instruct_dpo: allenai/Olmo-3-7B-Instruct-DPO
+      instruct_final: allenai/Olmo-3-7B-Instruct
+      think_sft: allenai/Olmo-3-7B-Think-SFT
+      think_dpo: allenai/Olmo-3-7B-Think-DPO
+      think_final: allenai/Olmo-3-7B-Think
+      rlzero_general: allenai/Olmo-3-7B-RL-Zero-General
+      rlzero_mix: allenai/Olmo-3-7B-RL-Zero-Mix
+      rlzero_math: allenai/Olmo-3-7B-RL-Zero-Math
+      rlzero_code: allenai/Olmo-3-7B-RL-Zero-Code
+      rlzero_if: allenai/Olmo-3-7B-RL-Zero-IF
+    main_post: instruct_final
+    rlzero_post: rlzero_general
+    lines:
+      instruct: [instruct_sft, instruct_dpo, instruct_final]
+      think: [think_sft, think_dpo, think_final]
+      rlzero_general: [rlzero_general]
+      rlzero_mix: [rlzero_mix]
+      rlzero_math: [rlzero_math]
+      rlzero_code: [rlzero_code]
+      rlzero_if: [rlzero_if]
+    # Same explicit system prompt as phase 0 (the Instruct default without the <functions> tags, whose ids mean
+    # different strings in other checkpoints of this family). Think checkpoints are scored in this format too, so
+    # that within the family only the weights differ.
+    system_prompt: "You are a helpful function-calling AI assistant. You do not currently have access to any functions."
+    gpus: 1
+
+  tulu3_8b:
+    tokenizer: allenai/Llama-3.1-Tulu-3-8B
+    base: meta-llama/Llama-3.1-8B            # gated repository: request access on Hugging Face first
+    post:
+      sft: allenai/Llama-3.1-Tulu-3-8B-SFT
+      dpo: allenai/Llama-3.1-Tulu-3-8B-DPO
+      final: allenai/Llama-3.1-Tulu-3-8B
+    main_post: final
+    lines: {tulu: [sft, dpo, final]}
+    pad: eos               # the Tulu tokenizer's pad token lies beyond Llama 3.1's embedding rows; padding is masked
+    gpus: 1
+
+  qwen25_7b:
+    tokenizer: Qwen/Qwen2.5-7B-Instruct
+    base: Qwen/Qwen2.5-7B
+    post:
+      final: Qwen/Qwen2.5-7B-Instruct
+    main_post: final
+    lines: {instruct: [final]}
+    gpus: 1
+
+  gemma2_9b:
+    tokenizer: google/gemma-2-9b-it
+    base: google/gemma-2-9b                  # gated repository: request access on Hugging Face first
+    post:
+      final: google/gemma-2-9b-it
+    main_post: final
+    lines: {instruct: [final]}
+    attn_implementation: eager   # Gemma 2 attention-logit soft-capping is not applied by the sdpa kernel
+    system_prompt: null          # the Gemma chat template rejects system messages
+    gpus: 2                      # ~18.5 GB in bf16: does not leave room for activations on one 20 GB card
+
+# Dose response (design doc 3.5): weights base + alpha * (post - base); alpha 0 and 1 are the checkpoints themselves.
+# Interpolation happens on the CPU and needs RAM for two copies of the model (about 30 GB for a 7B pair).
+dose:
+  olmo2_1b: {post: final, alphas: [0, 0.25, 0.5, 0.75, 1.0, 1.25]}
+  olmo2_7b: {post: final, alphas: [0, 0.25, 0.5, 0.75, 1.0, 1.25]}
+  olmo3_7b: {post: instruct_final, alphas: [0, 0.25, 0.5, 0.75, 1.0, 1.25]}
+
+contexts: [base, chat, chat_cue]
+
+tasks:
+  jang: true
+  rng: true
+  samanta: true
+  samanta_n_prefixes: 20
+  samanta_tasks: null
+  knowledge: true
+  knowledge_tasks: null
+  knowledge_heldout: true       # 8 new tier-2 categories x 20 templates (split = heldout)
+  knowledge_heldout_tasks: null
+  single_answer: true           # tier 0 negative control, 8 questions x 4 templates
+
+scoring:
+  max_tokens: 16384
+  max_batch: 256
+  lens: true
+  lens_max_batch: 32
+  temperatures: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0]
+
+patching:
+  contexts: [base, chat]
+  splits: [heldout]             # A4 is evaluated on the held-out tasks only
+  tiers: [2]
+  instances_per_task: 20        # all 20 templates of each held-out category
+  variants: [last, all, shuffle, cross_task, random]
+  posts: main                   # "main" = each family's main_post; or a list of keys
+  families: [olmo2_1b, olmo2_7b, olmo3_7b, tulu3_8b, qwen25_7b]   # pairs that fit on 2 x 20 GB
+  max_tokens: 8192
+  max_batch: 16
+
+analysis:
+  aligned_contexts: [chat, chat_cue]
+  n_boot: 10000
+  n_perm: 10000
+  ci: 0.95
+
+preregistered:
+  c1_gap_positive: "95% CI of mean G (main post vs base, chat vs base context) excludes 0"
+  c1_rlzero_smaller: "paired mean G(instruct_final) - G(rlzero_general) > 0 with 95% CI excluding 0 (olmo3_7b)"
+  c2_ci_width_max_fraction: 0.25
+  c3_alpha: 0.01
+  min_gap_for_recovery: 0.10
+  valid_mass_tolerance: 0.02
+# Phase 2, amendment A6 (registered 2026-11-27, before any budget run): bounded-budget patching at the decision
+# position, completion format, final checkpoints of the five patched families. Every choice (difference subspaces,
+# component ranking, minimal set, entropy neurons) is made on the phase-0 tier-2 tasks (discovery); every judgement
+# is on the held-out tier-2 tasks. Criterion: recovery >= 0.5, valid-mass change >= -valid_mass_tolerance, and
+# one-sided sign-flip tests (n_perm flips) against the same-budget random control (mean of n_random draws) and the
+# other-task donor, Holm-corrected over all cells of a screen, p < c3_alpha. Budget limits: k <= 16, m <= 32.
+# See preregistration/PREREG_A6.md.
+budget:
+  families: [olmo2_1b, olmo2_7b, olmo3_7b, tulu3_8b, qwen25_7b]
+  single_gpu_families: [olmo2_1b]
+  contexts: [base]
+  discovery_splits: [phase0]
+  heldout_splits: [heldout]
+  tiers: [2]
+  instances_per_task: 20
+  ks: [1, 2, 4, 8, 16]
+  ms: [1, 2, 4, 8, 16, 32]
+  n_random: 10
+  n_entropy: 10
+  entropy_var_quantile: 0.1
+  n_perm: 1000000
+  max_tokens: 8192
+  max_batch: 16
+# Phase 2b, H2a (registered 2026-11-27, before any H2a run; design doc 07, preregistration/PREREG_H2.md): conjugate prompts.
+# Tier-1 and tier-2 tasks in Spanish, French, and Chinese (src/p0/conjugate.py, entity names in
+# data/h2/conjugate_entities.json), base and main post-trained checkpoints of the five families, every context.
+# Per family, language L, and tier: dG = G_L - G_en per instance (English instance with the same task and template),
+# one-sided sign-flip test of mean dG < 0 (n_perm flips), Holm over the languages x tiers of the family in the primary
+# context, p < alpha; evaluable only if the post-trained model's mean valid mass in L is at least min_vm_ratio times its
+# English valid mass. chat_cue is the robustness context; chat is reported.
+h2a:
+  families: [olmo2_1b, olmo2_7b, olmo3_7b, tulu3_8b, qwen25_7b]
+  langs: [es, fr, zh]
+  tiers: [1, 2]
+  primary_context: base
+  robustness_context: chat_cue
+  n_perm: 1000000
+  alpha: 0.01
+  min_vm_ratio: 0.5
+# Phase 2b, H2b and H2c (registered 2026-11-28, before any H2b or H2c run; preregistration/PREREG_H2.md): assistant-mode
+# direction and prefix invariance, main checkpoints of the five families, on srvB (RTX A6000, one GPU per family).
+h2:
+  families: [olmo2_1b, olmo2_7b, olmo3_7b, tulu3_8b, qwen25_7b]
+  n_random: 10
+  n_perm: 1000000
+  n_perm_probe: 1000
+  alpha: 0.01
+  probe_ratio: 0.8

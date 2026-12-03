@@ -1,0 +1,58 @@
+{
+ "family": "gemma2_9b",
+ "base": "google/gemma-2-9b@33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+ "base_commit": "unavailable: Cannot reach https://huggingface.co/api/models/google/gemma-2-9b/revision/33c193028431c2fde6c6e51f29e6f17b60cbfac6: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+ "n_layers": 42,
+ "posts": {
+  "final": {
+   "name": "google/gemma-2-9b-it@11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "commit": "unavailable: Cannot reach https://huggingface.co/api/models/google/gemma-2-9b-it/revision/11c9b309abf73637e4b6f9a3fa1e92e615547819: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+   "tensors": {
+    "model.embed_tokens.weight": {
+     "rel": 0.10643420368432999,
+     "cos_med": 0.9947662949562073,
+     "cos_w": 0.9943158626556396,
+     "zero_rows_base": 0
+    },
+    "lm_head.weight": {
+     "missing": true
+    },
+    "model.norm.weight": {
+     "rel": 0.02383926697075367,
+     "cos_med": 0.999963104724884
+    },
+    "model.layers.0.self_attn.q_proj.weight": {
+     "rel": 0.2618377208709717,
+     "cos_med": 0.9671182036399841,
+     "cos_w": 0.9664462208747864,
+     "zero_rows_base": 0
+    },
+    "model.layers.0.mlp.down_proj.weight": {
+     "rel": 0.3252926766872406,
+     "cos_med": 0.9469085931777954,
+     "cos_w": 0.9494369029998779,
+     "zero_rows_base": 0
+    },
+    "model.layers.21.self_attn.o_proj.weight": {
+     "rel": 0.13703975081443787,
+     "cos_med": 0.9913170337677002,
+     "cos_w": 0.9909037947654724,
+     "zero_rows_base": 0
+    },
+    "model.layers.21.mlp.up_proj.weight": {
+     "rel": 0.22334244847297668,
+     "cos_med": 0.9752470254898071,
+     "cos_w": 0.9764489531517029,
+     "zero_rows_base": 0
+    },
+    "model.layers.41.mlp.down_proj.weight": {
+     "rel": 0.1865481585264206,
+     "cos_med": 0.9841322898864746,
+     "cos_w": 0.9843491911888123,
+     "zero_rows_base": 0
+    }
+   }
+  }
+ },
+ "base_branches": "unavailable: Cannot reach https://huggingface.co/api/models/google/gemma-2-9b/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable."
+}

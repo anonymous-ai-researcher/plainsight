@@ -1,0 +1,295 @@
+{
+ "cache": "/path/to/hf_cache/hub",
+ "families": [
+  "gemma2_9b"
+ ],
+ "n_files": 26,
+ "bytes": 55494052058,
+ "seconds": 1049,
+ "verified_sha256": true,
+ "n_failed": 0,
+ "files": [
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "config.json",
+   "size": 857,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.3
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "generation_config.json",
+   "size": 173,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.3
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "special_tokens_map.json",
+   "size": 636,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.3
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "tokenizer.json",
+   "size": 17525357,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 1.3
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "tokenizer.model",
+   "size": 4241003,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.9
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "tokenizer_config.json",
+   "size": 46996,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.3
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "model-00001-of-00004.safetensors",
+   "size": 4903351912,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 222.5
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "model-00002-of-00004.safetensors",
+   "size": 4947570872,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 225.6
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "model-00003-of-00004.safetensors",
+   "size": 4962221464,
+   "attempts": [],
+   "status": "ok",
+   "seconds": 3.8
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "model-00004-of-00004.safetensors",
+   "size": 3670322200,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 109.0
+  },
+  {
+   "repo": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "file": "model.safetensors.index.json",
+   "size": 39072,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.4
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "config.json",
+   "size": 856,
+   "attempts": [],
+   "status": "ok",
+   "seconds": 0.1
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "generation_config.json",
+   "size": 173,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.6
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "special_tokens_map.json",
+   "size": 636,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.6
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "tokenizer.json",
+   "size": 17525357,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 1.8
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "tokenizer.model",
+   "size": 4241003,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 1.3
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "tokenizer_config.json",
+   "size": 46379,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.6
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00001-of-00008.safetensors",
+   "size": 4844480456,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 210.1
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00002-of-00008.safetensors",
+   "size": 4962213464,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 214.8
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00003-of-00008.safetensors",
+   "size": 4962271312,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 217.5
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00004-of-00008.safetensors",
+   "size": 4932853744,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 208.8
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00005-of-00008.safetensors",
+   "size": 4962213528,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 204.2
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00006-of-00008.safetensors",
+   "size": 4962213528,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 210.7
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00007-of-00008.safetensors",
+   "size": 4962271328,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 181.6
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model-00008-of-00008.safetensors",
+   "size": 2378360680,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 78.1
+  },
+  {
+   "repo": "google/gemma-2-9b",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "file": "model.safetensors.index.json",
+   "size": 39072,
+   "attempts": [
+    "ok"
+   ],
+   "status": "ok",
+   "seconds": 0.5
+  }
+ ]
+}

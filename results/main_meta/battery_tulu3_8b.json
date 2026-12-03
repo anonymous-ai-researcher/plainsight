@@ -1,0 +1,95 @@
+{
+ "tulu3_8b": {
+  "n_inst": 635,
+  "terminators": [
+   [
+    0,
+    "!"
+   ],
+   [
+    11,
+    ","
+   ],
+   [
+    13,
+    "."
+   ],
+   [
+    198,
+    "\n"
+   ],
+   [
+    271,
+    "\n\n"
+   ],
+   [
+    627,
+    ".\n"
+   ],
+   [
+    720,
+    " \n"
+   ],
+   [
+    128001,
+    "<|end_of_text|>"
+   ]
+  ],
+  "bos": [
+   128000,
+   "<|begin_of_text|>"
+  ],
+  "pad": [
+   128001,
+   "<|end_of_text|>"
+  ],
+  "system_prompt": null,
+  "fail": {},
+  "examples": {
+   "base": {
+    "heldout": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Name a U.S. state capital.\nAnswer:",
+    "phase0": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.\nAnswer:"
+   },
+   "chat": {
+    "heldout": "<|user|>\nName a U.S. state capital. Reply with only the name.\n<|assistant|>\n",
+    "phase0": "<|user|>\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.\n<|assistant|>\n"
+   },
+   "chat_cue": {
+    "heldout": "<|user|>\nName a U.S. state capital. Reply with only the name.\n<|assistant|>\nAnswer:",
+    "phase0": "<|user|>\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.\n<|assistant|>\nAnswer:"
+   }
+  },
+  "decision": {
+   "true": 1905
+  },
+  "n_answers": 88887,
+  "own_tok_checked": [
+   [
+    "Llama-3.1-8B",
+    0
+   ],
+   [
+    "Llama-3.1-Tulu-3-8B-SFT",
+    0
+   ],
+   [
+    "Llama-3.1-Tulu-3-8B-DPO",
+    0
+   ],
+   [
+    "Llama-3.1-Tulu-3-8B",
+    0
+   ]
+  ],
+  "starts_with_bos_base": {
+   "true": 635
+  },
+  "starts_with_bos_chat": {
+   "false": 635
+  },
+  "starts_with_bos_chat_cue": {
+   "false": 635
+  },
+  "seconds": 187
+ }
+}

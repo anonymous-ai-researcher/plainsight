@@ -1,0 +1,95 @@
+{
+ "olmo2_1b": {
+  "n_inst": 635,
+  "terminators": [
+   [
+    0,
+    "!"
+   ],
+   [
+    11,
+    ","
+   ],
+   [
+    13,
+    "."
+   ],
+   [
+    198,
+    "\n"
+   ],
+   [
+    271,
+    "\n\n"
+   ],
+   [
+    627,
+    ".\n"
+   ],
+   [
+    720,
+    " \n"
+   ],
+   [
+    100257,
+    "<|endoftext|>"
+   ]
+  ],
+  "bos": [
+   100257,
+   "<|endoftext|>"
+  ],
+  "pad": [
+   100277,
+   "<|pad|>"
+  ],
+  "system_prompt": null,
+  "fail": {},
+  "examples": {
+   "base": {
+    "heldout": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Name a U.S. state capital.\nAnswer:",
+    "phase0": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.\nAnswer:"
+   },
+   "chat": {
+    "heldout": "<|endoftext|><|user|>\nName a U.S. state capital. Reply with only the name.\n<|assistant|>\n",
+    "phase0": "<|endoftext|><|user|>\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.\n<|assistant|>\n"
+   },
+   "chat_cue": {
+    "heldout": "<|endoftext|><|user|>\nName a U.S. state capital. Reply with only the name.\n<|assistant|>\nAnswer:",
+    "phase0": "<|endoftext|><|user|>\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.\n<|assistant|>\nAnswer:"
+   }
+  },
+  "decision": {
+   "true": 1905
+  },
+  "n_answers": 88887,
+  "own_tok_checked": [
+   [
+    "OLMo-2-0425-1B",
+    0
+   ],
+   [
+    "OLMo-2-0425-1B-SFT",
+    0
+   ],
+   [
+    "OLMo-2-0425-1B-DPO",
+    0
+   ],
+   [
+    "OLMo-2-0425-1B-Instruct",
+    0
+   ]
+  ],
+  "starts_with_bos_base": {
+   "false": 635
+  },
+  "starts_with_bos_chat": {
+   "true": 635
+  },
+  "starts_with_bos_chat_cue": {
+   "true": 635
+  },
+  "seconds": 87
+ }
+}

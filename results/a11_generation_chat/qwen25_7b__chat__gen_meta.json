@@ -1,0 +1,16 @@
+{
+ "family": "qwen25_7b",
+ "context": "chat",
+ "post": "final",
+ "layer": 22,
+ "operating_points": {
+  "steer": "steer_a0.5",
+  "temp": "temp_T1.1",
+  "minp": "minp_m0.1_T2.5"
+ },
+ "n_samples": 50,
+ "max_new": 16,
+ "steer_norm": 109.72776794433594,
+ "n_prompts": 560,
+ "seconds": 2157.050840139389
+}

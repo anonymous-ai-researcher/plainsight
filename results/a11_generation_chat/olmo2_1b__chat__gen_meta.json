@@ -1,0 +1,16 @@
+{
+ "family": "olmo2_1b",
+ "context": "chat",
+ "post": "final",
+ "layer": 7,
+ "operating_points": {
+  "steer": "steer_a0",
+  "temp": "temp_T1",
+  "minp": "minp_m0.2_T2.5"
+ },
+ "n_samples": 50,
+ "max_new": 16,
+ "steer_norm": 11.216055870056152,
+ "n_prompts": 560,
+ "seconds": 1113.670735836029
+}

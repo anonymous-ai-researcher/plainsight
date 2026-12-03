@@ -1,0 +1,56 @@
+{
+ "base": "allenai/OLMo-2-0425-1B",
+ "post": "allenai/OLMo-2-0425-1B-SFT",
+ "candidates": {
+  "main": {
+   "model.embed_tokens.weight": {
+    "rel": 1.3589787483215332,
+    "cos_med": 0.006578993052244186
+   },
+   "model.layers.8.mlp.down_proj.weight": {
+    "rel": 1.1241556406021118,
+    "cos_med": 2.9560411348938942e-05
+   }
+  },
+  "stage1-step1907359-tokens4001B": {
+   "model.embed_tokens.weight": {
+    "rel": 0.0290126483887434,
+    "cos_med": 0.9995604753494263
+   },
+   "model.layers.8.mlp.down_proj.weight": {
+    "rel": 0.27332767844200134,
+    "cos_med": 0.963054895401001
+   }
+  },
+  "stage2-ingredient1-step23852-tokens51B": {
+   "model.embed_tokens.weight": {
+    "rel": 0.02093411423265934,
+    "cos_med": 0.999775767326355
+   },
+   "model.layers.8.mlp.down_proj.weight": {
+    "rel": 0.19211804866790771,
+    "cos_med": 0.9819688200950623
+   }
+  },
+  "stage2-ingredient2-step23852-tokens51B": {
+   "model.embed_tokens.weight": {
+    "rel": 0.020921044051647186,
+    "cos_med": 0.999776303768158
+   },
+   "model.layers.8.mlp.down_proj.weight": {
+    "rel": 0.19226689636707306,
+    "cos_med": 0.981930136680603
+   }
+  },
+  "stage2-ingredient3-step23852-tokens51B": {
+   "model.embed_tokens.weight": {
+    "rel": 0.008874837309122086,
+    "cos_med": 0.9999598264694214
+   },
+   "model.layers.8.mlp.down_proj.weight": {
+    "rel": 0.10322307795286179,
+    "cos_med": 0.9947607517242432
+   }
+  }
+ }
+}

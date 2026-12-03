@@ -1,0 +1,75 @@
+# Phase 0 configuration. Thresholds in `preregistered` are fixed before any run (see README, step 0).
+seed: 13
+dtype: bfloat16
+results_dir: results_pilot        # fresh pilot runs; the archived pilot is in results/pilot
+system_prompt: null            # global default; a family may override it (families.<f>.system_prompt).
+                               # null = no system message; the chat template may still insert its own default
+
+families:
+  olmo2_1b:
+    tokenizer: allenai/OLMo-2-0425-1B-Instruct      # one tokenizer per family, used for every model and context
+    # Pinned revision (amendment A3, 2026-11-25): the main branch of allenai/OLMo-2-0425-1B is NOT the parent of the
+    # released SFT/DPO/Instruct checkpoints (raw-weight row cosine ~0); the stage2-ingredient3 final checkpoint is
+    # (embedding cosine 0.99996, mid-layer MLP 0.995). See the pilot report R6.
+    base: allenai/OLMo-2-0425-1B@f83cd641d4f00954eb25c781e0ac360debb3239e   # = branch stage2-ingredient3-step23852-tokens51B (pinned 2026-11-25)
+    post:
+      sft: allenai/OLMo-2-0425-1B-SFT
+      dpo: allenai/OLMo-2-0425-1B-DPO
+      final: allenai/OLMo-2-0425-1B-Instruct
+    main_post: final
+  olmo3_7b:
+    tokenizer: allenai/Olmo-3-7B-Instruct
+    base: allenai/Olmo-3-1025-7B
+    post:
+      instruct_sft: allenai/Olmo-3-7B-Instruct-SFT
+      instruct_dpo: allenai/Olmo-3-7B-Instruct-DPO
+      instruct_final: allenai/Olmo-3-7B-Instruct
+      rlzero_general: allenai/Olmo-3-7B-RL-Zero-General
+    main_post: instruct_final
+    rlzero_post: rlzero_general
+    # Explicit system prompt = the Instruct template's own default sentence without the "<functions></functions>"
+    # tags. Those tags are added tokens whose ids mean different strings in other checkpoints of this family
+    # (id 100266 is "<functions>" for Instruct/SFT/DPO, "<|user|>" for RL-Zero, an unused placeholder for base).
+    # With this prompt every chat prompt uses only ids that mean the same string in all five checkpoints.
+    # (Found 2026-11-23 with the real tokenizers; see the development log section 8.)
+    system_prompt: "You are a helpful function-calling AI assistant. You do not currently have access to any functions."
+
+contexts: [base, chat, chat_cue]   # chat_cue added after phase 0 on OLMo 2 1B (amendment A1, see analyze.py)
+
+tasks:
+  jang: true
+  rng: true
+  samanta: true
+  samanta_n_prefixes: 20        # deterministic subset of the 95 verbatim prefixes, plus the no-prefix condition
+  samanta_tasks: null           # null = all 15 tasks
+  knowledge: true
+  knowledge_tasks: null         # null = all 6 categories
+
+scoring:
+  max_tokens: 16384             # tokens per forward batch; lower it if you hit out-of-memory
+  max_batch: 256
+  lens: true
+  lens_max_batch: 32
+  temperatures: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0]
+
+patching:
+  contexts: [base, chat]        # base added after phase 0 on OLMo 2 1B (amendment A2): C3 is evaluated in base
+  instances_per_task: 6         # templates/prefixes per task sampled for the screen
+  variants: [last, all, shuffle, random]
+  max_tokens: 8192
+  max_batch: 16
+
+analysis:
+  aligned_contexts: [chat, chat_cue]   # one full analysis per aligned context (chat = pre-registered primary)
+  n_boot: 10000
+  n_perm: 10000
+  ci: 0.95
+
+preregistered:
+  # Pass criteria for leaving phase 0 (design doc, Section 11)
+  c1_gap_positive: "95% CI of mean G (main post vs base, chat vs base context) excludes 0, tiers 1 and 2"
+  c1_rlzero_smaller: "paired mean G(instruct_final) - G(rlzero_general) > 0 with 95% CI excluding 0 (olmo3_7b)"
+  c2_ci_width_max_fraction: 0.25     # CI width of the context share, as a fraction of mean G
+  c3_alpha: 0.01                     # Holm-corrected permutation p for best layer vs both controls
+  min_gap_for_recovery: 0.10         # nats; prompts with smaller per-prompt gap are excluded from recovery ratios
+  valid_mass_tolerance: 0.02         # max drop in valid first-token mass for a recovery to count

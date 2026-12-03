@@ -1,0 +1,9 @@
+The archived results in results/, the generated tables and figures in paper/tables and paper/figures, and the
+paper text are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Anonymous Authors.
+
+Model outputs contained in results/ were produced by publicly released models (OLMo 2, Olmo 3, Tülu 3 / Llama 3.1,
+Qwen2.5, Gemma 2) and remain subject to the terms of those models where those terms apply to outputs. No model
+weights are distributed. The fonts in assets/fonts are licensed under the SIL Open Font License (assets/fonts/OFL.txt).

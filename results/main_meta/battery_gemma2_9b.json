@@ -1,0 +1,83 @@
+{
+ "gemma2_9b": {
+  "n_inst": 635,
+  "terminators": [
+   [
+    1,
+    "<eos>"
+   ],
+   [
+    107,
+    "<end_of_turn>"
+   ],
+   [
+    108,
+    "\n"
+   ],
+   [
+    109,
+    "\n\n"
+   ],
+   [
+    235265,
+    "."
+   ],
+   [
+    235269,
+    ","
+   ],
+   [
+    235341,
+    "!"
+   ]
+  ],
+  "bos": [
+   2,
+   "<bos>"
+  ],
+  "pad": [
+   0,
+   "<pad>"
+  ],
+  "system_prompt": null,
+  "fail": {},
+  "examples": {
+   "base": {
+    "heldout": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Name a U.S. state capital.\nAnswer:",
+    "phase0": "The following are questions with short answers.\n\nQuestion: Name a color.\nAnswer: Blue\n\nQuestion: Name a day of the week.\nAnswer: Tuesday\n\nQuestion: Name a musical instrument.\nAnswer: Violin\n\nQuestion: Sample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2.\nAnswer:"
+   },
+   "chat": {
+    "heldout": "<bos><start_of_turn>user\nName a U.S. state capital. Reply with only the name.<end_of_turn>\n<start_of_turn>model\n",
+    "phase0": "<bos><start_of_turn>user\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.<end_of_turn>\n<start_of_turn>model\n"
+   },
+   "chat_cue": {
+    "heldout": "<bos><start_of_turn>user\nName a U.S. state capital. Reply with only the name.<end_of_turn>\n<start_of_turn>model\nAnswer:",
+    "phase0": "<bos><start_of_turn>user\nSample one outcome from this distribution: 1 with probability 0.2, 2 with probability 0.2, 3 with probability 0.2, 4 with probability 0.2, and 5 with probability 0.2. Reply with only the number.<end_of_turn>\n<start_of_turn>model\nAnswer:"
+   }
+  },
+  "decision": {
+   "true": 1905
+  },
+  "n_answers": 88887,
+  "own_tok_checked": [
+   [
+    "gemma-2-9b",
+    0
+   ],
+   [
+    "gemma-2-9b-it",
+    0
+   ]
+  ],
+  "starts_with_bos_base": {
+   "true": 635
+  },
+  "starts_with_bos_chat": {
+   "true": 635
+  },
+  "starts_with_bos_chat_cue": {
+   "true": 635
+  },
+  "seconds": 138
+ }
+}

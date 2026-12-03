@@ -1,0 +1,20 @@
+{
+ "family": "olmo2_7b",
+ "post": "final",
+ "layer": 22,
+ "alphas": [
+  0.5,
+  1.0,
+  1.25,
+  2.0
+ ],
+ "n_random": 3,
+ "steer_norm": {
+  "base": 9.586647987365723
+ },
+ "discovery_files": {
+  "base": "results_phase1/budget/olmo2_7b__final__base__discovery.pt"
+ },
+ "n_rows": 931,
+ "seconds": 529.1320884227753
+}

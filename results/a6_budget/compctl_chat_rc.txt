@@ -1,0 +1,7 @@
+olmo2_1b rc=0
+olmo2_7b rc=0
+qwen25_7b rc=75
+olmo3_7b rc=0
+tulu3_8b rc=75
+tulu3_8b rc=0
+qwen25_7b rc=0

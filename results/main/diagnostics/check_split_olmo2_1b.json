@@ -1,0 +1,14 @@
+{
+ "family": "olmo2_1b",
+ "n_instances": 24,
+ "tol": 0.001,
+ "split_vs_single": {
+  "seq_logp": 0.0,
+  "first_token_logp": 0.0,
+  "lens_logN1": 0.0
+ },
+ "alpha0_equals_base": true,
+ "alpha1_equals_post": true,
+ "alpha05_between": true,
+ "ok": true
+}

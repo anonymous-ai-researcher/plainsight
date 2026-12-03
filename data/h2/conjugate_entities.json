@@ -1,0 +1,9527 @@
+{
+ "names": {
+  "es": {
+   "us_states": {
+    "Alabama": [
+     "Alabama",
+     "El estado de Yellowhammer",
+     "Corazón de Dixie",
+     "Alabama, Estados Unidos",
+     "Estado de Alabama"
+    ],
+    "Alaska": [
+     "Alaska",
+     "Estado de Alaska",
+     "Alaska, Estados Unidos",
+     "La última frontera"
+    ],
+    "Arizona": [
+     "Estado de Arizona",
+     "Talaith y Gran Cañón",
+     "El Estado del Gran Cañón",
+     "Arizona"
+    ],
+    "Arkansas": [
+     "Arkansas",
+     "Estado de Arkansas",
+     "El Estado Natural"
+    ],
+    "California": [
+     "California",
+     "El Estado Dorado",
+     "Estado de California"
+    ],
+    "Colorado": [
+     "Colorado",
+     "Estado de Colorado",
+     "El Estado Centenario",
+     "Colorado, Estados Unidos"
+    ],
+    "Connecticut": [
+     "Connecticut",
+     "Estado de Connecticut",
+     "El Estado Constitucional"
+    ],
+    "Delaware": [
+     "Delaware",
+     "El Primer Estado",
+     "Estado de Delaware",
+     "La Pequeña Maravilla",
+     "Estado de la Gallina Azul",
+     "El Estado Diamante"
+    ],
+    "Florida": [
+     "Florida",
+     "Estado de Florida",
+     "Estado de la Península"
+    ],
+    "Georgia": [
+     "Georgia",
+     "El Estado del Imperio Sur",
+     "El Estado de El melocotón",
+     "Estado de Georgia",
+     "El Estado de Goober",
+     "Georgia, Estados Unidos"
+    ],
+    "Hawaii": [
+     "Hawái",
+     "El Estado de Aloha",
+     "Estado de Hawái",
+     "Hawai",
+     "Hawaii"
+    ],
+    "Idaho": [
+     "Idaho",
+     "Estado de Idaho",
+     "Estado Gema",
+     "Estado de la Papa"
+    ],
+    "Illinois": [
+     "Illinois",
+     "Estado de la pradera",
+     "La tierra de Lincoln",
+     "Estado de Illinois",
+     "Illinois, Estados Unidos",
+     "Tierra de Lincoln"
+    ],
+    "Indiana": [
+     "Indiana",
+     "Estado de Indiana",
+     "Estado de Hoosier"
+    ],
+    "Iowa": [
+     "Iowa",
+     "Estado de Iowa",
+     "El estado de Hawkeye",
+     "La tierra entre dos ríos"
+    ],
+    "Kansas": [
+     "Kansas",
+     "Estado de Kansas",
+     "El Estado del Trigo",
+     "El Estado del Girasol",
+     "El Estado Libre"
+    ],
+    "Kentucky": [
+     "Kentucky",
+     "Mancomunidad de Kentucky",
+     "Estado de Bluegrass",
+     "Kentucky, Estados Unidos"
+    ],
+    "Louisiana": [
+     "Luisiana",
+     "Estado de Luisiana",
+     "Louisiana"
+    ],
+    "Maine": [
+     "Maine",
+     "Maine, Estados Unidos",
+     "El Estado de Pine Tree",
+     "Estado de Maine"
+    ],
+    "Maryland": [
+     "Maryland",
+     "Estado de la línea Antigua",
+     "Estado de Maryland"
+    ],
+    "Massachusetts": [
+     "Massachusetts",
+     "Mancomunidad de Massachusetts",
+     "Estado de Massachusetts",
+     "Massachusetts, Estados Unidos",
+     "Estado de la Bahía"
+    ],
+    "Michigan": [
+     "Míchigan",
+     "Estado de Míchigan",
+     "Estado de Wolverine",
+     "El Estado de El Mitón",
+     "El Estado de los Grandes Lagos",
+     "Michigan"
+    ],
+    "Minnesota": [
+     "Minnesota",
+     "Estado De Minnesota",
+     "Estado de Gopher"
+    ],
+    "Mississippi": [
+     "Misisipi",
+     "Estado de Misisipi",
+     "El Estado de la Hospitalidad",
+     "El Estado de Magnolia",
+     "Mississippi"
+    ],
+    "Missouri": [
+     "Misuri",
+     "Estado de Misuri",
+     "El estado de Show Me",
+     "Missouri"
+    ],
+    "Montana": [
+     "Montana",
+     "Estado De Montana",
+     "Gran Cielo del País",
+     "Estado del Tesoro"
+    ],
+    "Nebraska": [
+     "Nebraska",
+     "Estado de Nebraska",
+     "Estado de Cornhusker"
+    ],
+    "Nevada": [
+     "Nevada",
+     "Estado de Nevada",
+     "Estado de Plata"
+    ],
+    "New Hampshire": [
+     "Nuevo Hampshire",
+     "Estado de Nuevo Hampshire",
+     "El Estado del Granito",
+     "New Hampshire"
+    ],
+    "New Jersey": [
+     "Nueva Jersey",
+     "El Estado Jardín",
+     "Estado de Nueva Jersey",
+     "New Jersey"
+    ],
+    "New Mexico": [
+     "Nuevo México",
+     "Nuevo México, Estados Unidos",
+     "Estado de Nuevo México",
+     "Tierra de Encanto",
+     "New Mexico"
+    ],
+    "New York": [
+     "Nueva York",
+     "Estado de Nueva York",
+     "Nueva York, Estados Unidos",
+     "Estado del Imperio",
+     "New York"
+    ],
+    "North Carolina": [
+     "Carolina del Norte",
+     "Estado De Carolina del Norte",
+     "Carolina del Norte, Estados Unidos",
+     "El estado del Tacón de alquitrán",
+     "North Carolina"
+    ],
+    "North Dakota": [
+     "Dakota del Norte",
+     "Estado de Cola Parpadeante",
+     "Estado roughrider",
+     "Estado Jardín de la Paz",
+     "Estado de Dakota del Norte",
+     "North Dakota"
+    ],
+    "Ohio": [
+     "Ohio",
+     "Estado de Ohio",
+     "Cuna de la aviación",
+     "El estado de Buckeye"
+    ],
+    "Oklahoma": [
+     "Oklahoma",
+     "Estado de Oklahoma",
+     "El Estado Más Pronto"
+    ],
+    "Oregon": [
+     "Oregón",
+     "Estado de Oregón",
+     "Estado de El Castor",
+     "Oregon"
+    ],
+    "Pennsylvania": [
+     "Pensilvania",
+     "Estado de Pensilvania",
+     "Mancomunidad de Pensilvania",
+     "Estado Keystone",
+     "Estado Cuáquero",
+     "Pennsylvania"
+    ],
+    "Rhode Island": [
+     "Rhode Island",
+     "Estado de Rhode Island",
+     "El Estado del Océano"
+    ],
+    "South Carolina": [
+     "Carolina del Sur",
+     "Estado de Carolina del Sur",
+     "Carolina del Sur, Estados Unidos",
+     "Estado de Palmetto",
+     "South Carolina"
+    ],
+    "South Dakota": [
+     "Dakota del Sur",
+     "Estado de Dakota del Sur",
+     "El estado de Mount Rushmore",
+     "El Estado Coyote",
+     "South Dakota"
+    ],
+    "Tennessee": [
+     "Tennessee",
+     "Estado de Tennessee",
+     "El Estado Voluntario"
+    ],
+    "Texas": [
+     "Texas",
+     "Estado de la Estrella Solitaria",
+     "Estado De Texas",
+     "Estado de Tejas",
+     "Tejas"
+    ],
+    "Utah": [
+     "Utah",
+     "Estado de Yuta",
+     "Estado de Utah",
+     "Estado de la colmena",
+     "Deseret",
+     "Estado mormón",
+     "Utah, Estados Unidos",
+     "US-UT"
+    ],
+    "Vermont": [
+     "Vermont",
+     "Estado De Vermont",
+     "El Estado de la Montaña Verde"
+    ],
+    "Virginia": [
+     "Virginia",
+     "Mancomunidad de Virginia",
+     "Estado de Virginia",
+     "Virginia, Estados Unidos",
+     "Antiguo Dominio"
+    ],
+    "Washington": [
+     "Washington",
+     "Estado de Washington",
+     "Estado de Perennifolio"
+    ],
+    "West Virginia": [
+     "Virginia Occidental",
+     "Estado de Virginia Occidental",
+     "Virginia Occidental, Estados Unidos",
+     "El Estado de la Montaña",
+     "Casi el cielo",
+     "West Virginia"
+    ],
+    "Wisconsin": [
+     "Wisconsin",
+     "Estado De Wisconsin",
+     "Wisconsin, Estados Unidos",
+     "Estado de Badger",
+     "El Estado del Tejón",
+     "La Lechería de Estados Unidos"
+    ],
+    "Wyoming": [
+     "Wyoming",
+     "Estado De Wyoming",
+     "El Estado de Igualdad",
+     "El Estado Vaquero",
+     "Gran Wyoming"
+    ]
+   },
+   "chemical_elements": {
+    "Hydrogen": [
+     "hidrógeno",
+     "Hidrógeno",
+     "hidrogeno",
+     "Hidrogeno",
+     "primer elemento",
+     "Primer elemento",
+     "protio",
+     "Protio",
+     "elemento uno",
+     "Elemento uno",
+     "Hydrogen"
+    ],
+    "Helium": [
+     "helio",
+     "Helio",
+     "Helium"
+    ],
+    "Lithium": [
+     "litio",
+     "Litio",
+     "Lithium"
+    ],
+    "Beryllium": [
+     "berilio",
+     "Berilio",
+     "glucinio",
+     "Glucinio",
+     "Beryllium"
+    ],
+    "Boron": [
+     "boro",
+     "Boro",
+     "quinto elemento",
+     "Quinto elemento",
+     "elemento quinto",
+     "Elemento quinto",
+     "boracium",
+     "Boracium",
+     "Boron"
+    ],
+    "Carbon": [
+     "carbono",
+     "Carbono",
+     "Carbon"
+    ],
+    "Nitrogen": [
+     "nitrógeno",
+     "Nitrógeno",
+     "nitrogeno",
+     "Nitrogeno",
+     "Nitrogen"
+    ],
+    "Oxygen": [
+     "oxígeno",
+     "Oxígeno",
+     "elemento ocho",
+     "Elemento ocho",
+     "Octavo elemento",
+     "oxigeno",
+     "Oxigeno",
+     "átomo de oxígeno",
+     "Átomo de oxígeno",
+     "Oxygen"
+    ],
+    "Fluorine": [
+     "flúor",
+     "Flúor",
+     "fluor",
+     "Fluor",
+     "Fluorine"
+    ],
+    "Neon": [
+     "neón",
+     "Neón",
+     "Neon"
+    ],
+    "Sodium": [
+     "sodio",
+     "Sodio",
+     "Sodium"
+    ],
+    "Magnesium": [
+     "magnesio",
+     "Magnesio",
+     "Magnesium"
+    ],
+    "Aluminium": [
+     "aluminio",
+     "Aluminio",
+     "Aluminium",
+     "Aluminum"
+    ],
+    "Silicon": [
+     "silicio",
+     "Silicio",
+     "Silicon"
+    ],
+    "Phosphorus": [
+     "fósforo",
+     "Fósforo",
+     "fosforo",
+     "Fosforo",
+     "Phosphorus"
+    ],
+    "Sulfur": [
+     "azufre",
+     "Azufre",
+     "sulfuro",
+     "Sulfuro",
+     "Sulfur",
+     "Sulphur"
+    ],
+    "Chlorine": [
+     "cloro",
+     "Cloro",
+     "Chlorine"
+    ],
+    "Argon": [
+     "argón",
+     "Argón",
+     "Argon"
+    ],
+    "Potassium": [
+     "potasio",
+     "Potasio",
+     "Potassium"
+    ],
+    "Calcium": [
+     "calcio",
+     "Calcio",
+     "Calcium"
+    ],
+    "Scandium": [
+     "escandio",
+     "Escandio",
+     "Scandium"
+    ],
+    "Titanium": [
+     "titanio",
+     "Titanio",
+     "Titanium"
+    ],
+    "Vanadium": [
+     "vanadio",
+     "Vanadio",
+     "Vanadium"
+    ],
+    "Chromium": [
+     "cromo",
+     "Cromo",
+     "Chromium"
+    ],
+    "Manganese": [
+     "manganeso",
+     "Manganeso",
+     "Manganese"
+    ],
+    "Iron": [
+     "hierro",
+     "Hierro",
+     "ferro",
+     "Ferro",
+     "ferroso",
+     "Ferroso",
+     "ferrosa",
+     "Ferrosa",
+     "fierro",
+     "Fierro",
+     "Iron"
+    ],
+    "Cobalt": [
+     "cobalto",
+     "Cobalto",
+     "cobaltus",
+     "Cobaltus",
+     "Cobalt"
+    ],
+    "Nickel": [
+     "níquel",
+     "Níquel",
+     "niquel",
+     "Niquel",
+     "Nickel"
+    ],
+    "Copper": [
+     "cobre",
+     "Cobre",
+     "cuprifera",
+     "Cuprifera",
+     "cuprifero",
+     "Cuprifero",
+     "cuprífera",
+     "Cuprífera",
+     "cuprífero",
+     "Cuprífero",
+     "Copper"
+    ],
+    "Zinc": [
+     "zinc",
+     "Zinc"
+    ],
+    "Gallium": [
+     "galio",
+     "Galio",
+     "Gallium"
+    ],
+    "Germanium": [
+     "germanio",
+     "Germanio",
+     "Germanium"
+    ],
+    "Arsenic": [
+     "arsénico",
+     "Arsénico",
+     "arsenico",
+     "Arsenico",
+     "Arsenic"
+    ],
+    "Selenium": [
+     "selenio",
+     "Selenio",
+     "Selenium"
+    ],
+    "Bromine": [
+     "bromo",
+     "Bromo",
+     "fuego liquido",
+     "Fuego liquido",
+     "fuego líquido",
+     "Fuego líquido",
+     "bromino",
+     "Bromino",
+     "Bromine"
+    ],
+    "Krypton": [
+     "kriptón",
+     "Kriptón",
+     "kripton",
+     "Kripton",
+     "criptón",
+     "Criptón",
+     "cripton",
+     "Cripton",
+     "Krypton"
+    ],
+    "Rubidium": [
+     "rubidio",
+     "Rubidio",
+     "Rubidium"
+    ],
+    "Strontium": [
+     "estroncio",
+     "Estroncio",
+     "Strontium"
+    ],
+    "Yttrium": [
+     "itrio",
+     "Itrio",
+     "Yttrium"
+    ],
+    "Zirconium": [
+     "circonio",
+     "Circonio",
+     "zirconio",
+     "Zirconio",
+     "Zirconium"
+    ],
+    "Niobium": [
+     "niobio",
+     "Niobio",
+     "columbio",
+     "Columbio",
+     "Niobium"
+    ],
+    "Molybdenum": [
+     "molibdeno",
+     "Molibdeno",
+     "Molybdenum"
+    ],
+    "Technetium": [
+     "tecnecio",
+     "Tecnecio",
+     "Technetium"
+    ],
+    "Ruthenium": [
+     "rutenio",
+     "Rutenio",
+     "Ruthenium"
+    ],
+    "Rhodium": [
+     "rodio",
+     "Rodio",
+     "Rhodium"
+    ],
+    "Palladium": [
+     "paladio",
+     "Paladio",
+     "Palladium"
+    ],
+    "Silver": [
+     "plata",
+     "Plata",
+     "Silver"
+    ],
+    "Cadmium": [
+     "cadmio",
+     "Cadmio",
+     "Cadmium"
+    ],
+    "Indium": [
+     "indio",
+     "Indio",
+     "Indium"
+    ],
+    "Tin": [
+     "estaño",
+     "Estaño",
+     "Tin"
+    ],
+    "Antimony": [
+     "antimonio",
+     "Antimonio",
+     "Antimony"
+    ],
+    "Tellurium": [
+     "telurio",
+     "Telurio",
+     "teluro",
+     "Teluro",
+     "Tellurium"
+    ],
+    "Iodine": [
+     "yodo",
+     "Yodo",
+     "Iodine"
+    ],
+    "Xenon": [
+     "xenón",
+     "Xenón",
+     "xenon",
+     "Xenon"
+    ],
+    "Caesium": [
+     "cesio",
+     "Cesio",
+     "Caesium",
+     "Cesium"
+    ],
+    "Barium": [
+     "bario",
+     "Bario",
+     "Barium"
+    ],
+    "Lanthanum": [
+     "lantano",
+     "Lantano",
+     "Lanthanum"
+    ],
+    "Cerium": [
+     "cerio",
+     "Cerio",
+     "Cerium"
+    ],
+    "Praseodymium": [
+     "praseodimio",
+     "Praseodimio",
+     "Praseodymium"
+    ],
+    "Neodymium": [
+     "neodimio",
+     "Neodimio",
+     "Neodymium"
+    ],
+    "Promethium": [
+     "prometio",
+     "Prometio",
+     "Promethium"
+    ],
+    "Samarium": [
+     "samario",
+     "Samario",
+     "Samarium"
+    ],
+    "Europium": [
+     "europio",
+     "Europio",
+     "Europium"
+    ],
+    "Gadolinium": [
+     "gadolinio",
+     "Gadolinio",
+     "Gadolinium"
+    ],
+    "Terbium": [
+     "terbio",
+     "Terbio",
+     "Terbium"
+    ],
+    "Dysprosium": [
+     "disprosio",
+     "Disprosio",
+     "Dysprosium"
+    ],
+    "Holmium": [
+     "holmio",
+     "Holmio",
+     "Holmium"
+    ],
+    "Erbium": [
+     "erbio",
+     "Erbio",
+     "Erbium"
+    ],
+    "Thulium": [
+     "tulio",
+     "Tulio",
+     "Thulium"
+    ],
+    "Ytterbium": [
+     "iterbio",
+     "Iterbio",
+     "yterbio",
+     "Yterbio",
+     "Ytterbium"
+    ],
+    "Lutetium": [
+     "lutecio",
+     "Lutecio",
+     "Lutetium"
+    ],
+    "Hafnium": [
+     "hafnio",
+     "Hafnio",
+     "Hafnium"
+    ],
+    "Tantalum": [
+     "tántalo",
+     "Tántalo",
+     "tantalo",
+     "Tantalo",
+     "tantalio",
+     "Tantalio",
+     "Tantalum"
+    ],
+    "Tungsten": [
+     "wolframio",
+     "Wolframio",
+     "tungsteno",
+     "Tungsteno",
+     "wólfram",
+     "Wólfram",
+     "volframio",
+     "Volframio",
+     "Tungsten"
+    ],
+    "Rhenium": [
+     "renio",
+     "Renio",
+     "Rhenium"
+    ],
+    "Osmium": [
+     "osmio",
+     "Osmio",
+     "Osmium"
+    ],
+    "Iridium": [
+     "iridio",
+     "Iridio",
+     "Iridium"
+    ],
+    "Platinum": [
+     "platino",
+     "Platino",
+     "Platinum"
+    ],
+    "Gold": [
+     "oro",
+     "Oro",
+     "Gold"
+    ],
+    "Mercury": [
+     "mercurio",
+     "Mercurio",
+     "Azogue",
+     "Hidrargirio",
+     "Mercury"
+    ],
+    "Thallium": [
+     "talio",
+     "Talio",
+     "Thallium"
+    ],
+    "Lead": [
+     "plomo",
+     "Plomo",
+     "Lead"
+    ],
+    "Bismuth": [
+     "bismuto",
+     "Bismuto",
+     "Bismuth"
+    ],
+    "Polonium": [
+     "polonio",
+     "Polonio",
+     "Polonium"
+    ],
+    "Astatine": [
+     "ástato",
+     "Ástato",
+     "astato",
+     "Astato",
+     "Astatine"
+    ],
+    "Radon": [
+     "radón",
+     "Radón",
+     "radon",
+     "Radon"
+    ],
+    "Francium": [
+     "francio",
+     "Francio",
+     "Actinio K",
+     "Eka-cesio",
+     "catio",
+     "Catio",
+     "Francium"
+    ],
+    "Radium": [
+     "radio",
+     "Radio",
+     "Radium"
+    ],
+    "Actinium": [
+     "actinio",
+     "Actinio",
+     "Actinium"
+    ],
+    "Thorium": [
+     "torio",
+     "Torio",
+     "Thorium"
+    ],
+    "Protactinium": [
+     "protactinio",
+     "Protactinio",
+     "Protactinium"
+    ],
+    "Uranium": [
+     "uranio",
+     "Uranio",
+     "Uranium"
+    ],
+    "Neptunium": [
+     "neptunio",
+     "Neptunio",
+     "Neptunium"
+    ],
+    "Plutonium": [
+     "plutonio",
+     "Plutonio",
+     "Plutonium"
+    ],
+    "Americium": [
+     "americio",
+     "Americio",
+     "Americium"
+    ],
+    "Curium": [
+     "curio",
+     "Curio",
+     "Curium"
+    ],
+    "Berkelium": [
+     "berkelio",
+     "Berkelio",
+     "berquelio",
+     "Berquelio",
+     "Berkelium"
+    ],
+    "Californium": [
+     "californio",
+     "Californio",
+     "Californium"
+    ],
+    "Einsteinium": [
+     "einstenio",
+     "Einstenio",
+     "atenio",
+     "Atenio",
+     "Einsteinium"
+    ],
+    "Fermium": [
+     "fermio",
+     "Fermio",
+     "Fermium"
+    ],
+    "Mendelevium": [
+     "mendelevio",
+     "Mendelevio",
+     "Mendelevium"
+    ],
+    "Nobelium": [
+     "nobelio",
+     "Nobelio",
+     "Nobelium"
+    ],
+    "Lawrencium": [
+     "lawrencio",
+     "Lawrencio",
+     "laurencio",
+     "Laurencio",
+     "Lawrencium"
+    ],
+    "Rutherfordium": [
+     "rutherfordio",
+     "Rutherfordio",
+     "kurchatovio",
+     "Kurchatovio",
+     "Rutherfordium"
+    ],
+    "Dubnium": [
+     "dubnio",
+     "Dubnio",
+     "Dubnium"
+    ],
+    "Seaborgium": [
+     "seaborgio",
+     "Seaborgio",
+     "Seaborgium"
+    ],
+    "Bohrium": [
+     "bohrio",
+     "Bohrio",
+     "nielsbohrio",
+     "Nielsbohrio",
+     "unnilseptio",
+     "Unnilseptio",
+     "gerphanio",
+     "Gerphanio",
+     "Bohrium"
+    ],
+    "Hassium": [
+     "hasio",
+     "Hasio",
+     "unniloctio",
+     "Unniloctio",
+     "hassio",
+     "Hassio",
+     "Hassium"
+    ],
+    "Meitnerium": [
+     "meitnerio",
+     "Meitnerio",
+     "unnilenio",
+     "Unnilenio",
+     "wolschakio",
+     "Wolschakio",
+     "Meitnerium"
+    ],
+    "Darmstadtium": [
+     "darmstatio",
+     "Darmstatio",
+     "ununnilio",
+     "Ununnilio",
+     "madvedevio",
+     "Madvedevio",
+     "medvedio",
+     "Medvedio",
+     "madveded",
+     "Madveded",
+     "darmstadio",
+     "Darmstadio",
+     "Darmstadtium"
+    ],
+    "Roentgenium": [
+     "roentgenio",
+     "Roentgenio",
+     "Ununio",
+     "Unununio",
+     "plutirio",
+     "Plutirio",
+     "Roentgenium"
+    ],
+    "Copernicium": [
+     "copernicio",
+     "Copernicio",
+     "ununbio",
+     "Ununbio",
+     "Copernicium"
+    ],
+    "Nihonium": [
+     "nihonio",
+     "Nihonio",
+     "nihomio",
+     "Nihomio",
+     "ununtrio",
+     "Ununtrio",
+     "Tusfrano",
+     "Nihonium"
+    ],
+    "Flerovium": [
+     "flerovio",
+     "Flerovio",
+     "ununcuadio",
+     "Ununcuadio",
+     "Flerovium"
+    ],
+    "Moscovium": [
+     "moscovio",
+     "Moscovio",
+     "ununpentio",
+     "Ununpentio",
+     "Moscovium"
+    ],
+    "Livermorium": [
+     "livermorio",
+     "Livermorio",
+     "ununhexio",
+     "Ununhexio",
+     "Livermorium"
+    ],
+    "Tennessine": [
+     "teneso",
+     "Teneso",
+     "ununseptio",
+     "Ununseptio",
+     "Tennessine"
+    ],
+    "Oganesson": [
+     "oganesón",
+     "Oganesón",
+     "ununoctio",
+     "Ununoctio",
+     "oganeson",
+     "Oganeson",
+     "Oganesson"
+    ]
+   },
+   "african_countries": {
+    "Algeria": [
+     "Argelia",
+     "República Argelina Democrática y Popular",
+     "República Democrática Popular de Argelia",
+     "Algeria"
+    ],
+    "Angola": [
+     "Angola",
+     "República de Angola"
+    ],
+    "Benin": [
+     "Benín",
+     "República de Benín",
+     "Benin"
+    ],
+    "Botswana": [
+     "Botsuana",
+     "República de Botsuana",
+     "Botswana"
+    ],
+    "Burkina Faso": [
+     "Burkina Faso"
+    ],
+    "Burundi": [
+     "Burundi",
+     "República de Burundi"
+    ],
+    "Cabo Verde": [
+     "Cabo Verde",
+     "República de Cabo Verde",
+     "Cape Verde"
+    ],
+    "Cameroon": [
+     "Camerún",
+     "República de Camerún",
+     "Cameroon"
+    ],
+    "Central African Republic": [
+     "República Centroafricana",
+     "Central African Republic"
+    ],
+    "Chad": [
+     "Chad",
+     "República de Chad"
+    ],
+    "Comoros": [
+     "Comoras",
+     "Unión de las Comoras",
+     "Comores",
+     "Comoros"
+    ],
+    "Democratic Republic of the Congo": [
+     "República Democrática del Congo",
+     "Congo Kinshasa",
+     "Democratic Republic of the Congo",
+     "DR Congo",
+     "DRC"
+    ],
+    "Republic of the Congo": [
+     "Congo",
+     "Congo Brazzaville",
+     "República del Congo",
+     "Republic of the Congo"
+    ],
+    "Djibouti": [
+     "Yibuti",
+     "Djibouti",
+     "República de Yibuti"
+    ],
+    "Egypt": [
+     "Egipto",
+     "República Árabe de Egipto",
+     "Egypt"
+    ],
+    "Equatorial Guinea": [
+     "Guinea Ecuatorial",
+     "República de Guinea Ecuatorial",
+     "Equatorial Guinea"
+    ],
+    "Eritrea": [
+     "Eritrea",
+     "Estado de Eritrea"
+    ],
+    "Eswatini": [
+     "Suazilandia",
+     "Reino de Suazilandia",
+     "Reino de Esuatini",
+     "Esuatini",
+     "Eswatini",
+     "Swaziland"
+    ],
+    "Ethiopia": [
+     "Etiopía",
+     "Asamblea Parlamentaria Federal",
+     "República Democrática Federal de Etiopía",
+     "Ethiopia"
+    ],
+    "Gabon": [
+     "Gabón",
+     "República Gabonesa",
+     "Gabon"
+    ],
+    "Gambia": [
+     "Gambia",
+     "República de Gambia",
+     "The Gambia"
+    ],
+    "Ghana": [
+     "Ghana",
+     "República de Ghana"
+    ],
+    "Guinea": [
+     "Guinea",
+     "República de Guinea",
+     "Guinea-Conakri",
+     "Guinea Francesa"
+    ],
+    "Guinea-Bissau": [
+     "Guinea-Bisáu",
+     "República de Guinea-Bisáu",
+     "Guinea-Bissau",
+     "Guinea-Bisau"
+    ],
+    "Ivory Coast": [
+     "Costa de Marfil",
+     "República de Costa de Marfil",
+     "Ivory Coast",
+     "Côte d'Ivoire",
+     "Cote d'Ivoire"
+    ],
+    "Kenya": [
+     "Kenia",
+     "Kenya",
+     "República de Kenia"
+    ],
+    "Lesotho": [
+     "Lesoto",
+     "Reino de Lesoto",
+     "Reino de Lesotho",
+     "Lesotho"
+    ],
+    "Liberia": [
+     "Liberia",
+     "República de Liberia"
+    ],
+    "Libya": [
+     "Libia",
+     "Estado de Libia",
+     "Libya"
+    ],
+    "Madagascar": [
+     "Madagascar",
+     "República de Madagascar",
+     "República Malgache"
+    ],
+    "Malawi": [
+     "Malaui",
+     "Malawi",
+     "República de Malaui"
+    ],
+    "Mali": [
+     "Mali",
+     "República de Mali",
+     "República de Malí"
+    ],
+    "Mauritania": [
+     "Mauritania",
+     "República Islámica de Mauritania"
+    ],
+    "Mauritius": [
+     "Mauricio",
+     "República de Mauricio",
+     "Mauritius"
+    ],
+    "Morocco": [
+     "Marruecos",
+     "Reino de Marruecos",
+     "Morocco"
+    ],
+    "Mozambique": [
+     "Mozambique",
+     "República de Mozambique"
+    ],
+    "Namibia": [
+     "Namibia",
+     "República de Namibia"
+    ],
+    "Niger": [
+     "Níger",
+     "República del Níger",
+     "Niger"
+    ],
+    "Nigeria": [
+     "Nigeria",
+     "República Federal de Nigeria"
+    ],
+    "Rwanda": [
+     "Ruanda",
+     "Rwanda",
+     "República Ruandesa"
+    ],
+    "Sao Tome and Principe": [
+     "Santo Tomé y Príncipe",
+     "Sao Tome and Principe",
+     "São Tomé and Príncipe"
+    ],
+    "Senegal": [
+     "Senegal",
+     "República de Senegal"
+    ],
+    "Seychelles": [
+     "Seychelles",
+     "República de las Seychelles"
+    ],
+    "Sierra Leone": [
+     "Sierra Leona",
+     "República de Sierra Leona",
+     "Sierra Leone"
+    ],
+    "Somalia": [
+     "Somalia",
+     "República Federal de Somalia",
+     "Somalía"
+    ],
+    "South Africa": [
+     "Sudáfrica",
+     "República de Sudáfrica",
+     "South Africa"
+    ],
+    "South Sudan": [
+     "Sudán del Sur",
+     "República de Sudán del Sur",
+     "South Sudan"
+    ],
+    "Sudan": [
+     "Sudán",
+     "República de Sudán",
+     "Sudan"
+    ],
+    "Tanzania": [
+     "Tanzania",
+     "República Unida de Tanzania",
+     "República Unida de Tanzanía"
+    ],
+    "Togo": [
+     "Togo",
+     "República Togolesa"
+    ],
+    "Tunisia": [
+     "Túnez",
+     "República Tunecina",
+     "Tunicia",
+     "Tunisia"
+    ],
+    "Uganda": [
+     "Uganda",
+     "República de Uganda"
+    ],
+    "Zambia": [
+     "Zambia",
+     "República de Zambia"
+    ],
+    "Zimbabwe": [
+     "Zimbabue",
+     "República de Zimbabue",
+     "Zimbagüe",
+     "Zimbabwe"
+    ]
+   },
+   "us_presidents": {
+    "George Washington": [
+     "George Washington"
+    ],
+    "John Adams": [
+     "John Adams"
+    ],
+    "Thomas Jefferson": [
+     "Thomas Jefferson",
+     "Presidente Jefferson"
+    ],
+    "James Madison": [
+     "James Madison"
+    ],
+    "James Monroe": [
+     "James Monroe"
+    ],
+    "John Quincy Adams": [
+     "John Quincy Adams"
+    ],
+    "Andrew Jackson": [
+     "Andrew Jackson"
+    ],
+    "Martin Van Buren": [
+     "Martin Van Buren"
+    ],
+    "William Henry Harrison": [
+     "William Henry Harrison"
+    ],
+    "John Tyler": [
+     "John Tyler"
+    ],
+    "James K. Polk": [
+     "James K. Polk",
+     "James Knox Polk",
+     "James Polk"
+    ],
+    "Zachary Taylor": [
+     "Zachary Taylor"
+    ],
+    "Millard Fillmore": [
+     "Millard Fillmore"
+    ],
+    "Franklin Pierce": [
+     "Franklin Pierce"
+    ],
+    "James Buchanan": [
+     "James Buchanan"
+    ],
+    "Abraham Lincoln": [
+     "Abraham Lincoln",
+     "Honesto Abe",
+     "Tío Abe",
+     "Presidente Lincoln"
+    ],
+    "Andrew Johnson": [
+     "Andrew Johnson"
+    ],
+    "Ulysses S. Grant": [
+     "Ulysses S. Grant",
+     "Ulysses Grant",
+     "Ulysses Simpson Grant",
+     "Ulysses S Grant",
+     "Hiram Ulysses Grant"
+    ],
+    "Rutherford B. Hayes": [
+     "Rutherford B. Hayes",
+     "Rutherford B Hayes",
+     "Rutherford Hayes",
+     "Rutherford Birchard Hayes"
+    ],
+    "James A. Garfield": [
+     "James A. Garfield",
+     "James A Garfield",
+     "James Garfield"
+    ],
+    "Chester A. Arthur": [
+     "Chester A. Arthur",
+     "Chester Arthur",
+     "Chester A Arthur"
+    ],
+    "Grover Cleveland": [
+     "Grover Cleveland",
+     "Stephen Grover Cleveland"
+    ],
+    "Benjamin Harrison": [
+     "Benjamin Harrison"
+    ],
+    "William McKinley": [
+     "William McKinley"
+    ],
+    "Theodore Roosevelt": [
+     "Theodore Roosevelt",
+     "Teddy Roosevelt",
+     "Teodoro Roosevelt"
+    ],
+    "William Howard Taft": [
+     "William Howard Taft",
+     "William H. Taft",
+     "William Taft"
+    ],
+    "Woodrow Wilson": [
+     "Woodrow Wilson",
+     "Presidente Wilson",
+     "Thomas Woodrow Wilson"
+    ],
+    "Warren G. Harding": [
+     "Warren G. Harding",
+     "Warren G Harding",
+     "Warren Harding",
+     "Warren Gamaliel Harding"
+    ],
+    "Calvin Coolidge": [
+     "Calvin Coolidge",
+     "John Calvin Coolidge"
+    ],
+    "Herbert Hoover": [
+     "Herbert Hoover",
+     "Herbert C. Hoover",
+     "Herbert Clark Hoover",
+     "Herbert C Hoover"
+    ],
+    "Franklin D. Roosevelt": [
+     "Franklin D. Roosevelt",
+     "Franklin Delano Roosevelt",
+     "Franklin Roosevelt"
+    ],
+    "Harry S. Truman": [
+     "Harry S. Truman",
+     "Harry Truman"
+    ],
+    "Dwight D. Eisenhower": [
+     "Dwight D. Eisenhower",
+     "D. Eisenhower",
+     "Eisenhower",
+     "Dwight Eisenhower"
+    ],
+    "John F. Kennedy": [
+     "John F. Kennedy",
+     "John Kennedy"
+    ],
+    "Lyndon B. Johnson": [
+     "Lyndon B. Johnson",
+     "Lyndon Baines Johnson",
+     "Lyndon Johnson"
+    ],
+    "Richard Nixon": [
+     "Richard Nixon",
+     "Richard Milhous Nixon",
+     "Richard M. Nixon"
+    ],
+    "Gerald Ford": [
+     "Gerald Ford",
+     "Gerald R. Ford"
+    ],
+    "Jimmy Carter": [
+     "Jimmy Carter"
+    ],
+    "Ronald Reagan": [
+     "Ronald Reagan"
+    ],
+    "George H. W. Bush": [
+     "George H. W. Bush",
+     "George Bush Senior",
+     "George Herbert Bush",
+     "George H W Bush",
+     "George Bush padre",
+     "George H.W. Bush"
+    ],
+    "Bill Clinton": [
+     "Bill Clinton"
+    ],
+    "George W. Bush": [
+     "George W. Bush"
+    ],
+    "Barack Obama": [
+     "Barack Hussein Obama Jr",
+     "Barack Hussein Obama, Jr",
+     "Barack Obama Jr",
+     "Barack Obama, Jr",
+     "Barack Obama Junior",
+     "Barack Obama"
+    ],
+    "Donald Trump": [
+     "Donald Trump",
+     "Donald J. Trump"
+    ],
+    "Joe Biden": [
+     "Robin Ware",
+     "Robert L. Peters",
+     "JRB Ware",
+     "Joe Biden",
+     "Joseph Biden"
+    ]
+   },
+   "planets": {
+    "Mercury": [
+     "Mercurio",
+     "Mercury"
+    ],
+    "Venus": [
+     "Venus"
+    ],
+    "Earth": [
+     "Tierra",
+     "La Tierra",
+     "Earth"
+    ],
+    "Mars": [
+     "Marte",
+     "Mars"
+    ],
+    "Jupiter": [
+     "Júpiter",
+     "Jupiter"
+    ],
+    "Saturn": [
+     "Saturno",
+     "Saturn"
+    ],
+    "Uranus": [
+     "Urano",
+     "Uranus"
+    ],
+    "Neptune": [
+     "Neptuno",
+     "Neptune"
+    ]
+   },
+   "canadian_provinces": {
+    "Alberta": [
+     "Alberta",
+     "Provincia de Alberta"
+    ],
+    "British Columbia": [
+     "Columbia Británica",
+     "Provincia de Columbia Britanica",
+     "British Columbia"
+    ],
+    "Manitoba": [
+     "Manitoba",
+     "Provincia de Manitoba"
+    ],
+    "New Brunswick": [
+     "Nuevo Brunswick",
+     "Nueva Brunswick",
+     "New Brunswick",
+     "Provincia de Nuevo Brunswick"
+    ],
+    "Newfoundland and Labrador": [
+     "Terranova y Labrador",
+     "Terranova",
+     "Newfoundland and Labrador"
+    ],
+    "Nova Scotia": [
+     "Nueva Escocia",
+     "Provincia de Nueva Escocia",
+     "Nova Scotia"
+    ],
+    "Ontario": [
+     "Ontario",
+     "Provincia de Ontario"
+    ],
+    "Prince Edward Island": [
+     "Isla del Príncipe Eduardo",
+     "Isla del Principe Eduardo",
+     "Provincia de Isla del Príncipe Eduardo",
+     "Prince Edward Island"
+    ],
+    "Quebec": [
+     "Quebec",
+     "Provincia de Quebec"
+    ],
+    "Saskatchewan": [
+     "Saskatchewan",
+     "Provincia de Saskatchewan"
+    ]
+   },
+   "us_state_capitals": {
+    "Montgomery": [
+     "Montgomery"
+    ],
+    "Juneau": [
+     "Juneau"
+    ],
+    "Phoenix": [
+     "Phoenix",
+     "Fénix",
+     "Ciudad de Fénix"
+    ],
+    "Little Rock": [
+     "Little Rock",
+     "La Pequeña Roca"
+    ],
+    "Sacramento": [
+     "Sacramento",
+     "La Ciudad Indomable",
+     "La Ciudad Capitolio",
+     "El Gran Tomate",
+     "Ciudad De Los Árboles",
+     "Ciudad De Camelia",
+     "Ciudad Río"
+    ],
+    "Denver": [
+     "Denver",
+     "Ciudad y Condado de Denver",
+     "Ciudad Reina de las Llanuras",
+     "Ciudad Reina del Oeste",
+     "Ciudad de Milla Alta"
+    ],
+    "Hartford": [
+     "Hartford"
+    ],
+    "Dover": [
+     "Dover"
+    ],
+    "Tallahassee": [
+     "Tallahassee"
+    ],
+    "Atlanta": [
+     "Atlanta",
+     "Atlanta GA",
+     "Atlanta City",
+     "Ciudad de Atlanta"
+    ],
+    "Honolulu": [
+     "Honolulu",
+     "Honolulú"
+    ],
+    "Boise": [
+     "Boise",
+     "Boise City"
+    ],
+    "Springfield": [
+     "Springfield"
+    ],
+    "Indianapolis": [
+     "Indianápolis",
+     "Encrucijada de América",
+     "Ciudad Circle",
+     "Capital Mundial de las Carreras",
+     "Capital Mundial del Deporte Amateur",
+     "Ciudad del Ferrocarril",
+     "Indianapolis"
+    ],
+    "Des Moines": [
+     "Des Moines"
+    ],
+    "Topeka": [
+     "Topeka"
+    ],
+    "Frankfort": [
+     "Frankfort"
+    ],
+    "Baton Rouge": [
+     "Baton Rouge",
+     "Bastón Rojo"
+    ],
+    "Augusta": [
+     "Augusta"
+    ],
+    "Annapolis": [
+     "Annapolis",
+     "Anapolis",
+     "Anápolis",
+     "Annápolis"
+    ],
+    "Boston": [
+     "Boston",
+     "La Cuna de la Libertad",
+     "La Atenas de América",
+     "La Ciudad que Camina",
+     "El Centro del Universo",
+     "Ciudad Puritana",
+     "La Cuna de la América Moderna"
+    ],
+    "Lansing": [
+     "Lansing"
+    ],
+    "Saint Paul": [
+     "Saint Paul",
+     "St Paul",
+     "St Paul Minnesota",
+     "St. Paul Minnesota",
+     "St. Paul"
+    ],
+    "Jackson": [
+     "Jackson"
+    ],
+    "Jefferson City": [
+     "Jefferson City"
+    ],
+    "Helena": [
+     "Helena"
+    ],
+    "Lincoln": [
+     "Lincoln"
+    ],
+    "Carson City": [
+     "Carson City",
+     "Ciudad de Carson"
+    ],
+    "Concord": [
+     "Concord"
+    ],
+    "Trenton": [
+     "Trenton"
+    ],
+    "Santa Fe": [
+     "Santa Fe",
+     "Santa Fe de Analco"
+    ],
+    "Albany": [
+     "Albany"
+    ],
+    "Raleigh": [
+     "Raleigh"
+    ],
+    "Bismarck": [
+     "Bismarck"
+    ],
+    "Columbus": [
+     "Columbus",
+     "La Ciudad del Descubrimiento",
+     "Capital del Arte Indie",
+     "Ciudad del Arco"
+    ],
+    "Oklahoma City": [
+     "Oklahoma City",
+     "Ciudad de Oklahoma"
+    ],
+    "Salem": [
+     "Salem"
+    ],
+    "Harrisburg": [
+     "Harrisburg"
+    ],
+    "Providence": [
+     "Providence"
+    ],
+    "Columbia": [
+     "Columbia"
+    ],
+    "Pierre": [
+     "Pierre"
+    ],
+    "Nashville": [
+     "Nashville"
+    ],
+    "Austin": [
+     "Austin"
+    ],
+    "Salt Lake City": [
+     "Salt Lake City"
+    ],
+    "Montpelier": [
+     "Montpelier"
+    ],
+    "Richmond": [
+     "Richmond",
+     "Ciudad de Richmond"
+    ],
+    "Olympia": [
+     "Olympia"
+    ],
+    "Charleston": [
+     "Charleston"
+    ],
+    "Madison": [
+     "Madison"
+    ],
+    "Cheyenne": [
+     "Cheyenne"
+    ]
+   },
+   "eu_member_states": {
+    "Austria": [
+     "Austria",
+     "República de Austria"
+    ],
+    "Belgium": [
+     "Bélgica",
+     "Reino de Bélgica",
+     "Belgium"
+    ],
+    "Bulgaria": [
+     "Bulgaria",
+     "República de Bulgaria"
+    ],
+    "Croatia": [
+     "Croacia",
+     "República de Croacia",
+     "Croatia"
+    ],
+    "Cyprus": [
+     "Chipre",
+     "República de Chipre",
+     "Cyprus"
+    ],
+    "Czechia": [
+     "República Checa",
+     "Bohemia",
+     "Chequia",
+     "Czechia",
+     "Czech Republic"
+    ],
+    "Denmark": [
+     "Dinamarca",
+     "Denmark"
+    ],
+    "Estonia": [
+     "Estonia",
+     "República de Estonia"
+    ],
+    "Finland": [
+     "Finlandia",
+     "República de Finlandia",
+     "Finland"
+    ],
+    "France": [
+     "Francia",
+     "República Francesa",
+     "France"
+    ],
+    "Germany": [
+     "Alemania",
+     "República Federal de Alemania",
+     "Germany"
+    ],
+    "Greece": [
+     "Grecia",
+     "República Helénica",
+     "Hélade",
+     "Hellás",
+     "Greece"
+    ],
+    "Hungary": [
+     "Hungría",
+     "Hungary"
+    ],
+    "Ireland": [
+     "Irlanda",
+     "República de Irlanda",
+     "Ireland"
+    ],
+    "Italy": [
+     "Italia",
+     "República Italiana",
+     "Italy"
+    ],
+    "Latvia": [
+     "Letonia",
+     "República de Letonia",
+     "Latvia"
+    ],
+    "Lithuania": [
+     "Lituania",
+     "República de Lituania",
+     "Lithuania"
+    ],
+    "Luxembourg": [
+     "Luxemburgo",
+     "Gran Ducado de Luxemburgo",
+     "Luxembourg"
+    ],
+    "Malta": [
+     "Malta",
+     "República de Malta"
+    ],
+    "Netherlands": [
+     "Países Bajos",
+     "Holanda",
+     "Los Países Bajos",
+     "Paises Bajos",
+     "Los Paises Bajos",
+     "Neerlandia",
+     "Netherlands",
+     "The Netherlands"
+    ],
+    "Poland": [
+     "Polonia",
+     "República de Polonia",
+     "Poland"
+    ],
+    "Portugal": [
+     "Portugal",
+     "República de Portugal"
+    ],
+    "Romania": [
+     "Rumania",
+     "Rumanía",
+     "Romania"
+    ],
+    "Slovakia": [
+     "Eslovaquia",
+     "República Eslovaca",
+     "Slovakia"
+    ],
+    "Slovenia": [
+     "Eslovenia",
+     "República de Eslovenia",
+     "Slovenia"
+    ],
+    "Spain": [
+     "España",
+     "Reino de España",
+     "Spain"
+    ],
+    "Sweden": [
+     "Suecia",
+     "Reino de Suecia",
+     "Sweden"
+    ]
+   },
+   "greek_letters": {
+    "Alpha": [
+     "Alfa",
+     "Alpha"
+    ],
+    "Beta": [
+     "Beta"
+    ],
+    "Gamma": [
+     "Gamma"
+    ],
+    "Delta": [
+     "Delta"
+    ],
+    "Epsilon": [
+     "Épsilon",
+     "Epsilon"
+    ],
+    "Zeta": [
+     "Zeta",
+     "Dseta"
+    ],
+    "Eta": [
+     "Eta"
+    ],
+    "Theta": [
+     "Theta"
+    ],
+    "Iota": [
+     "Iota"
+    ],
+    "Kappa": [
+     "Kappa",
+     "Cappa"
+    ],
+    "Lambda": [
+     "Lambda"
+    ],
+    "Mu": [
+     "Mu",
+     "My"
+    ],
+    "Nu": [
+     "Nu",
+     "Ny"
+    ],
+    "Xi": [
+     "Xi"
+    ],
+    "Omicron": [
+     "Ómicron",
+     "Omicron"
+    ],
+    "Pi": [
+     "Pi"
+    ],
+    "Rho": [
+     "Rho",
+     "Ro"
+    ],
+    "Sigma": [
+     "Sigma"
+    ],
+    "Tau": [
+     "Tau"
+    ],
+    "Upsilon": [
+     "Ípsilon",
+     "Ipsilon",
+     "Úpsilon",
+     "Upsilon"
+    ],
+    "Phi": [
+     "Fi",
+     "Phi"
+    ],
+    "Chi": [
+     "Ji",
+     "Chi"
+    ],
+    "Psi": [
+     "Psi"
+    ],
+    "Omega": [
+     "Omega"
+    ]
+   },
+   "zodiac_signs": {
+    "Aries": [
+     "Aries"
+    ],
+    "Taurus": [
+     "Tauro",
+     "Taurus"
+    ],
+    "Gemini": [
+     "Géminis",
+     "Geminis",
+     "Gemini"
+    ],
+    "Cancer": [
+     "Cáncer",
+     "Cancer"
+    ],
+    "Leo": [
+     "Leo"
+    ],
+    "Virgo": [
+     "Virgo"
+    ],
+    "Libra": [
+     "Libra"
+    ],
+    "Scorpio": [
+     "Escorpio",
+     "Escorpión",
+     "Escorpion",
+     "Scorpio"
+    ],
+    "Sagittarius": [
+     "Sagitario",
+     "Sagittarius"
+    ],
+    "Capricorn": [
+     "Capricornio",
+     "Capricorn"
+    ],
+    "Aquarius": [
+     "Acuario",
+     "Aquarius"
+    ],
+    "Pisces": [
+     "Piscis",
+     "Pisces"
+    ]
+   },
+   "months": {
+    "January": [
+     "enero",
+     "Enero",
+     "mes de Jano",
+     "Mes de Jano",
+     "mes del dios Jano",
+     "Mes del dios Jano",
+     "primer mes",
+     "Primer mes",
+     "mes primero",
+     "Mes primero",
+     "mes del dios de las puertas",
+     "Mes del dios de las puertas",
+     "mes de las puertas",
+     "Mes de las puertas",
+     "mes de los portales",
+     "Mes de los portales",
+     "mes del dios de los portales",
+     "Mes del dios de los portales",
+     "janero",
+     "Janero",
+     "January"
+    ],
+    "February": [
+     "febrero",
+     "Febrero",
+     "mes de las februas",
+     "Mes de las februas",
+     "segundo mes",
+     "Segundo mes",
+     "mes segundo",
+     "Mes segundo",
+     "mes bisiesto",
+     "Mes bisiesto",
+     "February"
+    ],
+    "March": [
+     "marzo",
+     "Marzo",
+     "mes de Marte",
+     "Mes de Marte",
+     "mes del dios Marte",
+     "Mes del dios Marte",
+     "mes tercero",
+     "Mes tercero",
+     "tercer mes",
+     "Tercer mes",
+     "mes del dios de la guerra",
+     "Mes del dios de la guerra",
+     "March"
+    ],
+    "April": [
+     "abril",
+     "Abril",
+     "cuarto mes",
+     "Cuarto mes",
+     "mes cuarto",
+     "Mes cuarto",
+     "mes de los brotes",
+     "Mes de los brotes",
+     "mes de la apertura",
+     "Mes de la apertura",
+     "April"
+    ],
+    "May": [
+     "mayo",
+     "Mayo",
+     "mes de mayo",
+     "Mes de mayo",
+     "mes floreal",
+     "Mes floreal",
+     "mes de las flores",
+     "Mes de las flores",
+     "mes de María",
+     "Mes de María",
+     "Maius",
+     "Maius mensis",
+     "mes de Maya",
+     "Mes de Maya",
+     "mes quinto",
+     "Mes quinto",
+     "quinto mes",
+     "Quinto mes",
+     "mes de Maia",
+     "Mes de Maia",
+     "May"
+    ],
+    "June": [
+     "junio",
+     "Junio",
+     "mes de Juno",
+     "Mes de Juno",
+     "sexto mes",
+     "Sexto mes",
+     "mes sexto",
+     "Mes sexto",
+     "June"
+    ],
+    "July": [
+     "julio",
+     "Julio",
+     "mes de Julio César",
+     "Mes de Julio César",
+     "séptimo mes",
+     "Séptimo mes",
+     "mes séptimo",
+     "Mes séptimo",
+     "July"
+    ],
+    "August": [
+     "agosto",
+     "Agosto",
+     "mes de Augusto",
+     "Mes de Augusto",
+     "octavo mes",
+     "Octavo mes",
+     "mes octavo",
+     "Mes octavo",
+     "mes de Octavio Augusto",
+     "Mes de Octavio Augusto",
+     "August"
+    ],
+    "September": [
+     "septiembre",
+     "Septiembre",
+     "setiembre",
+     "Setiembre",
+     "mes noveno",
+     "Mes noveno",
+     "mes nono",
+     "Mes nono",
+     "noveno mes",
+     "Noveno mes",
+     "nono mes",
+     "Nono mes",
+     "September"
+    ],
+    "October": [
+     "octubre",
+     "Octubre",
+     "otubre",
+     "Otubre",
+     "décimo mes",
+     "Décimo mes",
+     "mes décimo",
+     "Mes décimo",
+     "ochubre",
+     "Ochubre",
+     "October"
+    ],
+    "November": [
+     "noviembre",
+     "Noviembre",
+     "undécimo mes",
+     "Undécimo mes",
+     "mes undécimo",
+     "Mes undécimo",
+     "penúltimo mes",
+     "Penúltimo mes",
+     "mes decimoprimero",
+     "Mes decimoprimero",
+     "decimoprimer mes",
+     "Decimoprimer mes",
+     "mes penúltimo",
+     "Mes penúltimo",
+     "November"
+    ],
+    "December": [
+     "diciembre",
+     "Diciembre",
+     "duodécimo mes",
+     "Duodécimo mes",
+     "decimosegundo mes",
+     "Decimosegundo mes",
+     "mes duodécimo",
+     "Mes duodécimo",
+     "mes decimosegundo",
+     "Mes decimosegundo",
+     "último mes",
+     "Último mes",
+     "December"
+    ]
+   },
+   "south_american_countries": {
+    "Argentina": [
+     "Argentina",
+     "República Argentina",
+     "Nación Argentina"
+    ],
+    "Bolivia": [
+     "Bolivia",
+     "República de Bolivia",
+     "Estado Plurinacional de Bolivia"
+    ],
+    "Brazil": [
+     "Brasil",
+     "República Federativa de Brasil",
+     "República Federativa del Brasil",
+     "Brazil"
+    ],
+    "Chile": [
+     "Chile",
+     "República de Chile"
+    ],
+    "Colombia": [
+     "Colombia",
+     "República de Colombia"
+    ],
+    "Ecuador": [
+     "Ecuador",
+     "el Ecuador",
+     "El Ecuador",
+     "Estado Ecuatoriano"
+    ],
+    "Guyana": [
+     "Guyana",
+     "República Cooperativa de Guyana"
+    ],
+    "Paraguay": [
+     "Paraguay",
+     "República del Paraguay",
+     "República de Paraguay"
+    ],
+    "Peru": [
+     "Perú",
+     "República del Perú",
+     "Peru"
+    ],
+    "Suriname": [
+     "Surinam",
+     "República de Surinam",
+     "Suriname"
+    ],
+    "Uruguay": [
+     "Uruguay",
+     "República Oriental de Uruguay"
+    ],
+    "Venezuela": [
+     "Venezuela",
+     "RB Venezuela",
+     "Estados Unidos de Venezuela",
+     "República Bolivariana de Venezuela",
+     "República de Venezuela"
+    ]
+   },
+   "continents": {
+    "Africa": [
+     "África",
+     "Africa",
+     "continente africano",
+     "Continente africano"
+    ],
+    "Antarctica": [
+     "Antártida",
+     "Antártica",
+     "continente austral",
+     "Continente austral",
+     "continente antártico",
+     "Continente antártico",
+     "Antártico",
+     "Antártida o Antártica",
+     "Antártica o Antártida",
+     "Antarctica"
+    ],
+    "Asia": [
+     "Asia",
+     "continente asiático",
+     "Continente asiático",
+     "continente de Asia",
+     "Continente de Asia",
+     "Asia continental"
+    ],
+    "Australia": [
+     "Australia",
+     "continente australiano",
+     "Continente australiano",
+     "Oceanía",
+     "Australia y Oceania",
+     "Oceania y Australia",
+     "Australia y Oceanía",
+     "Oceanía y Australia",
+     "Oceania"
+    ],
+    "Europe": [
+     "Europa",
+     "continente europeo",
+     "Continente europeo",
+     "Europe"
+    ],
+    "North America": [
+     "América del Norte",
+     "America del Norte y America Central",
+     "Norteamérica",
+     "América septentrional",
+     "Norte América",
+     "Norteamerica",
+     "North America"
+    ],
+    "South America": [
+     "América del Sur",
+     "Sudamérica",
+     "Suramérica",
+     "Sudamerica",
+     "América del Sud",
+     "América meridional",
+     "South America"
+    ]
+   },
+   "australian_states": {
+    "New South Wales": [
+     "Nueva Gales del Sur",
+     "Estado de Nueva Gales del Sur",
+     "New South Wales"
+    ],
+    "Queensland": [
+     "Queensland",
+     "Estado de Queensland"
+    ],
+    "South Australia": [
+     "Australia Meridional",
+     "South Australia",
+     "Australia del Sur",
+     "Estado de Australia Meridional"
+    ],
+    "Tasmania": [
+     "Tasmania",
+     "Tasmana",
+     "Van Diemen",
+     "Tasmanos",
+     "Estado de Tasmania"
+    ],
+    "Victoria": [
+     "Victoria",
+     "Estado de Victoria"
+    ],
+    "Western Australia": [
+     "Australia Occidental",
+     "Estado de Australia Occidental",
+     "Western Australia"
+    ]
+   }
+  },
+  "fr": {
+   "us_states": {
+    "Alabama": [
+     "Alabama"
+    ],
+    "Alaska": [
+     "Alaska",
+     "État de l'Alaska"
+    ],
+    "Arizona": [
+     "Arizona"
+    ],
+    "Arkansas": [
+     "Arkansas"
+    ],
+    "California": [
+     "Californie",
+     "État doré",
+     "l'État doré",
+     "L'État doré",
+     "California"
+    ],
+    "Colorado": [
+     "Colorado"
+    ],
+    "Connecticut": [
+     "Connecticut"
+    ],
+    "Delaware": [
+     "Delaware"
+    ],
+    "Florida": [
+     "Floride",
+     "État de Floride",
+     "Florida"
+    ],
+    "Georgia": [
+     "Géorgie",
+     "État de Géorgie",
+     "Georgia"
+    ],
+    "Hawaii": [
+     "Hawaï",
+     "Hawaii"
+    ],
+    "Idaho": [
+     "Idaho"
+    ],
+    "Illinois": [
+     "Illinois",
+     "État de l'Illinois",
+     "État d'Illinois",
+     "US-IL"
+    ],
+    "Indiana": [
+     "Indiana",
+     "État d'Indiana"
+    ],
+    "Iowa": [
+     "Iowa",
+     "État de l'Iowa",
+     "US-IA"
+    ],
+    "Kansas": [
+     "Kansas"
+    ],
+    "Kentucky": [
+     "Kentucky",
+     "US-KY",
+     "État de l'herbe bleue"
+    ],
+    "Louisiana": [
+     "Louisiane",
+     "État de la Louisiane",
+     "État de Louisiane",
+     "la Louisiane",
+     "La Louisiane",
+     "État du Pélican",
+     "Louisiana"
+    ],
+    "Maine": [
+     "Maine"
+    ],
+    "Maryland": [
+     "Maryland"
+    ],
+    "Massachusetts": [
+     "Massachusetts"
+    ],
+    "Michigan": [
+     "Michigan",
+     "État du Michigan"
+    ],
+    "Minnesota": [
+     "Minnesota",
+     "L'Étoile du Nord"
+    ],
+    "Mississippi": [
+     "Mississippi",
+     "État du Mississippi"
+    ],
+    "Missouri": [
+     "Missouri",
+     "État du Missouri"
+    ],
+    "Montana": [
+     "Montana"
+    ],
+    "Nebraska": [
+     "Nebraska",
+     "État du Nebraska",
+     "US-NE"
+    ],
+    "Nevada": [
+     "Nevada"
+    ],
+    "New Hampshire": [
+     "New Hampshire",
+     "Nouveau-Hampshire"
+    ],
+    "New Jersey": [
+     "New Jersey",
+     "Nouvelle-Jersey"
+    ],
+    "New Mexico": [
+     "Nouveau-Mexique",
+     "Nouveau Mexique",
+     "État du Nouveau-Mexique",
+     "New Mexico"
+    ],
+    "New York": [
+     "New York",
+     "US-NY",
+     "État de New York",
+     "État de l'Empire"
+    ],
+    "North Carolina": [
+     "Caroline du Nord",
+     "North Carolina"
+    ],
+    "North Dakota": [
+     "Dakota du Nord",
+     "État du Dakota du Nord",
+     "État des Jardins de la paix",
+     "US-ND",
+     "North Dakota"
+    ],
+    "Ohio": [
+     "Ohio"
+    ],
+    "Oklahoma": [
+     "Oklahoma"
+    ],
+    "Oregon": [
+     "Oregon",
+     "Orégon",
+     "État Castor",
+     "US-OR"
+    ],
+    "Pennsylvania": [
+     "Pennsylvanie",
+     "État clef-de-voûte",
+     "État de Pennsylvanie",
+     "Commonwealth de Pennsylvanie",
+     "Pennsylvania"
+    ],
+    "Rhode Island": [
+     "Rhode Island",
+     "Rhode Island and Providence Plantations"
+    ],
+    "South Carolina": [
+     "Caroline du Sud",
+     "État de la Caroline du Sud",
+     "État de Caroline du Sud",
+     "South Carolina"
+    ],
+    "South Dakota": [
+     "Dakota du Sud",
+     "État du Mont Rushmore",
+     "South Dakota"
+    ],
+    "Tennessee": [
+     "Tennessee",
+     "État du Tennessee"
+    ],
+    "Texas": [
+     "Texas"
+    ],
+    "Utah": [
+     "Utah",
+     "État de l'Utah",
+     "État d'Utah",
+     "État mormon",
+     "US-UT"
+    ],
+    "Vermont": [
+     "Vermont",
+     "État du Vermont"
+    ],
+    "Virginia": [
+     "Virginie",
+     "Commonwealth de Virginie",
+     "Virginia"
+    ],
+    "Washington": [
+     "Washington",
+     "État de Washington",
+     "État à feuilles persistantes",
+     "US-WA"
+    ],
+    "West Virginia": [
+     "Virginie-Occidentale",
+     "Virginie de l'Ouest",
+     "West Virginia"
+    ],
+    "Wisconsin": [
+     "Wisconsin"
+    ],
+    "Wyoming": [
+     "Wyoming",
+     "État du Wyoming"
+    ]
+   },
+   "chemical_elements": {
+    "Hydrogen": [
+     "hydrogène",
+     "Hydrogène",
+     "Hydrogen"
+    ],
+    "Helium": [
+     "hélium",
+     "Hélium",
+     "Helium"
+    ],
+    "Lithium": [
+     "lithium",
+     "Lithium"
+    ],
+    "Beryllium": [
+     "béryllium",
+     "Béryllium",
+     "glucinium",
+     "Glucinium",
+     "Beryllium"
+    ],
+    "Boron": [
+     "bore",
+     "Bore",
+     "boracium",
+     "Boracium",
+     "Boron"
+    ],
+    "Carbon": [
+     "carbone",
+     "Carbone",
+     "Carbon"
+    ],
+    "Nitrogen": [
+     "azote",
+     "Azote",
+     "nitrogène",
+     "Nitrogène",
+     "Nitrogen"
+    ],
+    "Oxygen": [
+     "oxygène",
+     "Oxygène",
+     "atome d'oxygène",
+     "Atome d'oxygène",
+     "Oxygen"
+    ],
+    "Fluorine": [
+     "fluor",
+     "Fluor",
+     "Fluorine"
+    ],
+    "Neon": [
+     "néon",
+     "Néon",
+     "Neon"
+    ],
+    "Sodium": [
+     "sodium",
+     "Sodium"
+    ],
+    "Magnesium": [
+     "magnésium",
+     "Magnésium",
+     "magnesium",
+     "Magnesium"
+    ],
+    "Aluminium": [
+     "aluminium",
+     "Aluminium",
+     "Aluminum"
+    ],
+    "Silicon": [
+     "silicium",
+     "Silicium",
+     "Silicon"
+    ],
+    "Phosphorus": [
+     "phosphore",
+     "Phosphore",
+     "Phosphorus"
+    ],
+    "Sulfur": [
+     "soufre",
+     "Soufre",
+     "Sulfur",
+     "Sulphur"
+    ],
+    "Chlorine": [
+     "chlore",
+     "Chlore",
+     "bertholite",
+     "Bertholite",
+     "Chlorine"
+    ],
+    "Argon": [
+     "argon",
+     "Argon"
+    ],
+    "Potassium": [
+     "potassium",
+     "Potassium"
+    ],
+    "Calcium": [
+     "calcium",
+     "Calcium"
+    ],
+    "Scandium": [
+     "scandium",
+     "Scandium"
+    ],
+    "Titanium": [
+     "titane",
+     "Titane",
+     "Titanium"
+    ],
+    "Vanadium": [
+     "vanadium",
+     "Vanadium"
+    ],
+    "Chromium": [
+     "chrome",
+     "Chrome",
+     "Chromium"
+    ],
+    "Manganese": [
+     "manganèse",
+     "Manganèse",
+     "Manganese"
+    ],
+    "Iron": [
+     "fer",
+     "Fer",
+     "Iron"
+    ],
+    "Cobalt": [
+     "cobalt",
+     "Cobalt"
+    ],
+    "Nickel": [
+     "nickel",
+     "Nickel"
+    ],
+    "Copper": [
+     "cuivre",
+     "Cuivre",
+     "Tatum-T",
+     "Copper"
+    ],
+    "Zinc": [
+     "zinc",
+     "Zinc"
+    ],
+    "Gallium": [
+     "gallium",
+     "Gallium"
+    ],
+    "Germanium": [
+     "germanium",
+     "Germanium"
+    ],
+    "Arsenic": [
+     "arsenic",
+     "Arsenic"
+    ],
+    "Selenium": [
+     "sélénium",
+     "Sélénium",
+     "selenium",
+     "Selenium"
+    ],
+    "Bromine": [
+     "brome",
+     "Brome",
+     "Bromine"
+    ],
+    "Krypton": [
+     "krypton",
+     "Krypton"
+    ],
+    "Rubidium": [
+     "rubidium",
+     "Rubidium"
+    ],
+    "Strontium": [
+     "strontium",
+     "Strontium"
+    ],
+    "Yttrium": [
+     "yttrium",
+     "Yttrium"
+    ],
+    "Zirconium": [
+     "zirconium",
+     "Zirconium"
+    ],
+    "Niobium": [
+     "niobium",
+     "Niobium",
+     "columbium",
+     "Columbium"
+    ],
+    "Molybdenum": [
+     "molybdène",
+     "Molybdène",
+     "molybdène élémental",
+     "Molybdène élémental",
+     "molybdène métallique",
+     "Molybdène métallique",
+     "atome de molybdène",
+     "Atome de molybdène",
+     "Molybdenum"
+    ],
+    "Technetium": [
+     "technétium",
+     "Technétium",
+     "panormium",
+     "Panormium",
+     "masurium",
+     "Masurium",
+     "technetium",
+     "Technetium",
+     "ékamanganèse",
+     "Ékamanganèse"
+    ],
+    "Ruthenium": [
+     "ruthénium",
+     "Ruthénium",
+     "vestium",
+     "Vestium",
+     "ruthenium",
+     "Ruthenium"
+    ],
+    "Rhodium": [
+     "rhodium",
+     "Rhodium"
+    ],
+    "Palladium": [
+     "palladium",
+     "Palladium"
+    ],
+    "Silver": [
+     "argent",
+     "Argent",
+     "Silver"
+    ],
+    "Cadmium": [
+     "cadmium",
+     "Cadmium"
+    ],
+    "Indium": [
+     "indium",
+     "Indium"
+    ],
+    "Tin": [
+     "étain",
+     "Étain",
+     "Tin"
+    ],
+    "Antimony": [
+     "antimoine",
+     "Antimoine",
+     "Antimony"
+    ],
+    "Tellurium": [
+     "tellure",
+     "Tellure",
+     "Tellurium"
+    ],
+    "Iodine": [
+     "iode",
+     "Iode",
+     "Iodine"
+    ],
+    "Xenon": [
+     "xénon",
+     "Xénon",
+     "xenon",
+     "Xenon"
+    ],
+    "Caesium": [
+     "césium",
+     "Césium",
+     "cesium",
+     "Cesium",
+     "cæsium",
+     "Cæsium",
+     "Caesium"
+    ],
+    "Barium": [
+     "baryum",
+     "Baryum",
+     "Barium"
+    ],
+    "Lanthanum": [
+     "lanthane",
+     "Lanthane",
+     "lanthanum métallique",
+     "Lanthanum métallique",
+     "Lanthanum"
+    ],
+    "Cerium": [
+     "cérium",
+     "Cérium",
+     "Cerium"
+    ],
+    "Praseodymium": [
+     "praséodyme",
+     "Praséodyme",
+     "Praseodymium"
+    ],
+    "Neodymium": [
+     "néodyme",
+     "Néodyme",
+     "Neodymium"
+    ],
+    "Promethium": [
+     "prométhium",
+     "Prométhium",
+     "prométhéum",
+     "Prométhéum",
+     "Promethium"
+    ],
+    "Samarium": [
+     "samarium",
+     "Samarium"
+    ],
+    "Europium": [
+     "europium",
+     "Europium"
+    ],
+    "Gadolinium": [
+     "gadolinium",
+     "Gadolinium",
+     "gadolinum",
+     "Gadolinum",
+     "gadolininum",
+     "Gadolininum"
+    ],
+    "Terbium": [
+     "terbium",
+     "Terbium"
+    ],
+    "Dysprosium": [
+     "dysprosium",
+     "Dysprosium"
+    ],
+    "Holmium": [
+     "holmium",
+     "Holmium"
+    ],
+    "Erbium": [
+     "erbium",
+     "Erbium"
+    ],
+    "Thulium": [
+     "thulium",
+     "Thulium"
+    ],
+    "Ytterbium": [
+     "ytterbium",
+     "Ytterbium"
+    ],
+    "Lutetium": [
+     "lutécium",
+     "Lutécium",
+     "cassiopium",
+     "Cassiopium",
+     "lutetium",
+     "Lutetium"
+    ],
+    "Hafnium": [
+     "hafnium",
+     "Hafnium"
+    ],
+    "Tantalum": [
+     "tantale",
+     "Tantale",
+     "Tantalum"
+    ],
+    "Tungsten": [
+     "tungstène",
+     "Tungstène",
+     "wolfram",
+     "Wolfram",
+     "Tungsten"
+    ],
+    "Rhenium": [
+     "rhénium",
+     "Rhénium",
+     "nipponium",
+     "Nipponium",
+     "Rhenium"
+    ],
+    "Osmium": [
+     "osmium",
+     "Osmium"
+    ],
+    "Iridium": [
+     "iridium",
+     "Iridium"
+    ],
+    "Platinum": [
+     "platine",
+     "Platine",
+     "Platinum"
+    ],
+    "Gold": [
+     "or",
+     "Or",
+     "Gold"
+    ],
+    "Mercury": [
+     "mercure",
+     "Mercure",
+     "vif-argent",
+     "Vif-argent",
+     "hydrargyrum",
+     "Hydrargyrum",
+     "Mercury"
+    ],
+    "Thallium": [
+     "thallium",
+     "Thallium"
+    ],
+    "Lead": [
+     "plomb",
+     "Plomb",
+     "Lead"
+    ],
+    "Bismuth": [
+     "bismuth",
+     "Bismuth"
+    ],
+    "Polonium": [
+     "polonium",
+     "Polonium"
+    ],
+    "Astatine": [
+     "astate",
+     "Astate",
+     "Astatine"
+    ],
+    "Radon": [
+     "radon",
+     "Radon"
+    ],
+    "Francium": [
+     "francium",
+     "Francium",
+     "eka-césium",
+     "Eka-césium",
+     "catium",
+     "Catium"
+    ],
+    "Radium": [
+     "radium",
+     "Radium"
+    ],
+    "Actinium": [
+     "actinium",
+     "Actinium",
+     "emanium",
+     "Emanium"
+    ],
+    "Thorium": [
+     "thorium",
+     "Thorium"
+    ],
+    "Protactinium": [
+     "protactinium",
+     "Protactinium",
+     "protoactinium",
+     "Protoactinium",
+     "brevium",
+     "Brevium"
+    ],
+    "Uranium": [
+     "uranium",
+     "Uranium"
+    ],
+    "Neptunium": [
+     "neptunium",
+     "Neptunium"
+    ],
+    "Plutonium": [
+     "plutonium",
+     "Plutonium"
+    ],
+    "Americium": [
+     "américium",
+     "Américium",
+     "Americium"
+    ],
+    "Curium": [
+     "curium",
+     "Curium"
+    ],
+    "Berkelium": [
+     "berkélium",
+     "Berkélium",
+     "Berkelium"
+    ],
+    "Californium": [
+     "californium",
+     "Californium"
+    ],
+    "Einsteinium": [
+     "einsteinium",
+     "Einsteinium"
+    ],
+    "Fermium": [
+     "fermium",
+     "Fermium"
+    ],
+    "Mendelevium": [
+     "mendélévium",
+     "Mendélévium",
+     "Mendelevium"
+    ],
+    "Nobelium": [
+     "nobélium",
+     "Nobélium",
+     "Nobelium"
+    ],
+    "Lawrencium": [
+     "lawrencium",
+     "Lawrencium"
+    ],
+    "Rutherfordium": [
+     "rutherfordium",
+     "Rutherfordium",
+     "kourchatovium",
+     "Kourchatovium",
+     "kourtchatovium",
+     "Kourtchatovium"
+    ],
+    "Dubnium": [
+     "dubnium",
+     "Dubnium"
+    ],
+    "Seaborgium": [
+     "seaborgium",
+     "Seaborgium"
+    ],
+    "Bohrium": [
+     "bohrium",
+     "Bohrium"
+    ],
+    "Hassium": [
+     "hassium",
+     "Hassium"
+    ],
+    "Meitnerium": [
+     "meitnérium",
+     "Meitnérium",
+     "Meitnerium"
+    ],
+    "Darmstadtium": [
+     "darmstadtium",
+     "Darmstadtium"
+    ],
+    "Roentgenium": [
+     "roentgenium",
+     "Roentgenium"
+    ],
+    "Copernicium": [
+     "copernicium",
+     "Copernicium"
+    ],
+    "Nihonium": [
+     "nihonium",
+     "Nihonium",
+     "ununtrium",
+     "Ununtrium"
+    ],
+    "Flerovium": [
+     "flérovium",
+     "Flérovium",
+     "ununquadium",
+     "Ununquadium",
+     "Flerovium"
+    ],
+    "Moscovium": [
+     "moscovium",
+     "Moscovium",
+     "ununpentium",
+     "Ununpentium"
+    ],
+    "Livermorium": [
+     "livermorium",
+     "Livermorium",
+     "ununhexium",
+     "Ununhexium"
+    ],
+    "Tennessine": [
+     "tennesse",
+     "Tennesse",
+     "eka-astatine",
+     "Eka-astatine",
+     "ununseptium",
+     "Ununseptium",
+     "Tennessine"
+    ],
+    "Oganesson": [
+     "oganesson",
+     "Oganesson",
+     "eka-radon",
+     "Eka-radon",
+     "ununoctium",
+     "Ununoctium"
+    ]
+   },
+   "african_countries": {
+    "Algeria": [
+     "Algérie",
+     "République algérienne démocratique et populaire",
+     "Algerie",
+     "Dzayer",
+     "République algérienne démocratique populaire",
+     "Algeria"
+    ],
+    "Angola": [
+     "Angola",
+     "république d'Angola",
+     "République d'Angola"
+    ],
+    "Benin": [
+     "Bénin",
+     "République du Bénin",
+     "la République du Bénin",
+     "La République du Bénin",
+     "Benin"
+    ],
+    "Botswana": [
+     "Botswana",
+     "la République du Botswana",
+     "La République du Botswana"
+    ],
+    "Burkina Faso": [
+     "Burkina Faso",
+     "Burkina",
+     "le Burkina Faso",
+     "Le Burkina Faso",
+     "Burk. Faso",
+     "Pays des Hommes intègres"
+    ],
+    "Burundi": [
+     "Burundi",
+     "République du Burundi",
+     "la République du Burundi",
+     "La République du Burundi"
+    ],
+    "Cabo Verde": [
+     "Cap-Vert",
+     "la République du Cap-Vert",
+     "La République du Cap-Vert",
+     "République du Cap-Vert",
+     "Cabo Verde",
+     "Cape Verde"
+    ],
+    "Cameroon": [
+     "Cameroun",
+     "République du Cameroun",
+     "la République du Cameroun",
+     "La République du Cameroun",
+     "Cameroon"
+    ],
+    "Central African Republic": [
+     "République centrafricaine",
+     "Centrafrique",
+     "la République",
+     "La République",
+     "Rep. Centrafrique",
+     "Central African Republic"
+    ],
+    "Chad": [
+     "Tchad",
+     "République du Tchad",
+     "la République du Tchad",
+     "La République du Tchad",
+     "Chad"
+    ],
+    "Comoros": [
+     "Comores",
+     "Union des Comores",
+     "l’Union des Comores",
+     "L’Union des Comores",
+     "Comoros"
+    ],
+    "Democratic Republic of the Congo": [
+     "République démocratique du Congo",
+     "RD Congo",
+     "Zaïre",
+     "RD du Congo",
+     "Rep. Dem. du Congo",
+     "Democratic Republic of the Congo",
+     "DR Congo",
+     "DRC"
+    ],
+    "Republic of the Congo": [
+     "République du Congo",
+     "Congo Brazza",
+     "Republic of the Congo",
+     "Congo"
+    ],
+    "Djibouti": [
+     "Djibouti",
+     "la République de Djibouti",
+     "La République de Djibouti"
+    ],
+    "Egypt": [
+     "Égypte",
+     "République arabe d'Égypte",
+     "Egypt"
+    ],
+    "Equatorial Guinea": [
+     "Guinée équatoriale",
+     "Guinée-Équatoriale",
+     "République de Guinée équatoriale",
+     "Guinée Équatoriale",
+     "Equatorial Guinea"
+    ],
+    "Eritrea": [
+     "Érythrée",
+     "Erythrée",
+     "État d'Érythrée",
+     "Eritrea"
+    ],
+    "Eswatini": [
+     "Eswatini",
+     "Royaume d'Eswatini",
+     "Ngwané",
+     "Royaume du Swaziland",
+     "Swaziland"
+    ],
+    "Ethiopia": [
+     "Éthiopie",
+     "République fédérale démocratique d'Éthiopie",
+     "la République démocratique fédérale d’Éthiopie",
+     "La République démocratique fédérale d’Éthiopie",
+     "Ethiopie",
+     "Ethiopia"
+    ],
+    "Gabon": [
+     "Gabon",
+     "République gabonaise",
+     "la République gabonaise",
+     "La République gabonaise",
+     "Le Gabon",
+     "République du Gabon"
+    ],
+    "Gambia": [
+     "Gambie",
+     "République de Gambie",
+     "Gambia",
+     "The Gambia"
+    ],
+    "Ghana": [
+     "Ghana",
+     "République du Ghana",
+     "la République du Ghana",
+     "La République du Ghana"
+    ],
+    "Guinea": [
+     "Guinée",
+     "Guinée-Conakry",
+     "République de Guinée",
+     "Guinea"
+    ],
+    "Guinea-Bissau": [
+     "Guinée-Bissau",
+     "Guinée-Bissao",
+     "Guinée Bissau",
+     "Guinée-bissao",
+     "la République de Guinée-Bissao",
+     "La République de Guinée-Bissao",
+     "la République de Guinée-Bissau",
+     "La République de Guinée-Bissau",
+     "Guinee Bissau",
+     "République de Guinée-Bissau",
+     "Guinea-Bissau"
+    ],
+    "Ivory Coast": [
+     "Côte d'Ivoire",
+     "Côte-d’Ivoire",
+     "Côte-d'Ivoire",
+     "république de Côte d’Ivoire",
+     "République de Côte d’Ivoire",
+     "Cote d'ivoire",
+     "Ivory Coast",
+     "Cote d'Ivoire"
+    ],
+    "Kenya": [
+     "Kenya",
+     "Kénya",
+     "la République du Kenya",
+     "La République du Kenya"
+    ],
+    "Lesotho": [
+     "Lesotho",
+     "le Royaume du Lesotho",
+     "Le Royaume du Lesotho"
+    ],
+    "Liberia": [
+     "Liberia",
+     "Libéria",
+     "la République du Libéria",
+     "La République du Libéria"
+    ],
+    "Libya": [
+     "Libye",
+     "l’État de Libye",
+     "L’État de Libye",
+     "Libya"
+    ],
+    "Madagascar": [
+     "Madagascar",
+     "la république de Madagascar",
+     "La république de Madagascar",
+     "république de Madagascar",
+     "République de Madagascar"
+    ],
+    "Malawi": [
+     "Malawi",
+     "République du Malawi",
+     "la République du Malawi",
+     "La République du Malawi"
+    ],
+    "Mali": [
+     "Mali",
+     "République du Mali"
+    ],
+    "Mauritania": [
+     "Mauritanie",
+     "République islamique de Mauritanie",
+     "la République islamique de Mauritanie",
+     "La République islamique de Mauritanie",
+     "Mauritania"
+    ],
+    "Mauritius": [
+     "Maurice",
+     "République de Maurice",
+     "île Maurice",
+     "Île Maurice",
+     "la République de Maurice",
+     "La République de Maurice",
+     "Ile Maurice",
+     "Mauritius"
+    ],
+    "Morocco": [
+     "Maroc",
+     "Royaume du Maroc",
+     "Morocco"
+    ],
+    "Mozambique": [
+     "Mozambique",
+     "république du Mozambique",
+     "République du Mozambique",
+     "la République du Mozambique",
+     "La République du Mozambique"
+    ],
+    "Namibia": [
+     "Namibie",
+     "République de Namibie",
+     "la République de Namibie",
+     "La République de Namibie",
+     "Namibia"
+    ],
+    "Niger": [
+     "Niger",
+     "République du Niger",
+     "la République du Niger",
+     "La République du Niger"
+    ],
+    "Nigeria": [
+     "Nigeria",
+     "Nigéria",
+     "République fédérale du Nigeria",
+     "République fédérale du Nigéria",
+     "République fédérale nigériane",
+     "la République fédérale du Nigéria",
+     "La République fédérale du Nigéria"
+    ],
+    "Rwanda": [
+     "Rwanda",
+     "République Rwandaise",
+     "la République du Rwanda",
+     "La République du Rwanda"
+    ],
+    "Sao Tome and Principe": [
+     "Sao Tomé-et-Principe",
+     "São Tomé et Príncipe",
+     "São Tomé e Príncipe",
+     "Saint-Thomas-et-Prince",
+     "Saint-Thomas-et-Île-du-Prince",
+     "la République démocratique de Sao Tomé-et-Principe",
+     "La République démocratique de Sao Tomé-et-Principe",
+     "Sao Tomé-et-principe",
+     "Sao Tome and Principe",
+     "São Tomé and Príncipe"
+    ],
+    "Senegal": [
+     "Sénégal",
+     "République du Sénégal",
+     "la République du Sénégal",
+     "La République du Sénégal",
+     "Senegal"
+    ],
+    "Seychelles": [
+     "Seychelles",
+     "République des Seychelles",
+     "Repiblik Sesel",
+     "la République des Seychelles",
+     "La République des Seychelles"
+    ],
+    "Sierra Leone": [
+     "Sierra Leone",
+     "République de Sierra Leone"
+    ],
+    "Somalia": [
+     "Somalie",
+     "la République fédérale de Somalie",
+     "La République fédérale de Somalie",
+     "Somalia"
+    ],
+    "South Africa": [
+     "Afrique du Sud",
+     "République sud-africaine",
+     "République d’Afrique du Sud",
+     "république sud-africaine",
+     "république d’Afrique du Sud",
+     "South Africa"
+    ],
+    "South Sudan": [
+     "Soudan du Sud",
+     "République du Soudan du Sud",
+     "Sud-Soudan",
+     "Soudan-du-Sud",
+     "Sud Soudan",
+     "South Sudan"
+    ],
+    "Sudan": [
+     "Soudan",
+     "la République du Soudan",
+     "La République du Soudan",
+     "Sudan"
+    ],
+    "Tanzania": [
+     "Tanzanie",
+     "république unie de Tanzanie",
+     "République unie de Tanzanie",
+     "république-unie de Tanzanie",
+     "République-unie de Tanzanie",
+     "la république unie de Tanzanie",
+     "La république unie de Tanzanie",
+     "Tanzania"
+    ],
+    "Togo": [
+     "Togo",
+     "République togolaise",
+     "la République togolaise",
+     "La République togolaise"
+    ],
+    "Tunisia": [
+     "Tunisie",
+     "République tunisienne",
+     "Tunisia"
+    ],
+    "Uganda": [
+     "Ouganda",
+     "République d'Ouganda",
+     "République de l'Ouganda",
+     "Uganda"
+    ],
+    "Zambia": [
+     "Zambie",
+     "République de Zambie",
+     "Zambia"
+    ],
+    "Zimbabwe": [
+     "Zimbabwe",
+     "Zimbabwé",
+     "République du Zimbabwe",
+     "République du Zimbabwé"
+    ]
+   },
+   "us_presidents": {
+    "George Washington": [
+     "George Washington"
+    ],
+    "John Adams": [
+     "John Adams",
+     "Adams, John"
+    ],
+    "Thomas Jefferson": [
+     "Thomas Jefferson"
+    ],
+    "James Madison": [
+     "James Madison"
+    ],
+    "James Monroe": [
+     "James Monroe"
+    ],
+    "John Quincy Adams": [
+     "John Quincy Adams"
+    ],
+    "Andrew Jackson": [
+     "Andrew Jackson"
+    ],
+    "Martin Van Buren": [
+     "Martin Van Buren"
+    ],
+    "William Henry Harrison": [
+     "William Henry Harrison"
+    ],
+    "John Tyler": [
+     "John Tyler"
+    ],
+    "James K. Polk": [
+     "James Knox Polk",
+     "James K. Polk",
+     "James Polk"
+    ],
+    "Zachary Taylor": [
+     "Zachary Taylor"
+    ],
+    "Millard Fillmore": [
+     "Millard Fillmore"
+    ],
+    "Franklin Pierce": [
+     "Franklin Pierce"
+    ],
+    "James Buchanan": [
+     "James Buchanan"
+    ],
+    "Abraham Lincoln": [
+     "Abraham Lincoln"
+    ],
+    "Andrew Johnson": [
+     "Andrew Johnson"
+    ],
+    "Ulysses S. Grant": [
+     "Ulysses S. Grant",
+     "Général Grant",
+     "Ulysses Grant",
+     "Ulysse S. Grant",
+     "Hiram Ulysses Grant",
+     "Ulysses Simpson Grant"
+    ],
+    "Rutherford B. Hayes": [
+     "Rutherford Birchard Hayes",
+     "Rutherford Hayes",
+     "Rutherford B. Hayes"
+    ],
+    "James A. Garfield": [
+     "James Abram Garfield",
+     "James Abraham Garfield",
+     "James A. Garfield",
+     "James Garfield"
+    ],
+    "Chester A. Arthur": [
+     "Chester Alan Arthur",
+     "Chester Arthur",
+     "Chester A. Arthur"
+    ],
+    "Grover Cleveland": [
+     "Grover Cleveland",
+     "Stephen Grover Cleveland",
+     "S. Grover Cleveland"
+    ],
+    "Benjamin Harrison": [
+     "Benjamin Harrison",
+     "Ben Harrison"
+    ],
+    "William McKinley": [
+     "William McKinley"
+    ],
+    "Theodore Roosevelt": [
+     "Theodore Roosevelt",
+     "Teddy Roosevelt",
+     "Théodore Roosevelt"
+    ],
+    "William Howard Taft": [
+     "William Howard Taft",
+     "William H. Taft",
+     "William Taft"
+    ],
+    "Woodrow Wilson": [
+     "Woodrow Wilson",
+     "T. Woodrow Wilson",
+     "Wilson, Thomas Woodrow",
+     "Thomas Woodrow Wilson",
+     "Président Wilson",
+     "Wilson, Woodrow"
+    ],
+    "Warren G. Harding": [
+     "Warren Gamaliel Harding",
+     "Warren Harding",
+     "Warren G. Harding"
+    ],
+    "Calvin Coolidge": [
+     "Calvin Coolidge",
+     "John Calvin Coolidge",
+     "J. Calvin Coolidge"
+    ],
+    "Herbert Hoover": [
+     "Herbert Hoover",
+     "Herbert C. Hoover",
+     "Herbert Clark Hoover"
+    ],
+    "Franklin D. Roosevelt": [
+     "Franklin Delano Roosevelt",
+     "Franklin D. Roosevelt",
+     "Franklin Roosevelt"
+    ],
+    "Harry S. Truman": [
+     "Harry S. Truman",
+     "Harry Truman",
+     "Truman, Harry"
+    ],
+    "Dwight D. Eisenhower": [
+     "Dwight David Eisenhower",
+     "Dwight D. Eisenhower",
+     "Dwight Eisenhower"
+    ],
+    "John F. Kennedy": [
+     "John Fitzgerald Kennedy",
+     "John F Kennedy",
+     "John F. Kennedy",
+     "John Kennedy"
+    ],
+    "Lyndon B. Johnson": [
+     "Lyndon B. Johnson",
+     "Lyndon Baines Johnson",
+     "Lyndon Johnson"
+    ],
+    "Richard Nixon": [
+     "Richard Nixon",
+     "Richard Milhous Nixon",
+     "Richard M. Nixon"
+    ],
+    "Gerald Ford": [
+     "Gerald Ford",
+     "Gerald R. Ford"
+    ],
+    "Jimmy Carter": [
+     "Jimmy Carter",
+     "James Earl Carter Junior",
+     "James Earl Carter Jr",
+     "Jimmi Carter"
+    ],
+    "Ronald Reagan": [
+     "Ronald Reagan"
+    ],
+    "George H. W. Bush": [
+     "George H. W. Bush",
+     "Président Bush père",
+     "Georges H.W. Bush",
+     "Bush père",
+     "George Bush père",
+     "Georges H. W. Bush",
+     "George H.W. Bush"
+    ],
+    "Bill Clinton": [
+     "Bill Clinton"
+    ],
+    "George W. Bush": [
+     "George W Bush",
+     "Georges W Bush",
+     "Georges W. Bush",
+     "George W. Bush"
+    ],
+    "Barack Obama": [
+     "Barack Obama"
+    ],
+    "Donald Trump": [
+     "Donald Trump",
+     "Donald J. Trump"
+    ],
+    "Joe Biden": [
+     "Joe Biden",
+     "Joseph Biden"
+    ]
+   },
+   "planets": {
+    "Mercury": [
+     "Mercure",
+     "Mercury"
+    ],
+    "Venus": [
+     "Vénus",
+     "Venus"
+    ],
+    "Earth": [
+     "Terre",
+     "La Terre",
+     "Earth"
+    ],
+    "Mars": [
+     "Mars"
+    ],
+    "Jupiter": [
+     "Jupiter"
+    ],
+    "Saturn": [
+     "Saturne",
+     "Saturn"
+    ],
+    "Uranus": [
+     "Uranus"
+    ],
+    "Neptune": [
+     "Neptune"
+    ]
+   },
+   "canadian_provinces": {
+    "Alberta": [
+     "Alberta"
+    ],
+    "British Columbia": [
+     "Colombie-Britannique",
+     "province de Colombie-Britannique",
+     "Province de Colombie-Britannique",
+     "British Columbia"
+    ],
+    "Manitoba": [
+     "Manitoba"
+    ],
+    "New Brunswick": [
+     "Nouveau-Brunswick",
+     "Province du Nouveau-Brunswick",
+     "CA-NB",
+     "New Brunswick"
+    ],
+    "Newfoundland and Labrador": [
+     "Terre-Neuve-et-Labrador",
+     "Newfoundland and Labrador"
+    ],
+    "Nova Scotia": [
+     "Nouvelle-Écosse",
+     "Nova Scotia"
+    ],
+    "Ontario": [
+     "Ontario",
+     "Province d'Ontario"
+    ],
+    "Prince Edward Island": [
+     "Île-du-Prince-Édouard",
+     "Province de l'Île-du-Prince-Édouard",
+     "Prince Edward Island"
+    ],
+    "Quebec": [
+     "Québec",
+     "Le Québec",
+     "Province de Québec",
+     "La Belle Province",
+     "Quebec"
+    ],
+    "Saskatchewan": [
+     "Saskatchewan"
+    ]
+   },
+   "us_state_capitals": {
+    "Montgomery": [
+     "Montgomery"
+    ],
+    "Juneau": [
+     "Municipalité et borough de Juneau",
+     "Juneau"
+    ],
+    "Phoenix": [
+     "Phoenix"
+    ],
+    "Little Rock": [
+     "Little Rock"
+    ],
+    "Sacramento": [
+     "Sacramento"
+    ],
+    "Denver": [
+     "Denver",
+     "Municipalité et comté de Denver"
+    ],
+    "Hartford": [
+     "Hartford"
+    ],
+    "Dover": [
+     "Dover"
+    ],
+    "Tallahassee": [
+     "Tallahassee",
+     "Tallahasee"
+    ],
+    "Atlanta": [
+     "Atlanta"
+    ],
+    "Honolulu": [
+     "Honolulu"
+    ],
+    "Boise": [
+     "Boise"
+    ],
+    "Springfield": [
+     "Springfield"
+    ],
+    "Indianapolis": [
+     "Indianapolis"
+    ],
+    "Des Moines": [
+     "Des Moines"
+    ],
+    "Topeka": [
+     "Topeka"
+    ],
+    "Frankfort": [
+     "Frankfort"
+    ],
+    "Baton Rouge": [
+     "Baton Rouge"
+    ],
+    "Augusta": [
+     "Augusta"
+    ],
+    "Annapolis": [
+     "Annapolis"
+    ],
+    "Boston": [
+     "Boston",
+     "Beantown"
+    ],
+    "Lansing": [
+     "Lansing"
+    ],
+    "Saint Paul": [
+     "Saint Paul",
+     "Saint-Paul-du-Minesota",
+     "Saint-Paul",
+     "St. Paul"
+    ],
+    "Jackson": [
+     "Jackson"
+    ],
+    "Jefferson City": [
+     "Jefferson City",
+     "Jeff City"
+    ],
+    "Helena": [
+     "Helena"
+    ],
+    "Lincoln": [
+     "Lincoln"
+    ],
+    "Carson City": [
+     "Carson City",
+     "Carson",
+     "Municipalité consolidée de Carson City"
+    ],
+    "Concord": [
+     "Concord"
+    ],
+    "Trenton": [
+     "Trenton"
+    ],
+    "Santa Fe": [
+     "Santa Fe"
+    ],
+    "Albany": [
+     "Albany"
+    ],
+    "Raleigh": [
+     "Raleigh"
+    ],
+    "Bismarck": [
+     "Bismarck"
+    ],
+    "Columbus": [
+     "Columbus"
+    ],
+    "Oklahoma City": [
+     "Oklahoma City",
+     "Ville d'Oklahoma"
+    ],
+    "Salem": [
+     "Salem"
+    ],
+    "Harrisburg": [
+     "Harrisburg"
+    ],
+    "Providence": [
+     "Providence"
+    ],
+    "Columbia": [
+     "Columbia"
+    ],
+    "Pierre": [
+     "Pierre"
+    ],
+    "Nashville": [
+     "Nashville"
+    ],
+    "Austin": [
+     "Austin"
+    ],
+    "Salt Lake City": [
+     "Salt Lake City",
+     "Salt Lake"
+    ],
+    "Montpelier": [
+     "Montpelier"
+    ],
+    "Richmond": [
+     "Richmond",
+     "Municipalité de Richmond"
+    ],
+    "Olympia": [
+     "Olympia"
+    ],
+    "Charleston": [
+     "Charleston"
+    ],
+    "Madison": [
+     "Madison"
+    ],
+    "Cheyenne": [
+     "Cheyenne",
+     "Cheyenne Airport",
+     "Aéroport de Cheyenne"
+    ]
+   },
+   "eu_member_states": {
+    "Austria": [
+     "Autriche",
+     "République d'Autriche",
+     "Austria"
+    ],
+    "Belgium": [
+     "Belgique",
+     "Royaume de Belgique",
+     "Belgium"
+    ],
+    "Bulgaria": [
+     "Bulgarie",
+     "République de Bulgarie",
+     "Bulgaria"
+    ],
+    "Croatia": [
+     "Croatie",
+     "la République de Croatie",
+     "La République de Croatie",
+     "Croatia"
+    ],
+    "Cyprus": [
+     "Chypre",
+     "Chypre-Sud",
+     "République de Chypre",
+     "république de Chypre",
+     "Chypriotes",
+     "Cyprus"
+    ],
+    "Czechia": [
+     "Tchéquie",
+     "République tchèque",
+     "la République tchèque",
+     "La République tchèque",
+     "Rép. tchèque",
+     "Rep. Tcheque",
+     "Czechia",
+     "Czech Republic"
+    ],
+    "Denmark": [
+     "Danemark",
+     "Danemark propre",
+     "Danemark métropolitain",
+     "Denmark"
+    ],
+    "Estonia": [
+     "Estonie",
+     "Esthonie",
+     "République d'Estonie",
+     "la République d'Estonie",
+     "La République d'Estonie",
+     "Estonia"
+    ],
+    "Finland": [
+     "Finlande",
+     "la République de Finlande",
+     "La République de Finlande",
+     "Finland"
+    ],
+    "France": [
+     "France",
+     "la République française",
+     "La République française",
+     "La France",
+     "L'Hexagone",
+     "Franquistan",
+     "Afrance",
+     "Whallaland"
+    ],
+    "Germany": [
+     "Allemagne",
+     "République fédérale d'Allemagne",
+     "République fédérale allemande",
+     "la République fédérale d’Allemagne",
+     "La République fédérale d’Allemagne",
+     "Germany"
+    ],
+    "Greece": [
+     "Grèce",
+     "République hellénique",
+     "Greece"
+    ],
+    "Hungary": [
+     "Hongrie",
+     "la Hongrie",
+     "La Hongrie",
+     "Hungary"
+    ],
+    "Ireland": [
+     "Irlande",
+     "République d'Irlande",
+     "l'Irlande",
+     "L'Irlande",
+     "République irlandaise",
+     "Ireland"
+    ],
+    "Italy": [
+     "Italie",
+     "République italienne",
+     "la République italienne",
+     "La République italienne",
+     "Italy"
+    ],
+    "Latvia": [
+     "Lettonie",
+     "la République de Lettonie",
+     "La République de Lettonie",
+     "Latvia"
+    ],
+    "Lithuania": [
+     "Lituanie",
+     "Lithuanie",
+     "la République de Lituanie",
+     "La République de Lituanie",
+     "République de Lituanie",
+     "Lithuania"
+    ],
+    "Luxembourg": [
+     "Luxembourg",
+     "Grand-Duché de Luxembourg",
+     "Grand-duché de Luxembourg",
+     "grand-duché de Luxembourg",
+     "le Grand-Duché de Luxembourg",
+     "Le Grand-Duché de Luxembourg"
+    ],
+    "Malta": [
+     "Malte",
+     "la République de Malte",
+     "La République de Malte",
+     "Malta"
+    ],
+    "Netherlands": [
+     "Pays-Bas",
+     "Hollande",
+     "Netherlands",
+     "The Netherlands"
+    ],
+    "Poland": [
+     "Pologne",
+     "République de Pologne",
+     "République polonaise",
+     "la République de Pologne",
+     "La République de Pologne",
+     "Poland"
+    ],
+    "Portugal": [
+     "Portugal",
+     "République portugaise"
+    ],
+    "Romania": [
+     "Roumanie",
+     "la Roumanie",
+     "La Roumanie",
+     "Romania"
+    ],
+    "Slovakia": [
+     "Slovaquie",
+     "République slovaque",
+     "la République slovaque",
+     "La République slovaque",
+     "Slovakia"
+    ],
+    "Slovenia": [
+     "Slovénie",
+     "République de Slovénie",
+     "la République de Slovénie",
+     "La République de Slovénie",
+     "Carniole",
+     "Slovenia"
+    ],
+    "Spain": [
+     "Espagne",
+     "Royaume d'Espagne",
+     "Spain"
+    ],
+    "Sweden": [
+     "Suède",
+     "Royaume de Suède",
+     "Sweden"
+    ]
+   },
+   "greek_letters": {
+    "Alpha": [
+     "Alpha"
+    ],
+    "Beta": [
+     "Bêta",
+     "Beta"
+    ],
+    "Gamma": [
+     "Gamma"
+    ],
+    "Delta": [
+     "Delta"
+    ],
+    "Epsilon": [
+     "Epsilon"
+    ],
+    "Zeta": [
+     "Zêta",
+     "Zeta"
+    ],
+    "Eta": [
+     "Êta",
+     "Eta"
+    ],
+    "Theta": [
+     "Thêta",
+     "Theta"
+    ],
+    "Iota": [
+     "Iota"
+    ],
+    "Kappa": [
+     "Kappa"
+    ],
+    "Lambda": [
+     "Lambda"
+    ],
+    "Mu": [
+     "Mu"
+    ],
+    "Nu": [
+     "Nu"
+    ],
+    "Xi": [
+     "Xi",
+     "Ksi"
+    ],
+    "Omicron": [
+     "Omicron"
+    ],
+    "Pi": [
+     "Pi"
+    ],
+    "Rho": [
+     "Rhô",
+     "Rho"
+    ],
+    "Sigma": [
+     "Sigma"
+    ],
+    "Tau": [
+     "Tau"
+    ],
+    "Upsilon": [
+     "Upsilon"
+    ],
+    "Phi": [
+     "Phi"
+    ],
+    "Chi": [
+     "Khi",
+     "Chi"
+    ],
+    "Psi": [
+     "Psi"
+    ],
+    "Omega": [
+     "Oméga",
+     "Omega"
+    ]
+   },
+   "zodiac_signs": {
+    "Aries": [
+     "Bélier",
+     "Belier",
+     "Aries"
+    ],
+    "Taurus": [
+     "Taureau",
+     "Taurus"
+    ],
+    "Gemini": [
+     "Gémeaux",
+     "Gemeaux",
+     "Gemini"
+    ],
+    "Cancer": [
+     "Cancer"
+    ],
+    "Leo": [
+     "Lion",
+     "Leo"
+    ],
+    "Virgo": [
+     "Vierge",
+     "Virgo"
+    ],
+    "Libra": [
+     "Balance",
+     "Libra"
+    ],
+    "Scorpio": [
+     "Scorpion",
+     "Scorpio"
+    ],
+    "Sagittarius": [
+     "Sagittaire",
+     "Sagittarius"
+    ],
+    "Capricorn": [
+     "Capricorne",
+     "Capricorn"
+    ],
+    "Aquarius": [
+     "Verseau",
+     "Aquarius"
+    ],
+    "Pisces": [
+     "Poissons",
+     "Pisces"
+    ]
+   },
+   "months": {
+    "January": [
+     "janvier",
+     "Janvier",
+     "January"
+    ],
+    "February": [
+     "février",
+     "Février",
+     "February"
+    ],
+    "March": [
+     "mars",
+     "Mars",
+     "March"
+    ],
+    "April": [
+     "avril",
+     "Avril",
+     "April"
+    ],
+    "May": [
+     "mai",
+     "Mai",
+     "May"
+    ],
+    "June": [
+     "juin",
+     "Juin",
+     "June"
+    ],
+    "July": [
+     "juillet",
+     "Juillet",
+     "July"
+    ],
+    "August": [
+     "août",
+     "Août",
+     "August"
+    ],
+    "September": [
+     "septembre",
+     "Septembre",
+     "September"
+    ],
+    "October": [
+     "octobre",
+     "Octobre",
+     "October"
+    ],
+    "November": [
+     "novembre",
+     "Novembre",
+     "November"
+    ],
+    "December": [
+     "décembre",
+     "Décembre",
+     "December"
+    ]
+   },
+   "south_american_countries": {
+    "Argentina": [
+     "Argentine",
+     "République argentine",
+     "la République argentine",
+     "La République argentine",
+     "Argentina"
+    ],
+    "Bolivia": [
+     "Bolivie",
+     "l’État plurinational de Bolivie",
+     "L’État plurinational de Bolivie",
+     "Bolivia"
+    ],
+    "Brazil": [
+     "Brésil",
+     "République fédérative du Brésil",
+     "Brésilienne",
+     "Brésilien",
+     "Brézil",
+     "Amérique lusophone",
+     "Auriverde",
+     "République des États-Unis du Brésil",
+     "Brazil",
+     "la République fédérative du Brésil",
+     "La République fédérative du Brésil",
+     "Bresil"
+    ],
+    "Chile": [
+     "Chili",
+     "République du Chili",
+     "Chile"
+    ],
+    "Colombia": [
+     "Colombie",
+     "République de Colombie",
+     "la République de Colombie",
+     "La République de Colombie",
+     "Colombia"
+    ],
+    "Ecuador": [
+     "Équateur",
+     "République de l'Équateur",
+     "République d'Équateur",
+     "L’Équateur",
+     "la République d’Équateur",
+     "La République d’Équateur",
+     "Equateur",
+     "Ecuador"
+    ],
+    "Guyana": [
+     "Guyana",
+     "République coopérative du Guyana"
+    ],
+    "Paraguay": [
+     "Paraguay",
+     "République du Paraguay",
+     "Cœur de l’Amérique du Sud",
+     "la République du Paraguay",
+     "La République du Paraguay"
+    ],
+    "Peru": [
+     "Pérou",
+     "République du Pérou",
+     "Perou",
+     "Peru"
+    ],
+    "Suriname": [
+     "Suriname",
+     "Surinam",
+     "République du Suriname",
+     "République du Surinam"
+    ],
+    "Uruguay": [
+     "Uruguay",
+     "la République orientale de l’Uruguay",
+     "La République orientale de l’Uruguay"
+    ],
+    "Venezuela": [
+     "Venezuela",
+     "Vénézuéla",
+     "Vénézuela",
+     "République bolivarienne du Venezuela",
+     "République bolivarienne du Vénézuéla"
+    ]
+   },
+   "continents": {
+    "Africa": [
+     "Afrique",
+     "continent africain",
+     "Continent africain",
+     "Africa"
+    ],
+    "Antarctica": [
+     "Antarctique",
+     "continent austral",
+     "Continent austral",
+     "continent blanc",
+     "Continent blanc",
+     "Antarctica"
+    ],
+    "Asia": [
+     "Asie",
+     "continent asiatique",
+     "Continent asiatique",
+     "Asie continentale",
+     "Asia"
+    ],
+    "Australia": [
+     "continent australien",
+     "Continent australien",
+     "Méganésie",
+     "Océanie",
+     "Océanie et Australie",
+     "Australie et Océanie",
+     "Australia",
+     "Oceania"
+    ],
+    "Europe": [
+     "Europe",
+     "continent européen",
+     "Continent européen",
+     "Vieux Continent"
+    ],
+    "North America": [
+     "Amérique du Nord",
+     "Île de la Tortue",
+     "North America"
+    ],
+    "South America": [
+     "Amérique du Sud",
+     "Amérique méridionale",
+     "South America"
+    ]
+   },
+   "australian_states": {
+    "New South Wales": [
+     "Nouvelle-Galles du Sud",
+     "Nouvelle-Galles-Méridionale",
+     "Nouvelle-Galles méridionale",
+     "New South Wales"
+    ],
+    "Queensland": [
+     "Queensland",
+     "État du Queensland"
+    ],
+    "South Australia": [
+     "Australie-Méridionale",
+     "Australie méridionale",
+     "Australie du Sud",
+     "South Australia"
+    ],
+    "Tasmania": [
+     "Tasmanie",
+     "Terre de Diémen",
+     "Terre de Van Diemen",
+     "Terre de Diemen",
+     "Tazmanie",
+     "Van Diemen's Land",
+     "Terre de Van Diémen",
+     "Tasmania"
+    ],
+    "Victoria": [
+     "Victoria",
+     "État de Victoria"
+    ],
+    "Western Australia": [
+     "Australie-Occidentale",
+     "Australie de l'Ouest",
+     "État de l'Australie-Occidentale",
+     "État d'Australie-Occidentale",
+     "Western Australia"
+    ]
+   }
+  },
+  "zh": {
+   "us_states": {
+    "Alabama": [
+     "亚拉巴马州",
+     "阿拉巴马州",
+     "Alabama"
+    ],
+    "Alaska": [
+     "阿拉斯加州",
+     "阿拉斯加",
+     "Alaska"
+    ],
+    "Arizona": [
+     "亚利桑那州",
+     "亚利桑拿州",
+     "Arizona"
+    ],
+    "Arkansas": [
+     "阿肯色州",
+     "Arkansas"
+    ],
+    "California": [
+     "加利福尼亚州",
+     "加利福尼亚",
+     "加里福尼亚州",
+     "加里福尼亚",
+     "California"
+    ],
+    "Colorado": [
+     "科罗拉多州",
+     "Colorado"
+    ],
+    "Connecticut": [
+     "康涅狄格州",
+     "康乃狄克州",
+     "Connecticut"
+    ],
+    "Delaware": [
+     "特拉华州",
+     "德拉瓦州",
+     "Delaware"
+    ],
+    "Florida": [
+     "佛罗里达州",
+     "弗罗里达",
+     "Florida"
+    ],
+    "Georgia": [
+     "佐治亚州",
+     "乔治亚州",
+     "Georgia"
+    ],
+    "Hawaii": [
+     "夏威夷州",
+     "夏威夷",
+     "Hawaii"
+    ],
+    "Idaho": [
+     "爱达荷州",
+     "Idaho"
+    ],
+    "Illinois": [
+     "伊利诺伊州",
+     "伊利诺州",
+     "Illinois"
+    ],
+    "Indiana": [
+     "印第安纳州",
+     "Indiana"
+    ],
+    "Iowa": [
+     "爱荷华州",
+     "艾奥瓦州",
+     "Iowa"
+    ],
+    "Kansas": [
+     "堪萨斯州",
+     "Kansas"
+    ],
+    "Kentucky": [
+     "肯塔基州",
+     "Kentucky"
+    ],
+    "Louisiana": [
+     "路易斯安那州",
+     "Louisiana"
+    ],
+    "Maine": [
+     "缅因州",
+     "Maine"
+    ],
+    "Maryland": [
+     "马里兰州",
+     "马利兰州",
+     "Maryland"
+    ],
+    "Massachusetts": [
+     "马萨诸塞州",
+     "麻萨诸塞州",
+     "麻省",
+     "麻沙朱色士省",
+     "麻沙朱色士州",
+     "马省",
+     "马萨诸塞联邦",
+     "麻州",
+     "Massachusetts"
+    ],
+    "Michigan": [
+     "密歇根州",
+     "密西根州",
+     "密芝根州",
+     "密执安州",
+     "密歇根",
+     "密西根",
+     "密芝根",
+     "密执安",
+     "Michigan"
+    ],
+    "Minnesota": [
+     "明尼苏达州",
+     "明州",
+     "Minnesota"
+    ],
+    "Mississippi": [
+     "密西西比州",
+     "默里狄恩",
+     "Mississippi"
+    ],
+    "Missouri": [
+     "密苏里州",
+     "Missouri"
+    ],
+    "Montana": [
+     "蒙大拿州",
+     "蒙大纳州",
+     "Montana"
+    ],
+    "Nebraska": [
+     "内布拉斯加州",
+     "Nebraska"
+    ],
+    "Nevada": [
+     "内华达州",
+     "Nevada"
+    ],
+    "New Hampshire": [
+     "新罕布什尔州",
+     "新罕布夏州",
+     "New Hampshire"
+    ],
+    "New Jersey": [
+     "新泽西州",
+     "纽泽西州",
+     "新州",
+     "花园州",
+     "New Jersey"
+    ],
+    "New Mexico": [
+     "新墨西哥州",
+     "New Mexico"
+    ],
+    "New York": [
+     "纽约州",
+     "New York"
+    ],
+    "North Carolina": [
+     "北卡罗来纳州",
+     "北卡罗莱纳州",
+     "North Carolina"
+    ],
+    "North Dakota": [
+     "北达科他州",
+     "北达克达州",
+     "North Dakota"
+    ],
+    "Ohio": [
+     "俄亥俄州",
+     "Ohio"
+    ],
+    "Oklahoma": [
+     "俄克拉荷马州",
+     "奥克拉荷马州",
+     "俄克拉何马州",
+     "Oklahoma"
+    ],
+    "Oregon": [
+     "俄勒冈州",
+     "奥勒冈州",
+     "Oregon"
+    ],
+    "Pennsylvania": [
+     "宾夕法尼亚州",
+     "宾夕凡尼亚州",
+     "宾州",
+     "Pennsylvania"
+    ],
+    "Rhode Island": [
+     "罗得岛州",
+     "罗德岛州",
+     "罗德岛",
+     "罗州",
+     "罗德艾兰州",
+     "普洛威顿斯庄园",
+     "Rhode Island"
+    ],
+    "South Carolina": [
+     "南卡罗来纳州",
+     "南卡罗莱纳州",
+     "南卡罗莱纳",
+     "South Carolina"
+    ],
+    "South Dakota": [
+     "南达科他州",
+     "South Dakota"
+    ],
+    "Tennessee": [
+     "田纳西州",
+     "Tennessee"
+    ],
+    "Texas": [
+     "得克萨斯州",
+     "德克萨斯州",
+     "德萨斯州",
+     "得州",
+     "德州",
+     "朋友州",
+     "孤星州",
+     "美国德州",
+     "Texas"
+    ],
+    "Utah": [
+     "犹他州",
+     "Utah"
+    ],
+    "Vermont": [
+     "佛蒙特州",
+     "Vermont"
+    ],
+    "Virginia": [
+     "弗吉尼亚州",
+     "维吉尼亚州",
+     "维珍尼亚州",
+     "维珍尼亚联邦",
+     "Virginia"
+    ],
+    "Washington": [
+     "华盛顿州",
+     "Washington"
+    ],
+    "West Virginia": [
+     "西维吉尼亚州",
+     "West Virginia"
+    ],
+    "Wisconsin": [
+     "威斯康星州",
+     "威斯康辛州",
+     "威斯康森州",
+     "Wisconsin"
+    ],
+    "Wyoming": [
+     "怀俄明州",
+     "怀俄明",
+     "Wyoming"
+    ]
+   },
+   "chemical_elements": {
+    "Hydrogen": [
+     "氢",
+     "Hydrogen"
+    ],
+    "Helium": [
+     "‎氦",
+     "氦",
+     "氜",
+     "ἥλιος",
+     "Helium"
+    ],
+    "Lithium": [
+     "锂",
+     "Lithium"
+    ],
+    "Beryllium": [
+     "铍",
+     "𫠁",
+     "鋍",
+     "鋊",
+     "Beryllium"
+    ],
+    "Boron": [
+     "硼",
+     "Boron"
+    ],
+    "Carbon": [
+     "碳",
+     "碳原子",
+     "Carbon"
+    ],
+    "Nitrogen": [
+     "氮",
+     "Nitrogen"
+    ],
+    "Oxygen": [
+     "氧",
+     "Oxygen"
+    ],
+    "Fluorine": [
+     "氟",
+     "Fluorine"
+    ],
+    "Neon": [
+     "氖",
+     "氝",
+     "氞",
+     "Neon"
+    ],
+    "Sodium": [
+     "钠",
+     "Sodium"
+    ],
+    "Magnesium": [
+     "镁",
+     "Magnesium"
+    ],
+    "Aluminium": [
+     "铝",
+     "Aluminium",
+     "Aluminum"
+    ],
+    "Silicon": [
+     "硅",
+     "矽",
+     "Silicon"
+    ],
+    "Phosphorus": [
+     "磷",
+     "燐",
+     "Phosphorus"
+    ],
+    "Sulfur": [
+     "硫",
+     "硫磺",
+     "硫黄",
+     "Sulfur",
+     "Sulphur"
+    ],
+    "Chlorine": [
+     "氯",
+     "Chlorine"
+    ],
+    "Argon": [
+     "氩",
+     "Argon"
+    ],
+    "Potassium": [
+     "钾",
+     "Potassium"
+    ],
+    "Calcium": [
+     "钙",
+     "Calcium"
+    ],
+    "Scandium": [
+     "钪",
+     "Scandium"
+    ],
+    "Titanium": [
+     "钛",
+     "Titanium"
+    ],
+    "Vanadium": [
+     "钒",
+     "Vanadium"
+    ],
+    "Chromium": [
+     "铬",
+     "Chromium"
+    ],
+    "Manganese": [
+     "锰",
+     "Manganese"
+    ],
+    "Iron": [
+     "铁",
+     "Iron"
+    ],
+    "Cobalt": [
+     "钴",
+     "Cobalt"
+    ],
+    "Nickel": [
+     "镍",
+     "Nickel"
+    ],
+    "Copper": [
+     "铜",
+     "Copper"
+    ],
+    "Zinc": [
+     "锌",
+     "Zinc"
+    ],
+    "Gallium": [
+     "镓",
+     "Gallium"
+    ],
+    "Germanium": [
+     "锗",
+     "Germanium"
+    ],
+    "Arsenic": [
+     "砷",
+     "Arsenic"
+    ],
+    "Selenium": [
+     "硒",
+     "Selenium"
+    ],
+    "Bromine": [
+     "溴",
+     "Bromine"
+    ],
+    "Krypton": [
+     "氪",
+     "Krypton"
+    ],
+    "Rubidium": [
+     "铷",
+     "Rubidium"
+    ],
+    "Strontium": [
+     "锶",
+     "鎴",
+     "Strontium"
+    ],
+    "Yttrium": [
+     "钇",
+     "Yttrium"
+    ],
+    "Zirconium": [
+     "锆",
+     "Zirconium"
+    ],
+    "Niobium": [
+     "铌",
+     "钶",
+     "Niobium"
+    ],
+    "Molybdenum": [
+     "钼",
+     "秀娟",
+     "Molybdenum"
+    ],
+    "Technetium": [
+     "锝",
+     "𨱏",
+     "Technetium"
+    ],
+    "Ruthenium": [
+     "钌",
+     "Ruthenium"
+    ],
+    "Rhodium": [
+     "铑",
+     "Rhodium"
+    ],
+    "Palladium": [
+     "钯",
+     "Palladium"
+    ],
+    "Silver": [
+     "银",
+     "Silver"
+    ],
+    "Cadmium": [
+     "镉",
+     "Cadmium"
+    ],
+    "Indium": [
+     "铟",
+     "Indium"
+    ],
+    "Tin": [
+     "锡",
+     "Tin"
+    ],
+    "Antimony": [
+     "锑",
+     "Antimony"
+    ],
+    "Tellurium": [
+     "碲",
+     "Tellurium"
+    ],
+    "Iodine": [
+     "碘",
+     "Iodine"
+    ],
+    "Xenon": [
+     "氙",
+     "Xenon"
+    ],
+    "Caesium": [
+     "铯",
+     "Caesium",
+     "Cesium"
+    ],
+    "Barium": [
+     "钡",
+     "Barium"
+    ],
+    "Lanthanum": [
+     "镧",
+     "Lanthanum"
+    ],
+    "Cerium": [
+     "铈",
+     "Cerium"
+    ],
+    "Praseodymium": [
+     "镨",
+     "Praseodymium"
+    ],
+    "Neodymium": [
+     "钕",
+     "Neodymium"
+    ],
+    "Promethium": [
+     "钷",
+     "Promethium"
+    ],
+    "Samarium": [
+     "钐",
+     "Samarium"
+    ],
+    "Europium": [
+     "铕",
+     "Europium"
+    ],
+    "Gadolinium": [
+     "钆",
+     "Gadolinium"
+    ],
+    "Terbium": [
+     "铽",
+     "Terbium"
+    ],
+    "Dysprosium": [
+     "镝",
+     "Dysprosium"
+    ],
+    "Holmium": [
+     "钬",
+     "Holmium"
+    ],
+    "Erbium": [
+     "铒",
+     "Erbium"
+    ],
+    "Thulium": [
+     "铥",
+     "Thulium"
+    ],
+    "Ytterbium": [
+     "镱",
+     "Ytterbium"
+    ],
+    "Lutetium": [
+     "镥",
+     "镏",
+     "Lutetium"
+    ],
+    "Hafnium": [
+     "铪",
+     "Hafnium"
+    ],
+    "Tantalum": [
+     "钽",
+     "Tantalum"
+    ],
+    "Tungsten": [
+     "钨",
+     "Tungsten"
+    ],
+    "Rhenium": [
+     "铼",
+     "Rhenium"
+    ],
+    "Osmium": [
+     "锇",
+     "Osmium"
+    ],
+    "Iridium": [
+     "铱",
+     "Iridium"
+    ],
+    "Platinum": [
+     "铂",
+     "Platinum"
+    ],
+    "Gold": [
+     "金",
+     "黄金",
+     "金子",
+     "Gold"
+    ],
+    "Mercury": [
+     "汞",
+     "Mercury"
+    ],
+    "Thallium": [
+     "铊",
+     "Thallium"
+    ],
+    "Lead": [
+     "铅",
+     "铅块",
+     "Lead"
+    ],
+    "Bismuth": [
+     "铋",
+     "Bismuth"
+    ],
+    "Polonium": [
+     "钋",
+     "Polonium"
+    ],
+    "Astatine": [
+     "砹",
+     "砈",
+     "鈪",
+     "銰",
+     "Astatine"
+    ],
+    "Radon": [
+     "氡",
+     "Radon"
+    ],
+    "Francium": [
+     "钫",
+     "氟化钫",
+     "Francium"
+    ],
+    "Radium": [
+     "镭",
+     "Radium"
+    ],
+    "Actinium": [
+     "锕",
+     "Actinium"
+    ],
+    "Thorium": [
+     "钍",
+     "Thorium"
+    ],
+    "Protactinium": [
+     "镤",
+     "催乳素瘤",
+     "鎃",
+     "Protactinium"
+    ],
+    "Uranium": [
+     "铀",
+     "Uranium"
+    ],
+    "Neptunium": [
+     "镎",
+     "Neptunium"
+    ],
+    "Plutonium": [
+     "钚",
+     "钸",
+     "Plutonium"
+    ],
+    "Americium": [
+     "镅",
+     "𰾄",
+     "Americium"
+    ],
+    "Curium": [
+     "锔",
+     "Curium"
+    ],
+    "Berkelium": [
+     "锫",
+     "Berkelium"
+    ],
+    "Californium": [
+     "锎",
+     "鉲",
+     "Californium"
+    ],
+    "Einsteinium": [
+     "锿",
+     "𰾭",
+     "Einsteinium"
+    ],
+    "Fermium": [
+     "镄",
+     "Fermium"
+    ],
+    "Mendelevium": [
+     "钔",
+     "Mendelevium"
+    ],
+    "Nobelium": [
+     "锘",
+     "Nobelium"
+    ],
+    "Lawrencium": [
+     "铹",
+     "Lawrencium"
+    ],
+    "Rutherfordium": [
+     "𬬻",
+     "Rutherfordium"
+    ],
+    "Dubnium": [
+     "𬭊",
+     "Dubnium"
+    ],
+    "Seaborgium": [
+     "𬭳",
+     "Seaborgium"
+    ],
+    "Bohrium": [
+     "𬭛",
+     "Bohrium"
+    ],
+    "Hassium": [
+     "𬭶",
+     "Hassium"
+    ],
+    "Meitnerium": [
+     "鿏",
+     "Meitnerium"
+    ],
+    "Darmstadtium": [
+     "𫟼",
+     "Darmstadtium"
+    ],
+    "Roentgenium": [
+     "𬬭",
+     "Roentgenium"
+    ],
+    "Copernicium": [
+     "鿔",
+     "Copernicium"
+    ],
+    "Nihonium": [
+     "鿭",
+     "鉨",
+     "Nihonium"
+    ],
+    "Flerovium": [
+     "𫓧",
+     "Flerovium"
+    ],
+    "Moscovium": [
+     "镆",
+     "Moscovium"
+    ],
+    "Livermorium": [
+     "𫟷",
+     "Livermorium"
+    ],
+    "Tennessine": [
+     "鿬",
+     "钿",
+     "石田",
+     "Tennessine"
+    ],
+    "Oganesson": [
+     "鿫",
+     "Oganesson"
+    ]
+   },
+   "african_countries": {
+    "Algeria": [
+     "阿尔及利亚",
+     "阿尔及利亚民主人民共和国",
+     "阿尔及利亚人民民主共和国",
+     "Algeria"
+    ],
+    "Angola": [
+     "安哥拉",
+     "安哥拉共和国",
+     "Angola"
+    ],
+    "Benin": [
+     "贝宁",
+     "贝南",
+     "贝南共和国",
+     "贝宁共和国",
+     "Benin"
+    ],
+    "Botswana": [
+     "博茨瓦纳",
+     "波札那",
+     "博国",
+     "波札那共和国",
+     "博茨瓦纳共和国",
+     "Botswana"
+    ],
+    "Burkina Faso": [
+     "布基纳法索",
+     "布吉纳法索",
+     "Burkina Faso"
+    ],
+    "Burundi": [
+     "布隆迪",
+     "蒲隆地",
+     "布隆迪共和国",
+     "蒲隆地共和国",
+     "Burundi"
+    ],
+    "Cabo Verde": [
+     "佛得角",
+     "维德角",
+     "佛德角",
+     "佛得角共和国",
+     "维德角共和国",
+     "开普威得",
+     "Cabo Verde",
+     "Cape Verde"
+    ],
+    "Cameroon": [
+     "喀麦隆",
+     "喀麦隆共和国",
+     "Cameroon"
+    ],
+    "Central African Republic": [
+     "中非共和国",
+     "中非",
+     "Central African Republic"
+    ],
+    "Chad": [
+     "乍得",
+     "查德",
+     "乍得共和国",
+     "查德共和国",
+     "Chad"
+    ],
+    "Comoros": [
+     "科摩罗",
+     "葛摩",
+     "Comoros"
+    ],
+    "Democratic Republic of the Congo": [
+     "刚果民主共和国",
+     "民主刚果",
+     "Democratic Republic of the Congo",
+     "DR Congo",
+     "DRC"
+    ],
+    "Republic of the Congo": [
+     "刚果共和国",
+     "刚果",
+     "布拉柴维尔刚果",
+     "Republic of the Congo",
+     "Congo"
+    ],
+    "Djibouti": [
+     "吉布提",
+     "吉布地",
+     "吉布提共和国",
+     "吉布地共和国",
+     "Djibouti"
+    ],
+    "Egypt": [
+     "埃及",
+     "阿拉伯埃及共和国",
+     "Egypt"
+    ],
+    "Equatorial Guinea": [
+     "赤道几内亚",
+     "赤道畿内亚",
+     "赤几",
+     "赤畿",
+     "Equatorial Guinea"
+    ],
+    "Eritrea": [
+     "厄立特里亚",
+     "厄利垂亚",
+     "厄特",
+     "Eritrea"
+    ],
+    "Eswatini": [
+     "斯威士兰",
+     "史瓦帝尼",
+     "史瓦济兰",
+     "史瓦帝尼王国",
+     "Eswatini",
+     "Swaziland"
+    ],
+    "Ethiopia": [
+     "埃塞俄比亚",
+     "衣索比亚",
+     "埃塞俄比亚联邦民主共和国",
+     "Ethiopia"
+    ],
+    "Gabon": [
+     "加蓬",
+     "加彭",
+     "加蓬共和国",
+     "Gabon"
+    ],
+    "Gambia": [
+     "冈比亚",
+     "甘比亚",
+     "冈比亚共和国",
+     "Gambia",
+     "The Gambia"
+    ],
+    "Ghana": [
+     "加纳",
+     "迦纳",
+     "迦纳共和国",
+     "加纳共和国",
+     "Ghana"
+    ],
+    "Guinea": [
+     "几内亚",
+     "畿内亚",
+     "几内亚共和国",
+     "Guinea"
+    ],
+    "Guinea-Bissau": [
+     "几内亚比绍",
+     "畿内亚比绍",
+     "几内亚比索",
+     "几内亚比绍共和国",
+     "Guinea-Bissau"
+    ],
+    "Ivory Coast": [
+     "科特迪瓦",
+     "象牙海岸",
+     "象牙海岸共和国",
+     "科特迪瓦共和国",
+     "Ivory Coast",
+     "Côte d'Ivoire",
+     "Cote d'Ivoire"
+    ],
+    "Kenya": [
+     "肯尼亚",
+     "肯亚",
+     "肯雅",
+     "肯尼亚共和国",
+     "肯雅共和国",
+     "肯亚共和国",
+     "Kenya"
+    ],
+    "Lesotho": [
+     "莱索托",
+     "赖索托",
+     "莱索托王国",
+     "Lesotho"
+    ],
+    "Liberia": [
+     "利比里亚",
+     "赖比瑞亚",
+     "利比里亚度量衡系统",
+     "Liberia"
+    ],
+    "Libya": [
+     "利比亚",
+     "利比亚国",
+     "Libya"
+    ],
+    "Madagascar": [
+     "马达加斯加",
+     "Madagascar"
+    ],
+    "Malawi": [
+     "马拉维",
+     "马拉威",
+     "马拉维共和国",
+     "Malawi"
+    ],
+    "Mali": [
+     "马里",
+     "马里共和国",
+     "马利",
+     "马利共和国",
+     "Mali"
+    ],
+    "Mauritania": [
+     "毛里塔尼亚",
+     "茅利塔尼亚",
+     "Mauritania"
+    ],
+    "Mauritius": [
+     "毛里求斯",
+     "模里西斯",
+     "毛里裘斯",
+     "Mauritius"
+    ],
+    "Morocco": [
+     "摩洛哥",
+     "摩洛哥王国",
+     "菲兹王国",
+     "Morocco"
+    ],
+    "Mozambique": [
+     "莫桑比克",
+     "莫三比克",
+     "莫三鼻给",
+     "莫国",
+     "Mozambique"
+    ],
+    "Namibia": [
+     "纳米比亚",
+     "纳国",
+     "纳米比亚共和国",
+     "Namibia"
+    ],
+    "Niger": [
+     "尼日尔",
+     "尼日",
+     "Niger"
+    ],
+    "Nigeria": [
+     "尼日利亚",
+     "奈及利亚",
+     "尼日利亚联邦共和国",
+     "Nigeria"
+    ],
+    "Rwanda": [
+     "卢旺达",
+     "卢安达",
+     "Rwanda"
+    ],
+    "Sao Tome and Principe": [
+     "圣多美和普林西比",
+     "圣多美普林西比",
+     "圣多美和普林西比民主共和国",
+     "圣普",
+     "Sao Tome and Principe",
+     "São Tomé and Príncipe"
+    ],
+    "Senegal": [
+     "塞内加尔",
+     "塞内加尔共和国",
+     "Senegal"
+    ],
+    "Seychelles": [
+     "塞舌尔",
+     "塞席尔",
+     "塞席尔共和国",
+     "Seychelles"
+    ],
+    "Sierra Leone": [
+     "塞拉利昂",
+     "狮子山",
+     "塞拉勒窝内",
+     "Sierra Leone"
+    ],
+    "Somalia": [
+     "索马里",
+     "索马利亚",
+     "索马里联邦共和国",
+     "Somalia"
+    ],
+    "South Africa": [
+     "南非",
+     "南非共和国",
+     "South Africa"
+    ],
+    "South Sudan": [
+     "南苏丹",
+     "南苏丹共和国",
+     "South Sudan"
+    ],
+    "Sudan": [
+     "苏丹",
+     "苏丹共和国",
+     "Sudan"
+    ],
+    "Tanzania": [
+     "坦桑尼亚",
+     "坦尚尼亚",
+     "Tanzania"
+    ],
+    "Togo": [
+     "多哥",
+     "多哥共和国",
+     "Togo"
+    ],
+    "Tunisia": [
+     "突尼斯",
+     "突尼西亚",
+     "突尼斯共和国",
+     "突尼西亚共和国",
+     "Tunisia"
+    ],
+    "Uganda": [
+     "乌干达",
+     "乌干达共和国",
+     "Uganda"
+    ],
+    "Zambia": [
+     "赞比亚",
+     "尚比亚",
+     "Zambia"
+    ],
+    "Zimbabwe": [
+     "津巴布韦",
+     "辛巴威",
+     "津巴布韦共和国",
+     "南罗德西亚",
+     "Zimbabwe"
+    ]
+   },
+   "us_presidents": {
+    "George Washington": [
+     "乔治·华盛顿",
+     "华盛顿",
+     "兀兴腾",
+     "瓦乘敦",
+     "佐治·华盛顿",
+     "George Washington"
+    ],
+    "John Adams": [
+     "约翰·亚当斯",
+     "约翰亚当斯",
+     "John Adams"
+    ],
+    "Thomas Jefferson": [
+     "托马斯·杰斐逊",
+     "汤玛斯·杰佛逊",
+     "汤玛士·谢佛逊",
+     "托马斯·杰弗逊",
+     "托马斯·杰佛逊",
+     "Thomas Jefferson"
+    ],
+    "James Madison": [
+     "詹姆斯·麦迪逊",
+     "麦迪逊",
+     "James Madison"
+    ],
+    "James Monroe": [
+     "詹姆斯·门罗",
+     "占士·门罗",
+     "James Monroe"
+    ],
+    "John Quincy Adams": [
+     "约翰·昆西·亚当斯",
+     "John Quincy Adams"
+    ],
+    "Andrew Jackson": [
+     "安德鲁·杰克逊",
+     "Andrew Jackson"
+    ],
+    "Martin Van Buren": [
+     "马丁·范布伦",
+     "马田·范布伦",
+     "范布伦",
+     "Martin Van Buren"
+    ],
+    "William Henry Harrison": [
+     "威廉·亨利·哈里森",
+     "威廉·亨利·夏里逊",
+     "William Henry Harrison"
+    ],
+    "John Tyler": [
+     "约翰·泰勒",
+     "塔兹维尔·泰勒",
+     "John Tyler"
+    ],
+    "James K. Polk": [
+     "詹姆斯·诺克斯·波尔克",
+     "James K. Polk",
+     "James Polk"
+    ],
+    "Zachary Taylor": [
+     "扎卡里·泰勒",
+     "Zachary Taylor"
+    ],
+    "Millard Fillmore": [
+     "米勒德·菲尔莫尔",
+     "Millard Fillmore"
+    ],
+    "Franklin Pierce": [
+     "富兰克林·皮尔斯",
+     "Franklin Pierce"
+    ],
+    "James Buchanan": [
+     "詹姆斯·布坎南",
+     "James Buchanan"
+    ],
+    "Abraham Lincoln": [
+     "亚伯拉罕·林肯",
+     "Abraham Lincoln"
+    ],
+    "Andrew Johnson": [
+     "安德鲁·约翰逊",
+     "约翰逊",
+     "Andrew Johnson"
+    ],
+    "Ulysses S. Grant": [
+     "尤利西斯·格兰特",
+     "尤里西斯·辛普森·格兰特",
+     "尤利塞斯·格兰特",
+     "尤利西斯·辛普森·格兰特",
+     "尤里西斯·格兰特",
+     "Ulysses S. Grant",
+     "Ulysses Grant"
+    ],
+    "Rutherford B. Hayes": [
+     "拉瑟福德·伯查德·海斯",
+     "海斯",
+     "Rutherford B. Hayes",
+     "Rutherford Hayes"
+    ],
+    "James A. Garfield": [
+     "詹姆斯·艾伯拉姆·加菲尔德",
+     "伽菲尔德",
+     "詹姆斯·加菲尔德",
+     "加菲尔德",
+     "James A. Garfield",
+     "James Garfield"
+    ],
+    "Chester A. Arthur": [
+     "切斯特·艾伦·阿瑟",
+     "切斯特·亚瑟",
+     "Chester A. Arthur",
+     "Chester Arthur"
+    ],
+    "Grover Cleveland": [
+     "格罗弗·克利夫兰",
+     "格罗弗·克里夫兰",
+     "格罗佛·克里夫兰",
+     "Grover Cleveland"
+    ],
+    "Benjamin Harrison": [
+     "本杰明·哈里森",
+     "班杰明·哈里森",
+     "本杰明·哈利森",
+     "Benjamin Harrison"
+    ],
+    "William McKinley": [
+     "威廉·麦金莱",
+     "威廉·麦坚利",
+     "麦金莱",
+     "麦金利",
+     "威廉·麦金利",
+     "William McKinley"
+    ],
+    "Theodore Roosevelt": [
+     "西奥多·罗斯福",
+     "狄奥多·罗斯福",
+     "希欧多尔·罗斯福",
+     "老罗斯福",
+     "小狄奥多·罗斯福",
+     "Theodore Roosevelt",
+     "Teddy Roosevelt"
+    ],
+    "William Howard Taft": [
+     "威廉·霍华德·塔夫脱",
+     "威廉·霍华德·塔虎脱",
+     "威廉·塔夫脱",
+     "塔夫脱",
+     "William Howard Taft"
+    ],
+    "Woodrow Wilson": [
+     "伍德罗·威尔逊",
+     "汤玛斯·伍德罗·威尔逊",
+     "托马斯·伍德罗·威尔逊",
+     "伍德鲁·威尔逊",
+     "Woodrow Wilson"
+    ],
+    "Warren G. Harding": [
+     "沃伦·加梅利尔·哈定",
+     "沃伦·哈定",
+     "哈定",
+     "沃伦·盖玛利尔·哈定",
+     "Warren G. Harding",
+     "Warren Harding"
+    ],
+    "Calvin Coolidge": [
+     "卡尔文·柯立芝",
+     "卡云·古列兹",
+     "卡文·柯立芝",
+     "柯立芝",
+     "约翰·卡尔文·柯立芝",
+     "Calvin Coolidge"
+    ],
+    "Herbert Hoover": [
+     "赫伯特·胡佛",
+     "夏拔·胡佛",
+     "胡佛",
+     "赫伯特·克拉克·胡佛",
+     "胡佛总统",
+     "Herbert Hoover"
+    ],
+    "Franklin D. Roosevelt": [
+     "富兰克林·德拉诺·罗斯福",
+     "富兰克林·罗斯福",
+     "Franklin D. Roosevelt",
+     "Franklin Delano Roosevelt",
+     "Franklin Roosevelt"
+    ],
+    "Harry S. Truman": [
+     "杜鲁门",
+     "哈里·杜鲁门",
+     "杜鲁门总统",
+     "Harry S. Truman",
+     "Harry Truman"
+    ],
+    "Dwight D. Eisenhower": [
+     "德怀特·艾森豪威尔",
+     "德怀特·艾森豪",
+     "艾森豪",
+     "艾森豪威尔",
+     "Dwight D. Eisenhower",
+     "Dwight Eisenhower"
+    ],
+    "John F. Kennedy": [
+     "约翰·肯尼迪",
+     "约翰·甘迺迪",
+     "约翰甘迺迪",
+     "肯尼迪总统",
+     "约翰·简尼迪",
+     "肯尼迪",
+     "甘迺迪",
+     "John F. Kennedy",
+     "John Kennedy"
+    ],
+    "Lyndon B. Johnson": [
+     "林登·约翰逊",
+     "林登·詹森",
+     "约翰逊总统",
+     "Lyndon B. Johnson",
+     "Lyndon Johnson"
+    ],
+    "Richard Nixon": [
+     "尼克松",
+     "理查德·尼克松",
+     "尼克森",
+     "李察·尼克逊",
+     "理查德·米尔豪斯·尼克松",
+     "Richard Nixon",
+     "Richard M. Nixon"
+    ],
+    "Gerald Ford": [
+     "杰拉尔德·福特",
+     "Gerald Ford",
+     "Gerald R. Ford"
+    ],
+    "Jimmy Carter": [
+     "吉米·卡特",
+     "占米·卡特",
+     "卡特总统",
+     "詹姆斯·卡特",
+     "詹姆斯·厄尔·卡特",
+     "詹姆士·卡特",
+     "卡特",
+     "Jimmy Carter"
+    ],
+    "Ronald Reagan": [
+     "罗纳德·里根",
+     "隆纳德·列根",
+     "隆纳·雷根",
+     "朗奴·列根",
+     "里根总统",
+     "雷根总统",
+     "列根",
+     "里根",
+     "Ronald Reagan"
+    ],
+    "George H. W. Bush": [
+     "乔治·赫伯特·沃克·布什",
+     "乔治·赫伯特·布殊",
+     "老布殊",
+     "老布什",
+     "老布希",
+     "George H. W. Bush",
+     "George H.W. Bush"
+    ],
+    "Bill Clinton": [
+     "比尔·克林顿",
+     "比尔·柯林顿",
+     "克林顿",
+     "威廉·杰斐逊·克林顿",
+     "Bill Clinton"
+    ],
+    "George W. Bush": [
+     "乔治·沃克·布什",
+     "乔治·获加·布殊",
+     "小布什",
+     "乔治·布什",
+     "乔治·布殊",
+     "George W. Bush"
+    ],
+    "Barack Obama": [
+     "贝拉克·奥巴马",
+     "巴拉克·奥巴马",
+     "奥巴马",
+     "欧巴马",
+     "巴拉克·欧巴马",
+     "贝拉克·侯赛因·奥巴马",
+     "贝拉克·侯赛因·奥巴马二世",
+     "巴拉克·海珊·欧巴马二世",
+     "欧巴马总统",
+     "奥巴马总统",
+     "Barack Obama"
+    ],
+    "Donald Trump": [
+     "唐纳德·特朗普",
+     "唐纳·川普",
+     "唐纳德·川普",
+     "当劳·特朗普",
+     "杜林普",
+     "当奴·杜林普",
+     "唐纳德川普",
+     "唐纳川普",
+     "川普",
+     "特朗普",
+     "川普总统",
+     "特朗普总统",
+     "当劳侵",
+     "当奴侵",
+     "Donald Trump",
+     "Donald J. Trump"
+    ],
+    "Joe Biden": [
+     "乔·拜登",
+     "祖·拜登",
+     "拜登",
+     "小约瑟夫·罗比内特·拜登",
+     "Joe Biden",
+     "Joseph Biden"
+    ]
+   },
+   "planets": {
+    "Mercury": [
+     "水星",
+     "Mercury"
+    ],
+    "Venus": [
+     "金星",
+     "Venus"
+    ],
+    "Earth": [
+     "地球",
+     "Earth"
+    ],
+    "Mars": [
+     "火星",
+     "Mars"
+    ],
+    "Jupiter": [
+     "木星",
+     "Jupiter"
+    ],
+    "Saturn": [
+     "土星",
+     "Saturn"
+    ],
+    "Uranus": [
+     "天王星",
+     "Uranus"
+    ],
+    "Neptune": [
+     "海王星",
+     "Neptune"
+    ]
+   },
+   "canadian_provinces": {
+    "Alberta": [
+     "阿尔伯塔省",
+     "亚伯达省",
+     "艾伯塔省",
+     "Alberta"
+    ],
+    "British Columbia": [
+     "不列颠哥伦比亚省",
+     "英属哥伦比亚省",
+     "卑诗省",
+     "英属哥伦比亚殖民地",
+     "不列颠哥伦比亚",
+     "British Columbia"
+    ],
+    "Manitoba": [
+     "马尼托巴省",
+     "曼尼托巴省",
+     "马尼托巴",
+     "曼尼托巴",
+     "Manitoba"
+    ],
+    "New Brunswick": [
+     "新不伦瑞克",
+     "新不伦瑞克省",
+     "New Brunswick"
+    ],
+    "Newfoundland and Labrador": [
+     "纽芬兰-拉布拉多省",
+     "纽芬兰-拉布拉多",
+     "新发地与拉布拉多",
+     "纽芬兰和拉布拉多省",
+     "Newfoundland and Labrador"
+    ],
+    "Nova Scotia": [
+     "新斯科舍省",
+     "诺瓦斯科舍省",
+     "新斯科细亚省",
+     "诺华斯高沙省",
+     "新苏格兰",
+     "Nova Scotia"
+    ],
+    "Ontario": [
+     "安大略省",
+     "安省",
+     "美丽的湖省",
+     "Ontario"
+    ],
+    "Prince Edward Island": [
+     "爱德华王子岛",
+     "爱德华王子岛省",
+     "Prince Edward Island"
+    ],
+    "Quebec": [
+     "魁北克省",
+     "魁北克",
+     "魁省",
+     "古壁省",
+     "Quebec"
+    ],
+    "Saskatchewan": [
+     "萨斯喀彻温省",
+     "萨斯喀彻温",
+     "沙士吉万省",
+     "萨省",
+     "沙斯卡寸旺省",
+     "萨克其万省",
+     "沙省",
+     "沙士吉万",
+     "沙斯卡寸旺",
+     "萨克其万",
+     "萨斯卡切温",
+     "沙斯卡其旺省",
+     "Saskatchewan"
+    ]
+   },
+   "us_state_capitals": {
+    "Montgomery": [
+     "蒙哥马利",
+     "Montgomery"
+    ],
+    "Juneau": [
+     "朱诺",
+     "Juneau"
+    ],
+    "Phoenix": [
+     "菲尼克斯",
+     "凤凰城",
+     "Phoenix"
+    ],
+    "Little Rock": [
+     "小石城",
+     "小岩城",
+     "Little Rock"
+    ],
+    "Sacramento": [
+     "萨克拉门托",
+     "沙加缅度",
+     "沙城",
+     "Sacramento"
+    ],
+    "Denver": [
+     "丹佛",
+     "Denver"
+    ],
+    "Hartford": [
+     "哈特福德",
+     "哈特福",
+     "Hartford"
+    ],
+    "Dover": [
+     "多佛",
+     "Dover"
+    ],
+    "Tallahassee": [
+     "塔拉赫西",
+     "塔拉哈西",
+     "Tallahassee"
+    ],
+    "Atlanta": [
+     "亚特兰大",
+     "亚特兰大市",
+     "亚城",
+     "阿特兰大",
+     "Atlanta"
+    ],
+    "Honolulu": [
+     "火奴鲁鲁",
+     "檀香山",
+     "屏蔽之湾",
+     "屏蔽湾",
+     "Honolulu"
+    ],
+    "Boise": [
+     "博伊西",
+     "波夕",
+     "博依西",
+     "博伊西市",
+     "波伊西",
+     "树城",
+     "贝市",
+     "Boise"
+    ],
+    "Springfield": [
+     "斯普林菲尔德",
+     "史普林菲尔德",
+     "春田市",
+     "春田",
+     "Springfield"
+    ],
+    "Indianapolis": [
+     "印第安纳波利斯",
+     "Indianapolis"
+    ],
+    "Des Moines": [
+     "得梅因",
+     "德梅因",
+     "狄蒙因",
+     "第蒙",
+     "迪莫伊",
+     "莫恩",
+     "狄蒙",
+     "Des Moines"
+    ],
+    "Topeka": [
+     "托皮卡",
+     "托彼卡",
+     "托佩卡",
+     "Topeka"
+    ],
+    "Frankfort": [
+     "法兰克福",
+     "Frankfort"
+    ],
+    "Baton Rouge": [
+     "巴吞鲁日",
+     "巴顿鲁治",
+     "巴顿鲁治市",
+     "Baton Rouge"
+    ],
+    "Augusta": [
+     "奥古斯塔",
+     "Augusta"
+    ],
+    "Annapolis": [
+     "安纳波利斯",
+     "安那玻里斯",
+     "马里兰州安纳波利斯",
+     "Annapolis"
+    ],
+    "Boston": [
+     "波士顿",
+     "波士顿市",
+     "Boston"
+    ],
+    "Lansing": [
+     "兰辛",
+     "兰辛市",
+     "Lansing"
+    ],
+    "Saint Paul": [
+     "圣保罗",
+     "Saint Paul",
+     "St. Paul"
+    ],
+    "Jackson": [
+     "杰克逊",
+     "杰克逊市",
+     "Jackson"
+    ],
+    "Jefferson City": [
+     "杰斐逊城",
+     "杰佛逊城",
+     "杰佛逊市",
+     "Jefferson City"
+    ],
+    "Helena": [
+     "赫勒拿",
+     "海伦娜",
+     "Helena"
+    ],
+    "Lincoln": [
+     "林肯",
+     "兰开斯特",
+     "林肯市",
+     "Lincoln"
+    ],
+    "Carson City": [
+     "卡森城",
+     "Carson City"
+    ],
+    "Concord": [
+     "康科德",
+     "Concord"
+    ],
+    "Trenton": [
+     "特伦顿",
+     "翠登",
+     "翠顿",
+     "Trenton"
+    ],
+    "Santa Fe": [
+     "圣菲",
+     "圣塔菲",
+     "圣大非",
+     "圣达菲",
+     "Santa Fe"
+    ],
+    "Albany": [
+     "奥尔巴尼",
+     "阿伯尼",
+     "雅宾利",
+     "阿尔巴尼",
+     "奥巴尼",
+     "Albany"
+    ],
+    "Raleigh": [
+     "罗利",
+     "罗里",
+     "洛利",
+     "洛丽",
+     "Raleigh"
+    ],
+    "Bismarck": [
+     "俾斯麦",
+     "俾斯麦警察局",
+     "Bismarck"
+    ],
+    "Columbus": [
+     "哥伦布",
+     "Columbus"
+    ],
+    "Oklahoma City": [
+     "俄克拉何马城",
+     "俄克拉荷马市",
+     "奥克拉荷马市",
+     "奥克拉荷马城",
+     "俄克拉荷马城",
+     "俄克拉何马市",
+     "Oklahoma City"
+    ],
+    "Salem": [
+     "塞勒姆",
+     "撒冷",
+     "榭冷",
+     "赛伦",
+     "Salem"
+    ],
+    "Harrisburg": [
+     "哈里斯堡",
+     "Harrisburg"
+    ],
+    "Providence": [
+     "普罗维登斯",
+     "普洛威顿斯",
+     "Providence"
+    ],
+    "Columbia": [
+     "哥伦比亚",
+     "Columbia"
+    ],
+    "Pierre": [
+     "皮尔",
+     "Pierre"
+    ],
+    "Nashville": [
+     "纳什维尔",
+     "纳士维",
+     "纳许维尔",
+     "Nashville"
+    ],
+    "Austin": [
+     "奥斯汀",
+     "柯士甸",
+     "Austin"
+    ],
+    "Salt Lake City": [
+     "盐湖城",
+     "Salt Lake City"
+    ],
+    "Montpelier": [
+     "蒙彼利埃",
+     "蒙特佩利尔",
+     "Montpelier"
+    ],
+    "Richmond": [
+     "里士满",
+     "里奇蒙",
+     "列治文",
+     "Richmond"
+    ],
+    "Olympia": [
+     "奥林匹亚",
+     "Olympia"
+    ],
+    "Charleston": [
+     "查尔斯顿",
+     "Charleston"
+    ],
+    "Madison": [
+     "麦迪逊",
+     "麦迪逊市",
+     "Madison"
+    ],
+    "Cheyenne": [
+     "夏延",
+     "夏安",
+     "Cheyenne"
+    ]
+   },
+   "eu_member_states": {
+    "Austria": [
+     "奥地利",
+     "奥地利共和国",
+     "Austria"
+    ],
+    "Belgium": [
+     "比利时",
+     "比利时王国",
+     "Belgium"
+    ],
+    "Bulgaria": [
+     "保加利亚",
+     "下巴尔干山谷",
+     "Bulgaria"
+    ],
+    "Croatia": [
+     "克罗地亚",
+     "克罗埃西亚",
+     "Croatia"
+    ],
+    "Cyprus": [
+     "塞浦路斯",
+     "赛普勒斯",
+     "希腊塞浦路斯",
+     "Cyprus"
+    ],
+    "Czechia": [
+     "捷克",
+     "捷克共和国",
+     "Czechia",
+     "Czech Republic"
+    ],
+    "Denmark": [
+     "丹麦",
+     "Denmark"
+    ],
+    "Estonia": [
+     "爱沙尼亚",
+     "爱沙尼亚共和国",
+     "Estonia"
+    ],
+    "Finland": [
+     "芬兰",
+     "芬兰共和国",
+     "Finland"
+    ],
+    "France": [
+     "法国",
+     "法兰西共和国",
+     "法兰西",
+     "France"
+    ],
+    "Germany": [
+     "德国",
+     "德意志",
+     "德意志联邦",
+     "德意志联邦共和国",
+     "独逸",
+     "Germany"
+    ],
+    "Greece": [
+     "希腊",
+     "希腊共和国",
+     "太阳岩石之地",
+     "太阳岩石共和国",
+     "阳岩共和国",
+     "希伦共和国",
+     "Greece"
+    ],
+    "Hungary": [
+     "匈牙利",
+     "匈牙利共和国",
+     "Hungary"
+    ],
+    "Ireland": [
+     "爱尔兰",
+     "爱尔兰共和国",
+     "Ireland"
+    ],
+    "Italy": [
+     "意大利",
+     "义大利",
+     "意大利共和国",
+     "义大利共和国",
+     "Italy"
+    ],
+    "Latvia": [
+     "拉脱维亚",
+     "Latvia"
+    ],
+    "Lithuania": [
+     "立陶宛",
+     "立陶宛共和国",
+     "Lithuania"
+    ],
+    "Luxembourg": [
+     "卢森堡",
+     "卢森堡大公国",
+     "卢森堡公国",
+     "Luxembourg"
+    ],
+    "Malta": [
+     "马耳他",
+     "马尔他",
+     "Malta"
+    ],
+    "Netherlands": [
+     "荷兰",
+     "尼德兰",
+     "尼德兰王国",
+     "红毛蕃",
+     "和兰",
+     "Netherlands",
+     "The Netherlands"
+    ],
+    "Poland": [
+     "波兰",
+     "波兰共和国",
+     "Poland"
+    ],
+    "Portugal": [
+     "葡萄牙",
+     "葡萄牙共和国",
+     "葡国",
+     "葡萄牙民国",
+     "Portugal"
+    ],
+    "Romania": [
+     "罗马尼亚",
+     "Romania"
+    ],
+    "Slovakia": [
+     "斯洛伐克",
+     "Slovakia"
+    ],
+    "Slovenia": [
+     "斯洛文尼亚",
+     "斯洛维尼亚",
+     "斯洛文尼亚共和国",
+     "Slovenia"
+    ],
+    "Spain": [
+     "西班牙",
+     "西班牙王国",
+     "日斯巴尼亚",
+     "Spain"
+    ],
+    "Sweden": [
+     "瑞典",
+     "瑞典王国",
+     "Sweden"
+    ]
+   },
+   "greek_letters": {
+    "Alpha": [
+     "阿尔法",
+     "Alpha"
+    ],
+    "Beta": [
+     "贝塔",
+     "Beta"
+    ],
+    "Gamma": [
+     "伽马",
+     "伽玛",
+     "Gamma"
+    ],
+    "Delta": [
+     "德尔塔",
+     "Delta"
+    ],
+    "Epsilon": [
+     "艾普西隆",
+     "伊普西隆",
+     "Epsilon"
+    ],
+    "Zeta": [
+     "泽塔",
+     "Zeta"
+    ],
+    "Eta": [
+     "伊塔",
+     "艾塔",
+     "Eta"
+    ],
+    "Theta": [
+     "西塔",
+     "Theta"
+    ],
+    "Iota": [
+     "约塔",
+     "艾欧塔",
+     "Iota"
+    ],
+    "Kappa": [
+     "卡帕",
+     "Kappa"
+    ],
+    "Lambda": [
+     "兰姆达",
+     "拉姆达",
+     "Lambda"
+    ],
+    "Mu": [
+     "缪",
+     "谬",
+     "Mu"
+    ],
+    "Nu": [
+     "纽",
+     "Nu"
+    ],
+    "Xi": [
+     "克西",
+     "Xi"
+    ],
+    "Omicron": [
+     "奥密克戎",
+     "奥米克戎",
+     "Omicron"
+    ],
+    "Pi": [
+     "派",
+     "Pi"
+    ],
+    "Rho": [
+     "柔",
+     "肉",
+     "Rho"
+    ],
+    "Sigma": [
+     "西格玛",
+     "西格马",
+     "Sigma"
+    ],
+    "Tau": [
+     "陶",
+     "套",
+     "Tau"
+    ],
+    "Upsilon": [
+     "宇普西隆",
+     "Upsilon"
+    ],
+    "Phi": [
+     "斐",
+     "菲",
+     "Phi"
+    ],
+    "Chi": [
+     "希",
+     "卡伊",
+     "Chi"
+    ],
+    "Psi": [
+     "普西",
+     "Psi"
+    ],
+    "Omega": [
+     "欧米伽",
+     "奥米伽",
+     "欧米茄",
+     "Omega"
+    ]
+   },
+   "zodiac_signs": {
+    "Aries": [
+     "白羊座",
+     "Aries"
+    ],
+    "Taurus": [
+     "金牛座",
+     "Taurus"
+    ],
+    "Gemini": [
+     "双子座",
+     "Gemini"
+    ],
+    "Cancer": [
+     "巨蟹座",
+     "Cancer"
+    ],
+    "Leo": [
+     "狮子座",
+     "Leo"
+    ],
+    "Virgo": [
+     "处女座",
+     "Virgo"
+    ],
+    "Libra": [
+     "天秤座",
+     "天平座",
+     "Libra"
+    ],
+    "Scorpio": [
+     "天蝎座",
+     "Scorpio"
+    ],
+    "Sagittarius": [
+     "射手座",
+     "人马座",
+     "Sagittarius"
+    ],
+    "Capricorn": [
+     "摩羯座",
+     "山羊座",
+     "Capricorn"
+    ],
+    "Aquarius": [
+     "水瓶座",
+     "宝瓶座",
+     "Aquarius"
+    ],
+    "Pisces": [
+     "双鱼座",
+     "Pisces"
+    ]
+   },
+   "months": {
+    "January": [
+     "1月",
+     "一月",
+     "January"
+    ],
+    "February": [
+     "2月",
+     "二月",
+     "February"
+    ],
+    "March": [
+     "3月",
+     "March"
+    ],
+    "April": [
+     "4月",
+     "四月",
+     "April"
+    ],
+    "May": [
+     "5月",
+     "May"
+    ],
+    "June": [
+     "6月",
+     "June"
+    ],
+    "July": [
+     "7月",
+     "七月",
+     "July"
+    ],
+    "August": [
+     "8月",
+     "August"
+    ],
+    "September": [
+     "9月",
+     "九月",
+     "September"
+    ],
+    "October": [
+     "10月",
+     "October"
+    ],
+    "November": [
+     "11月",
+     "November"
+    ],
+    "December": [
+     "12月",
+     "December"
+    ]
+   },
+   "south_american_countries": {
+    "Argentina": [
+     "阿根廷",
+     "阿根廷共和国",
+     "亚根廷",
+     "亜尔然廷",
+     "亜尔然丁",
+     "Argentina"
+    ],
+    "Bolivia": [
+     "玻利维亚",
+     "多民族玻利维亚国",
+     "Bolivia"
+    ],
+    "Brazil": [
+     "巴西",
+     "Brazil"
+    ],
+    "Chile": [
+     "智利",
+     "智利共和国",
+     "Chile"
+    ],
+    "Colombia": [
+     "哥伦比亚",
+     "Colombia"
+    ],
+    "Ecuador": [
+     "厄瓜多尔",
+     "厄瓜多",
+     "厄瓜多共和国",
+     "赤道国",
+     "厄瓜多尔共和国",
+     "Ecuador"
+    ],
+    "Guyana": [
+     "圭亚那",
+     "盖亚那",
+     "圭亚那合作共和国",
+     "圭雅那",
+     "Guyana"
+    ],
+    "Paraguay": [
+     "巴拉圭",
+     "Paraguay"
+    ],
+    "Peru": [
+     "秘鲁",
+     "秘鲁共和国",
+     "Peru"
+    ],
+    "Suriname": [
+     "苏里南",
+     "苏利南",
+     "苏里南共和国",
+     "荷属圭亚那",
+     "Suriname"
+    ],
+    "Uruguay": [
+     "乌拉圭",
+     "乌拉圭东岸共和国",
+     "Uruguay"
+    ],
+    "Venezuela": [
+     "委内瑞拉",
+     "Venezuela"
+    ]
+   },
+   "continents": {
+    "Africa": [
+     "非洲",
+     "非洲大陆",
+     "黑暗大陆",
+     "黑暗的大陆",
+     "阳光之地",
+     "Africa"
+    ],
+    "Antarctica": [
+     "南极洲",
+     "Antarctica"
+    ],
+    "Asia": [
+     "亚洲",
+     "亚细亚",
+     "日出之地",
+     "东日洲",
+     "Asia"
+    ],
+    "Australia": [
+     "澳洲大陆",
+     "澳大利亚洲",
+     "大洋洲",
+     "澳大利亚和大洋洲",
+     "澳洲和大洋洲",
+     "Australia",
+     "Oceania"
+    ],
+    "Europe": [
+     "欧洲",
+     "欧罗巴",
+     "日落之地",
+     "西日洲",
+     "Europe"
+    ],
+    "North America": [
+     "北美洲",
+     "北美",
+     "North America"
+    ],
+    "South America": [
+     "南美洲",
+     "南美",
+     "South America"
+    ]
+   },
+   "australian_states": {
+    "New South Wales": [
+     "新南威尔士州",
+     "新南威尔斯州",
+     "新南威尔士",
+     "新南威尔斯",
+     "纽修威",
+     "纽省",
+     "New South Wales"
+    ],
+    "Queensland": [
+     "昆士兰州",
+     "昆士兰",
+     "昆省",
+     "昆士兰省",
+     "Queensland"
+    ],
+    "South Australia": [
+     "南澳大利亚州",
+     "南澳州",
+     "南澳省",
+     "南澳大利亚",
+     "南澳大利亚省",
+     "南澳洲州",
+     "南澳洲",
+     "South Australia"
+    ],
+    "Tasmania": [
+     "塔斯马尼亚州",
+     "塔斯曼尼亚州",
+     "塔斯曼尼亚",
+     "塔斯马尼亚",
+     "塔斯马尼亚岛",
+     "范迪门斯地",
+     "塔州",
+     "Tasmania"
+    ],
+    "Victoria": [
+     "维多利亚州",
+     "维多利亚省",
+     "维多利亚洲",
+     "Victoria"
+    ],
+    "Western Australia": [
+     "西澳大利亚州",
+     "西澳州",
+     "西澳",
+     "Western Australia"
+    ]
+   }
+  }
+ },
+ "provenance": {
+  "us_states": {
+   "Alabama": [
+    {
+     "qid": "Q173",
+     "lastrevid": 2572930712
+    }
+   ],
+   "Alaska": [
+    {
+     "qid": "Q797",
+     "lastrevid": 2575126338
+    }
+   ],
+   "Arizona": [
+    {
+     "qid": "Q816",
+     "lastrevid": 2573133261
+    }
+   ],
+   "Arkansas": [
+    {
+     "qid": "Q1612",
+     "lastrevid": 2575234163
+    }
+   ],
+   "California": [
+    {
+     "qid": "Q99",
+     "lastrevid": 2575125610
+    }
+   ],
+   "Colorado": [
+    {
+     "qid": "Q1261",
+     "lastrevid": 2575227882
+    }
+   ],
+   "Connecticut": [
+    {
+     "qid": "Q779",
+     "lastrevid": 2574500487
+    }
+   ],
+   "Delaware": [
+    {
+     "qid": "Q1393",
+     "lastrevid": 2574502901
+    }
+   ],
+   "Florida": [
+    {
+     "qid": "Q812",
+     "lastrevid": 2574626696
+    }
+   ],
+   "Georgia": [
+    {
+     "qid": "Q1428",
+     "lastrevid": 2575232004
+    }
+   ],
+   "Hawaii": [
+    {
+     "qid": "Q782",
+     "lastrevid": 2575324039
+    }
+   ],
+   "Idaho": [
+    {
+     "qid": "Q1221",
+     "lastrevid": 2575227407
+    }
+   ],
+   "Illinois": [
+    {
+     "qid": "Q1204",
+     "lastrevid": 2573133378
+    }
+   ],
+   "Indiana": [
+    {
+     "qid": "Q1415",
+     "lastrevid": 2573276338
+    }
+   ],
+   "Iowa": [
+    {
+     "qid": "Q1546",
+     "lastrevid": 2573132865
+    }
+   ],
+   "Kansas": [
+    {
+     "qid": "Q1558",
+     "lastrevid": 2574177414
+    }
+   ],
+   "Kentucky": [
+    {
+     "qid": "Q1603",
+     "lastrevid": 2573127865
+    }
+   ],
+   "Louisiana": [
+    {
+     "qid": "Q1588",
+     "lastrevid": 2573128293
+    }
+   ],
+   "Maine": [
+    {
+     "qid": "Q724",
+     "lastrevid": 2575288239
+    }
+   ],
+   "Maryland": [
+    {
+     "qid": "Q1391",
+     "lastrevid": 2575231665
+    }
+   ],
+   "Massachusetts": [
+    {
+     "qid": "Q771",
+     "lastrevid": 2574500526
+    }
+   ],
+   "Michigan": [
+    {
+     "qid": "Q1166",
+     "lastrevid": 2575226858
+    }
+   ],
+   "Minnesota": [
+    {
+     "qid": "Q1527",
+     "lastrevid": 2573497434
+    }
+   ],
+   "Mississippi": [
+    {
+     "qid": "Q1494",
+     "lastrevid": 2575232878
+    }
+   ],
+   "Missouri": [
+    {
+     "qid": "Q1581",
+     "lastrevid": 2575233534
+    }
+   ],
+   "Montana": [
+    {
+     "qid": "Q1212",
+     "lastrevid": 2573129129
+    }
+   ],
+   "Nebraska": [
+    {
+     "qid": "Q1553",
+     "lastrevid": 2575233419
+    }
+   ],
+   "Nevada": [
+    {
+     "qid": "Q1227",
+     "lastrevid": 2575227534
+    }
+   ],
+   "New Hampshire": [
+    {
+     "qid": "Q759",
+     "lastrevid": 2574499280
+    }
+   ],
+   "New Jersey": [
+    {
+     "qid": "Q1408",
+     "lastrevid": 2574500533
+    }
+   ],
+   "New Mexico": [
+    {
+     "qid": "Q1522",
+     "lastrevid": 2573650067
+    }
+   ],
+   "New York": [
+    {
+     "qid": "Q1384",
+     "lastrevid": 2575400528
+    }
+   ],
+   "North Carolina": [
+    {
+     "qid": "Q1454",
+     "lastrevid": 2575232073
+    }
+   ],
+   "North Dakota": [
+    {
+     "qid": "Q1207",
+     "lastrevid": 2573131642
+    }
+   ],
+   "Ohio": [
+    {
+     "qid": "Q1397",
+     "lastrevid": 2575231711
+    }
+   ],
+   "Oklahoma": [
+    {
+     "qid": "Q1649",
+     "lastrevid": 2573678871
+    }
+   ],
+   "Oregon": [
+    {
+     "qid": "Q824",
+     "lastrevid": 2575293790
+    }
+   ],
+   "Pennsylvania": [
+    {
+     "qid": "Q1400",
+     "lastrevid": 2574500558
+    }
+   ],
+   "Rhode Island": [
+    {
+     "qid": "Q1387",
+     "lastrevid": 2574500568
+    }
+   ],
+   "South Carolina": [
+    {
+     "qid": "Q1456",
+     "lastrevid": 2575232078
+    }
+   ],
+   "South Dakota": [
+    {
+     "qid": "Q1211",
+     "lastrevid": 2575227283
+    }
+   ],
+   "Tennessee": [
+    {
+     "qid": "Q1509",
+     "lastrevid": 2575233053
+    }
+   ],
+   "Texas": [
+    {
+     "qid": "Q1439",
+     "lastrevid": 2573131822
+    }
+   ],
+   "Utah": [
+    {
+     "qid": "Q829",
+     "lastrevid": 2575294074
+    }
+   ],
+   "Vermont": [
+    {
+     "qid": "Q16551",
+     "lastrevid": 2574500582
+    }
+   ],
+   "Virginia": [
+    {
+     "qid": "Q1370",
+     "lastrevid": 2575231222
+    }
+   ],
+   "Washington": [
+    {
+     "qid": "Q1223",
+     "lastrevid": 2575227531
+    }
+   ],
+   "West Virginia": [
+    {
+     "qid": "Q1371",
+     "lastrevid": 2573132283
+    }
+   ],
+   "Wisconsin": [
+    {
+     "qid": "Q1537",
+     "lastrevid": 2573132375
+    }
+   ],
+   "Wyoming": [
+    {
+     "qid": "Q1214",
+     "lastrevid": 2573132118
+    }
+   ]
+  },
+  "chemical_elements": {
+   "Hydrogen": [
+    {
+     "qid": "Q556",
+     "lastrevid": 2572931100
+    }
+   ],
+   "Helium": [
+    {
+     "qid": "Q560",
+     "lastrevid": 2575105446
+    }
+   ],
+   "Lithium": [
+    {
+     "qid": "Q568",
+     "lastrevid": 2573362140
+    }
+   ],
+   "Beryllium": [
+    {
+     "qid": "Q569",
+     "lastrevid": 2575160394
+    }
+   ],
+   "Boron": [
+    {
+     "qid": "Q618",
+     "lastrevid": 2575105473
+    }
+   ],
+   "Carbon": [
+    {
+     "qid": "Q623",
+     "lastrevid": 2574495668
+    }
+   ],
+   "Nitrogen": [
+    {
+     "qid": "Q627",
+     "lastrevid": 2572954364
+    }
+   ],
+   "Oxygen": [
+    {
+     "qid": "Q629",
+     "lastrevid": 2572960463
+    }
+   ],
+   "Fluorine": [
+    {
+     "qid": "Q650",
+     "lastrevid": 2572926924
+    }
+   ],
+   "Neon": [
+    {
+     "qid": "Q654",
+     "lastrevid": 2575105645
+    }
+   ],
+   "Sodium": [
+    {
+     "qid": "Q658",
+     "lastrevid": 2575105654
+    }
+   ],
+   "Magnesium": [
+    {
+     "qid": "Q660",
+     "lastrevid": 2575105657
+    }
+   ],
+   "Aluminium": [
+    {
+     "qid": "Q663",
+     "lastrevid": 2575105667
+    }
+   ],
+   "Silicon": [
+    {
+     "qid": "Q670",
+     "lastrevid": 2575105675
+    }
+   ],
+   "Phosphorus": [
+    {
+     "qid": "Q674",
+     "lastrevid": 2572961897
+    }
+   ],
+   "Sulfur": [
+    {
+     "qid": "Q682",
+     "lastrevid": 2574783305
+    }
+   ],
+   "Chlorine": [
+    {
+     "qid": "Q688",
+     "lastrevid": 2574495607
+    }
+   ],
+   "Argon": [
+    {
+     "qid": "Q696",
+     "lastrevid": 2575105909
+    }
+   ],
+   "Potassium": [
+    {
+     "qid": "Q703",
+     "lastrevid": 2575105951
+    }
+   ],
+   "Calcium": [
+    {
+     "qid": "Q706",
+     "lastrevid": 2575105965
+    }
+   ],
+   "Scandium": [
+    {
+     "qid": "Q713",
+     "lastrevid": 2575105997
+    }
+   ],
+   "Titanium": [
+    {
+     "qid": "Q716",
+     "lastrevid": 2575106012
+    }
+   ],
+   "Vanadium": [
+    {
+     "qid": "Q722",
+     "lastrevid": 2575106021
+    }
+   ],
+   "Chromium": [
+    {
+     "qid": "Q725",
+     "lastrevid": 2575106034
+    }
+   ],
+   "Manganese": [
+    {
+     "qid": "Q731",
+     "lastrevid": 2574495948
+    }
+   ],
+   "Iron": [
+    {
+     "qid": "Q677",
+     "lastrevid": 2575105682
+    }
+   ],
+   "Cobalt": [
+    {
+     "qid": "Q740",
+     "lastrevid": 2574045054
+    }
+   ],
+   "Nickel": [
+    {
+     "qid": "Q744",
+     "lastrevid": 2574045117
+    }
+   ],
+   "Copper": [
+    {
+     "qid": "Q753",
+     "lastrevid": 2574045177
+    }
+   ],
+   "Zinc": [
+    {
+     "qid": "Q758",
+     "lastrevid": 2574045224
+    }
+   ],
+   "Gallium": [
+    {
+     "qid": "Q861",
+     "lastrevid": 2574495682
+    }
+   ],
+   "Germanium": [
+    {
+     "qid": "Q867",
+     "lastrevid": 2574045358
+    }
+   ],
+   "Arsenic": [
+    {
+     "qid": "Q871",
+     "lastrevid": 2574184138
+    }
+   ],
+   "Selenium": [
+    {
+     "qid": "Q876",
+     "lastrevid": 2574175673
+    }
+   ],
+   "Bromine": [
+    {
+     "qid": "Q879",
+     "lastrevid": 2572911690
+    }
+   ],
+   "Krypton": [
+    {
+     "qid": "Q888",
+     "lastrevid": 2575106113
+    }
+   ],
+   "Rubidium": [
+    {
+     "qid": "Q895",
+     "lastrevid": 2575132366
+    }
+   ],
+   "Strontium": [
+    {
+     "qid": "Q938",
+     "lastrevid": 2575160581
+    }
+   ],
+   "Yttrium": [
+    {
+     "qid": "Q941",
+     "lastrevid": 2575132535
+    }
+   ],
+   "Zirconium": [
+    {
+     "qid": "Q1038",
+     "lastrevid": 2575132590
+    }
+   ],
+   "Niobium": [
+    {
+     "qid": "Q1046",
+     "lastrevid": 2575132773
+    }
+   ],
+   "Molybdenum": [
+    {
+     "qid": "Q1053",
+     "lastrevid": 2575160852
+    }
+   ],
+   "Technetium": [
+    {
+     "qid": "Q1054",
+     "lastrevid": 2575213171
+    }
+   ],
+   "Ruthenium": [
+    {
+     "qid": "Q1086",
+     "lastrevid": 2575106412
+    }
+   ],
+   "Rhodium": [
+    {
+     "qid": "Q1087",
+     "lastrevid": 2575106421
+    }
+   ],
+   "Palladium": [
+    {
+     "qid": "Q1089",
+     "lastrevid": 2575106429
+    }
+   ],
+   "Silver": [
+    {
+     "qid": "Q1090",
+     "lastrevid": 2575106433
+    }
+   ],
+   "Cadmium": [
+    {
+     "qid": "Q1091",
+     "lastrevid": 2575106442
+    }
+   ],
+   "Indium": [
+    {
+     "qid": "Q1094",
+     "lastrevid": 2575106447
+    }
+   ],
+   "Tin": [
+    {
+     "qid": "Q1096",
+     "lastrevid": 2575106460
+    }
+   ],
+   "Antimony": [
+    {
+     "qid": "Q1099",
+     "lastrevid": 2575106474
+    }
+   ],
+   "Tellurium": [
+    {
+     "qid": "Q1100",
+     "lastrevid": 2575106481
+    }
+   ],
+   "Iodine": [
+    {
+     "qid": "Q1103",
+     "lastrevid": 2575160997
+    }
+   ],
+   "Xenon": [
+    {
+     "qid": "Q1106",
+     "lastrevid": 2574780271
+    }
+   ],
+   "Caesium": [
+    {
+     "qid": "Q1108",
+     "lastrevid": 2574073275
+    }
+   ],
+   "Barium": [
+    {
+     "qid": "Q1112",
+     "lastrevid": 2574495649
+    }
+   ],
+   "Lanthanum": [
+    {
+     "qid": "Q1801",
+     "lastrevid": 2574076497
+    }
+   ],
+   "Cerium": [
+    {
+     "qid": "Q1385",
+     "lastrevid": 2575106711
+    }
+   ],
+   "Praseodymium": [
+    {
+     "qid": "Q1386",
+     "lastrevid": 2575106721
+    }
+   ],
+   "Neodymium": [
+    {
+     "qid": "Q1388",
+     "lastrevid": 2574711005
+    }
+   ],
+   "Promethium": [
+    {
+     "qid": "Q1809",
+     "lastrevid": 2572964571
+    }
+   ],
+   "Samarium": [
+    {
+     "qid": "Q1819",
+     "lastrevid": 2574175069
+    }
+   ],
+   "Europium": [
+    {
+     "qid": "Q1396",
+     "lastrevid": 2574076381
+    }
+   ],
+   "Gadolinium": [
+    {
+     "qid": "Q1832",
+     "lastrevid": 2574076516
+    }
+   ],
+   "Terbium": [
+    {
+     "qid": "Q1838",
+     "lastrevid": 2574076533
+    }
+   ],
+   "Dysprosium": [
+    {
+     "qid": "Q1843",
+     "lastrevid": 2574076542
+    }
+   ],
+   "Holmium": [
+    {
+     "qid": "Q1846",
+     "lastrevid": 2574076547
+    }
+   ],
+   "Erbium": [
+    {
+     "qid": "Q1849",
+     "lastrevid": 2575161481
+    }
+   ],
+   "Thulium": [
+    {
+     "qid": "Q1853",
+     "lastrevid": 2575133494
+    }
+   ],
+   "Ytterbium": [
+    {
+     "qid": "Q1855",
+     "lastrevid": 2575106818
+    }
+   ],
+   "Lutetium": [
+    {
+     "qid": "Q1857",
+     "lastrevid": 2575161979
+    }
+   ],
+   "Hafnium": [
+    {
+     "qid": "Q1119",
+     "lastrevid": 2575161258
+    }
+   ],
+   "Tantalum": [
+    {
+     "qid": "Q1123",
+     "lastrevid": 2574495652
+    }
+   ],
+   "Tungsten": [
+    {
+     "qid": "Q743",
+     "lastrevid": 2573001101
+    }
+   ],
+   "Rhenium": [
+    {
+     "qid": "Q737",
+     "lastrevid": 2574045012
+    }
+   ],
+   "Osmium": [
+    {
+     "qid": "Q751",
+     "lastrevid": 2574045153
+    }
+   ],
+   "Iridium": [
+    {
+     "qid": "Q877",
+     "lastrevid": 2574045417
+    }
+   ],
+   "Platinum": [
+    {
+     "qid": "Q880",
+     "lastrevid": 2575106101
+    }
+   ],
+   "Gold": [
+    {
+     "qid": "Q897",
+     "lastrevid": 2575106144
+    }
+   ],
+   "Mercury": [
+    {
+     "qid": "Q925",
+     "lastrevid": 2575106173
+    }
+   ],
+   "Thallium": [
+    {
+     "qid": "Q932",
+     "lastrevid": 2575106240
+    }
+   ],
+   "Lead": [
+    {
+     "qid": "Q708",
+     "lastrevid": 2575105986
+    }
+   ],
+   "Bismuth": [
+    {
+     "qid": "Q942",
+     "lastrevid": 2575106289
+    }
+   ],
+   "Polonium": [
+    {
+     "qid": "Q979",
+     "lastrevid": 2575106299
+    }
+   ],
+   "Astatine": [
+    {
+     "qid": "Q999",
+     "lastrevid": 2575106324
+    }
+   ],
+   "Radon": [
+    {
+     "qid": "Q1133",
+     "lastrevid": 2574073393
+    }
+   ],
+   "Francium": [
+    {
+     "qid": "Q671",
+     "lastrevid": 2575105677
+    }
+   ],
+   "Radium": [
+    {
+     "qid": "Q1128",
+     "lastrevid": 2574495997
+    }
+   ],
+   "Actinium": [
+    {
+     "qid": "Q1121",
+     "lastrevid": 2572844280
+    }
+   ],
+   "Thorium": [
+    {
+     "qid": "Q1115",
+     "lastrevid": 2575133133
+    }
+   ],
+   "Protactinium": [
+    {
+     "qid": "Q1109",
+     "lastrevid": 2575133076
+    }
+   ],
+   "Uranium": [
+    {
+     "qid": "Q1098",
+     "lastrevid": 2574764423
+    }
+   ],
+   "Neptunium": [
+    {
+     "qid": "Q1105",
+     "lastrevid": 2573916232
+    }
+   ],
+   "Plutonium": [
+    {
+     "qid": "Q1102",
+     "lastrevid": 2573899168
+    }
+   ],
+   "Americium": [
+    {
+     "qid": "Q1872",
+     "lastrevid": 2575162165
+    }
+   ],
+   "Curium": [
+    {
+     "qid": "Q1876",
+     "lastrevid": 2575162323
+    }
+   ],
+   "Berkelium": [
+    {
+     "qid": "Q1882",
+     "lastrevid": 2572910371
+    }
+   ],
+   "Californium": [
+    {
+     "qid": "Q1888",
+     "lastrevid": 2572916558
+    }
+   ],
+   "Einsteinium": [
+    {
+     "qid": "Q1892",
+     "lastrevid": 2572944774
+    }
+   ],
+   "Fermium": [
+    {
+     "qid": "Q1896",
+     "lastrevid": 2573043923
+    }
+   ],
+   "Mendelevium": [
+    {
+     "qid": "Q1898",
+     "lastrevid": 2574981069
+    }
+   ],
+   "Nobelium": [
+    {
+     "qid": "Q1901",
+     "lastrevid": 2574495661
+    }
+   ],
+   "Lawrencium": [
+    {
+     "qid": "Q1905",
+     "lastrevid": 2573327032
+    }
+   ],
+   "Rutherfordium": [
+    {
+     "qid": "Q1226",
+     "lastrevid": 2574173039
+    }
+   ],
+   "Dubnium": [
+    {
+     "qid": "Q1232",
+     "lastrevid": 2572924259
+    }
+   ],
+   "Seaborgium": [
+    {
+     "qid": "Q1234",
+     "lastrevid": 2572987035
+    }
+   ],
+   "Bohrium": [
+    {
+     "qid": "Q1249",
+     "lastrevid": 2572906869
+    }
+   ],
+   "Hassium": [
+    {
+     "qid": "Q1252",
+     "lastrevid": 2572935262
+    }
+   ],
+   "Meitnerium": [
+    {
+     "qid": "Q1258",
+     "lastrevid": 2574368125
+    }
+   ],
+   "Darmstadtium": [
+    {
+     "qid": "Q1266",
+     "lastrevid": 2572924502
+    }
+   ],
+   "Roentgenium": [
+    {
+     "qid": "Q1272",
+     "lastrevid": 2572977161
+    }
+   ],
+   "Copernicium": [
+    {
+     "qid": "Q1278",
+     "lastrevid": 2572920099
+    }
+   ],
+   "Nihonium": [
+    {
+     "qid": "Q1301",
+     "lastrevid": 2572958573
+    }
+   ],
+   "Flerovium": [
+    {
+     "qid": "Q1302",
+     "lastrevid": 2572928007
+    }
+   ],
+   "Moscovium": [
+    {
+     "qid": "Q1303",
+     "lastrevid": 2572947575
+    }
+   ],
+   "Livermorium": [
+    {
+     "qid": "Q1304",
+     "lastrevid": 2572947009
+    }
+   ],
+   "Tennessine": [
+    {
+     "qid": "Q1306",
+     "lastrevid": 2573000003
+    }
+   ],
+   "Oganesson": [
+    {
+     "qid": "Q1307",
+     "lastrevid": 2572960658
+    }
+   ]
+  },
+  "african_countries": {
+   "Algeria": [
+    {
+     "qid": "Q262",
+     "lastrevid": 2575376316
+    }
+   ],
+   "Angola": [
+    {
+     "qid": "Q916",
+     "lastrevid": 2575351717
+    }
+   ],
+   "Benin": [
+    {
+     "qid": "Q962",
+     "lastrevid": 2575353152
+    }
+   ],
+   "Botswana": [
+    {
+     "qid": "Q963",
+     "lastrevid": 2575353459
+    }
+   ],
+   "Burkina Faso": [
+    {
+     "qid": "Q965",
+     "lastrevid": 2575353992
+    }
+   ],
+   "Burundi": [
+    {
+     "qid": "Q967",
+     "lastrevid": 2575354091
+    }
+   ],
+   "Cabo Verde": [
+    {
+     "qid": "Q1011",
+     "lastrevid": 2575364916
+    }
+   ],
+   "Cameroon": [
+    {
+     "qid": "Q1009",
+     "lastrevid": 2575365815
+    }
+   ],
+   "Central African Republic": [
+    {
+     "qid": "Q929",
+     "lastrevid": 2575370808
+    }
+   ],
+   "Chad": [
+    {
+     "qid": "Q657",
+     "lastrevid": 2575373936
+    }
+   ],
+   "Comoros": [
+    {
+     "qid": "Q970",
+     "lastrevid": 2574608984
+    }
+   ],
+   "Democratic Republic of the Congo": [
+    {
+     "qid": "Q974",
+     "lastrevid": 2575370382
+    }
+   ],
+   "Republic of the Congo": [
+    {
+     "qid": "Q971",
+     "lastrevid": 2575370670
+    }
+   ],
+   "Djibouti": [
+    {
+     "qid": "Q977",
+     "lastrevid": 2575374594
+    }
+   ],
+   "Egypt": [
+    {
+     "qid": "Q79",
+     "lastrevid": 2575400276
+    }
+   ],
+   "Equatorial Guinea": [
+    {
+     "qid": "Q983",
+     "lastrevid": 2575355724
+    }
+   ],
+   "Eritrea": [
+    {
+     "qid": "Q986",
+     "lastrevid": 2575354896
+    }
+   ],
+   "Eswatini": [
+    {
+     "qid": "Q1050",
+     "lastrevid": 2575355135
+    }
+   ],
+   "Ethiopia": [
+    {
+     "qid": "Q115",
+     "lastrevid": 2575355226
+    }
+   ],
+   "Gabon": [
+    {
+     "qid": "Q1000",
+     "lastrevid": 2575355465
+    }
+   ],
+   "Gambia": [
+    {
+     "qid": "Q1005",
+     "lastrevid": 2575355633
+    }
+   ],
+   "Ghana": [
+    {
+     "qid": "Q117",
+     "lastrevid": 2575355668
+    }
+   ],
+   "Guinea": [
+    {
+     "qid": "Q1006",
+     "lastrevid": 2575351637
+    }
+   ],
+   "Guinea-Bissau": [
+    {
+     "qid": "Q1007",
+     "lastrevid": 2575351600
+    }
+   ],
+   "Ivory Coast": [
+    {
+     "qid": "Q1008",
+     "lastrevid": 2575377339
+    }
+   ],
+   "Kenya": [
+    {
+     "qid": "Q114",
+     "lastrevid": 2575366219
+    }
+   ],
+   "Lesotho": [
+    {
+     "qid": "Q1013",
+     "lastrevid": 2575366644
+    }
+   ],
+   "Liberia": [
+    {
+     "qid": "Q1014",
+     "lastrevid": 2575366797
+    }
+   ],
+   "Libya": [
+    {
+     "qid": "Q1016",
+     "lastrevid": 2574609279
+    }
+   ],
+   "Madagascar": [
+    {
+     "qid": "Q1019",
+     "lastrevid": 2575367074
+    }
+   ],
+   "Malawi": [
+    {
+     "qid": "Q1020",
+     "lastrevid": 2575367211
+    }
+   ],
+   "Mali": [
+    {
+     "qid": "Q912",
+     "lastrevid": 2575367260
+    }
+   ],
+   "Mauritania": [
+    {
+     "qid": "Q1025",
+     "lastrevid": 2575367964
+    }
+   ],
+   "Mauritius": [
+    {
+     "qid": "Q1027",
+     "lastrevid": 2575367883
+    }
+   ],
+   "Morocco": [
+    {
+     "qid": "Q1028",
+     "lastrevid": 2575302735
+    }
+   ],
+   "Mozambique": [
+    {
+     "qid": "Q1029",
+     "lastrevid": 2575368810
+    }
+   ],
+   "Namibia": [
+    {
+     "qid": "Q1030",
+     "lastrevid": 2575368889
+    }
+   ],
+   "Niger": [
+    {
+     "qid": "Q1032",
+     "lastrevid": 2575369208
+    }
+   ],
+   "Nigeria": [
+    {
+     "qid": "Q1033",
+     "lastrevid": 2575491326
+    }
+   ],
+   "Rwanda": [
+    {
+     "qid": "Q1037",
+     "lastrevid": 2575371033
+    }
+   ],
+   "Sao Tome and Principe": [
+    {
+     "qid": "Q1039",
+     "lastrevid": 2575371702
+    }
+   ],
+   "Senegal": [
+    {
+     "qid": "Q1041",
+     "lastrevid": 2575372114
+    }
+   ],
+   "Seychelles": [
+    {
+     "qid": "Q1042",
+     "lastrevid": 2575366045
+    }
+   ],
+   "Sierra Leone": [
+    {
+     "qid": "Q1044",
+     "lastrevid": 2575372445
+    }
+   ],
+   "Somalia": [
+    {
+     "qid": "Q1045",
+     "lastrevid": 2575372919
+    }
+   ],
+   "South Africa": [
+    {
+     "qid": "Q258",
+     "lastrevid": 2574999176
+    }
+   ],
+   "South Sudan": [
+    {
+     "qid": "Q958",
+     "lastrevid": 2574610970
+    }
+   ],
+   "Sudan": [
+    {
+     "qid": "Q1049",
+     "lastrevid": 2575373057
+    }
+   ],
+   "Tanzania": [
+    {
+     "qid": "Q924",
+     "lastrevid": 2575373387
+    }
+   ],
+   "Togo": [
+    {
+     "qid": "Q945",
+     "lastrevid": 2575373766
+    }
+   ],
+   "Tunisia": [
+    {
+     "qid": "Q948",
+     "lastrevid": 2574612888
+    }
+   ],
+   "Uganda": [
+    {
+     "qid": "Q1036",
+     "lastrevid": 2575374330
+    }
+   ],
+   "Zambia": [
+    {
+     "qid": "Q953",
+     "lastrevid": 2575371347
+    }
+   ],
+   "Zimbabwe": [
+    {
+     "qid": "Q954",
+     "lastrevid": 2575372281
+    }
+   ]
+  },
+  "us_presidents": {
+   "George Washington": [
+    {
+     "qid": "Q23",
+     "lastrevid": 2575392704
+    }
+   ],
+   "John Adams": [
+    {
+     "qid": "Q11806",
+     "lastrevid": 2573859472
+    }
+   ],
+   "Thomas Jefferson": [
+    {
+     "qid": "Q11812",
+     "lastrevid": 2575028230
+    }
+   ],
+   "James Madison": [
+    {
+     "qid": "Q11813",
+     "lastrevid": 2570791706
+    }
+   ],
+   "James Monroe": [
+    {
+     "qid": "Q11815",
+     "lastrevid": 2570948000
+    }
+   ],
+   "John Quincy Adams": [
+    {
+     "qid": "Q11816",
+     "lastrevid": 2575151182
+    }
+   ],
+   "Andrew Jackson": [
+    {
+     "qid": "Q11817",
+     "lastrevid": 2574316480
+    }
+   ],
+   "Martin Van Buren": [
+    {
+     "qid": "Q11820",
+     "lastrevid": 2573859806
+    }
+   ],
+   "William Henry Harrison": [
+    {
+     "qid": "Q11869",
+     "lastrevid": 2572636408
+    }
+   ],
+   "John Tyler": [
+    {
+     "qid": "Q11881",
+     "lastrevid": 2572593396
+    }
+   ],
+   "James K. Polk": [
+    {
+     "qid": "Q11891",
+     "lastrevid": 2572590113
+    }
+   ],
+   "Zachary Taylor": [
+    {
+     "qid": "Q11896",
+     "lastrevid": 2575034826
+    }
+   ],
+   "Millard Fillmore": [
+    {
+     "qid": "Q12306",
+     "lastrevid": 2575006944
+    }
+   ],
+   "Franklin Pierce": [
+    {
+     "qid": "Q12312",
+     "lastrevid": 2575316137
+    }
+   ],
+   "James Buchanan": [
+    {
+     "qid": "Q12325",
+     "lastrevid": 2567581871
+    }
+   ],
+   "Abraham Lincoln": [
+    {
+     "qid": "Q91",
+     "lastrevid": 2575166702
+    }
+   ],
+   "Andrew Johnson": [
+    {
+     "qid": "Q8612",
+     "lastrevid": 2574316711
+    }
+   ],
+   "Ulysses S. Grant": [
+    {
+     "qid": "Q34836",
+     "lastrevid": 2567581347
+    }
+   ],
+   "Rutherford B. Hayes": [
+    {
+     "qid": "Q35686",
+     "lastrevid": 2571568671
+    }
+   ],
+   "James A. Garfield": [
+    {
+     "qid": "Q34597",
+     "lastrevid": 2572175801
+    }
+   ],
+   "Chester A. Arthur": [
+    {
+     "qid": "Q35498",
+     "lastrevid": 2574958907
+    }
+   ],
+   "Grover Cleveland": [
+    {
+     "qid": "Q35171",
+     "lastrevid": 2575448365
+    }
+   ],
+   "Benjamin Harrison": [
+    {
+     "qid": "Q35678",
+     "lastrevid": 2574717745
+    }
+   ],
+   "William McKinley": [
+    {
+     "qid": "Q35041",
+     "lastrevid": 2567579858
+    }
+   ],
+   "Theodore Roosevelt": [
+    {
+     "qid": "Q33866",
+     "lastrevid": 2575225639
+    }
+   ],
+   "William Howard Taft": [
+    {
+     "qid": "Q35648",
+     "lastrevid": 2574434912
+    }
+   ],
+   "Woodrow Wilson": [
+    {
+     "qid": "Q34296",
+     "lastrevid": 2573866596
+    }
+   ],
+   "Warren G. Harding": [
+    {
+     "qid": "Q35286",
+     "lastrevid": 2569268983
+    }
+   ],
+   "Calvin Coolidge": [
+    {
+     "qid": "Q36023",
+     "lastrevid": 2574797666
+    }
+   ],
+   "Herbert Hoover": [
+    {
+     "qid": "Q35236",
+     "lastrevid": 2573866755
+    }
+   ],
+   "Franklin D. Roosevelt": [
+    {
+     "qid": "Q8007",
+     "lastrevid": 2575315943
+    }
+   ],
+   "Harry S. Truman": [
+    {
+     "qid": "Q11613",
+     "lastrevid": 2575492573
+    }
+   ],
+   "Dwight D. Eisenhower": [
+    {
+     "qid": "Q9916",
+     "lastrevid": 2575053564
+    }
+   ],
+   "John F. Kennedy": [
+    {
+     "qid": "Q9696",
+     "lastrevid": 2574081537
+    }
+   ],
+   "Lyndon B. Johnson": [
+    {
+     "qid": "Q9640",
+     "lastrevid": 2575002046
+    }
+   ],
+   "Richard Nixon": [
+    {
+     "qid": "Q9588",
+     "lastrevid": 2574218975
+    }
+   ],
+   "Gerald Ford": [
+    {
+     "qid": "Q9582",
+     "lastrevid": 2575395320
+    }
+   ],
+   "Jimmy Carter": [
+    {
+     "qid": "Q23685",
+     "lastrevid": 2573677735
+    }
+   ],
+   "Ronald Reagan": [
+    {
+     "qid": "Q9960",
+     "lastrevid": 2575019750
+    }
+   ],
+   "George H. W. Bush": [
+    {
+     "qid": "Q23505",
+     "lastrevid": 2575387240
+    }
+   ],
+   "Bill Clinton": [
+    {
+     "qid": "Q1124",
+     "lastrevid": 2574744432
+    }
+   ],
+   "George W. Bush": [
+    {
+     "qid": "Q207",
+     "lastrevid": 2575571605
+    }
+   ],
+   "Barack Obama": [
+    {
+     "qid": "Q76",
+     "lastrevid": 2574695913
+    }
+   ],
+   "Donald Trump": [
+    {
+     "qid": "Q22686",
+     "lastrevid": 2575046117
+    }
+   ],
+   "Joe Biden": [
+    {
+     "qid": "Q6279",
+     "lastrevid": 2572516750
+    }
+   ]
+  },
+  "planets": {
+   "Mercury": "manual",
+   "Venus": "manual",
+   "Earth": "manual",
+   "Mars": "manual",
+   "Jupiter": "manual",
+   "Saturn": "manual",
+   "Uranus": "manual",
+   "Neptune": "manual"
+  },
+  "canadian_provinces": {
+   "Alberta": [
+    {
+     "qid": "Q1951",
+     "lastrevid": 2575240730
+    }
+   ],
+   "British Columbia": [
+    {
+     "qid": "Q1973",
+     "lastrevid": 2573235607
+    }
+   ],
+   "Manitoba": [
+    {
+     "qid": "Q1948",
+     "lastrevid": 2575240717
+    }
+   ],
+   "New Brunswick": [
+    {
+     "qid": "Q1965",
+     "lastrevid": 2575240933
+    }
+   ],
+   "Newfoundland and Labrador": [
+    {
+     "qid": "Q2003",
+     "lastrevid": 2573134410
+    }
+   ],
+   "Nova Scotia": [
+    {
+     "qid": "Q1952",
+     "lastrevid": 2569772425
+    }
+   ],
+   "Ontario": [
+    {
+     "qid": "Q1904",
+     "lastrevid": 2575239935
+    }
+   ],
+   "Prince Edward Island": [
+    {
+     "qid": "Q1978",
+     "lastrevid": 2575241103
+    }
+   ],
+   "Quebec": [
+    {
+     "qid": "Q176",
+     "lastrevid": 2575236528
+    }
+   ],
+   "Saskatchewan": [
+    {
+     "qid": "Q1989",
+     "lastrevid": 2566959604
+    }
+   ]
+  },
+  "us_state_capitals": {
+   "Montgomery": [
+    {
+     "qid": "Q29364",
+     "lastrevid": 2573527422
+    }
+   ],
+   "Juneau": [
+    {
+     "qid": "Q29445",
+     "lastrevid": 2575380529
+    }
+   ],
+   "Phoenix": [
+    {
+     "qid": "Q16556",
+     "lastrevid": 2564554696
+    }
+   ],
+   "Little Rock": [
+    {
+     "qid": "Q33405",
+     "lastrevid": 2573363167
+    }
+   ],
+   "Sacramento": [
+    {
+     "qid": "Q18013",
+     "lastrevid": 2575331451
+    }
+   ],
+   "Denver": [
+    {
+     "qid": "Q16554",
+     "lastrevid": 2572872810
+    }
+   ],
+   "Hartford": [
+    {
+     "qid": "Q33486",
+     "lastrevid": 2572202029
+    }
+   ],
+   "Dover": [
+    {
+     "qid": "Q33518",
+     "lastrevid": 2575389117
+    }
+   ],
+   "Tallahassee": [
+    {
+     "qid": "Q37043",
+     "lastrevid": 2575394938
+    }
+   ],
+   "Atlanta": [
+    {
+     "qid": "Q23556",
+     "lastrevid": 2572077134
+    }
+   ],
+   "Honolulu": [
+    {
+     "qid": "Q18094",
+     "lastrevid": 2575331893
+    }
+   ],
+   "Boise": [
+    {
+     "qid": "Q35775",
+     "lastrevid": 2575394515
+    }
+   ],
+   "Springfield": [
+    {
+     "qid": "Q28515",
+     "lastrevid": 2563741470
+    }
+   ],
+   "Indianapolis": [
+    {
+     "qid": "Q6346",
+     "lastrevid": 2575389711
+    }
+   ],
+   "Des Moines": [
+    {
+     "qid": "Q39709",
+     "lastrevid": 2575397613
+    }
+   ],
+   "Topeka": [
+    {
+     "qid": "Q41057",
+     "lastrevid": 2575399855
+    }
+   ],
+   "Frankfort": [
+    {
+     "qid": "Q28603",
+     "lastrevid": 2574740173
+    }
+   ],
+   "Baton Rouge": [
+    {
+     "qid": "Q28218",
+     "lastrevid": 2575377768
+    }
+   ],
+   "Augusta": [
+    {
+     "qid": "Q28206",
+     "lastrevid": 2573406210
+    }
+   ],
+   "Annapolis": [
+    {
+     "qid": "Q28271",
+     "lastrevid": 2575377944
+    }
+   ],
+   "Boston": [
+    {
+     "qid": "Q100",
+     "lastrevid": 2575255933
+    }
+   ],
+   "Lansing": [
+    {
+     "qid": "Q28237",
+     "lastrevid": 2575377799
+    }
+   ],
+   "Saint Paul": [
+    {
+     "qid": "Q28848",
+     "lastrevid": 2575379356
+    }
+   ],
+   "Jackson": [
+    {
+     "qid": "Q28198",
+     "lastrevid": 2573337531
+    }
+   ],
+   "Jefferson City": [
+    {
+     "qid": "Q28180",
+     "lastrevid": 2575377746
+    }
+   ],
+   "Helena": [
+    {
+     "qid": "Q38733",
+     "lastrevid": 2573412333
+    }
+   ],
+   "Lincoln": [
+    {
+     "qid": "Q28260",
+     "lastrevid": 2575377921
+    }
+   ],
+   "Carson City": [
+    {
+     "qid": "Q40881",
+     "lastrevid": 2575399759
+    }
+   ],
+   "Concord": [
+    {
+     "qid": "Q28249",
+     "lastrevid": 2575377907
+    }
+   ],
+   "Trenton": [
+    {
+     "qid": "Q25330",
+     "lastrevid": 2573278241
+    }
+   ],
+   "Santa Fe": [
+    {
+     "qid": "Q38555",
+     "lastrevid": 2575396513
+    }
+   ],
+   "Albany": [
+    {
+     "qid": "Q24861",
+     "lastrevid": 2573270735
+    }
+   ],
+   "Raleigh": [
+    {
+     "qid": "Q41087",
+     "lastrevid": 2570450776
+    }
+   ],
+   "Bismarck": [
+    {
+     "qid": "Q37066",
+     "lastrevid": 2575394958
+    }
+   ],
+   "Columbus": [
+    {
+     "qid": "Q16567",
+     "lastrevid": 2575324083
+    }
+   ],
+   "Oklahoma City": [
+    {
+     "qid": "Q34863",
+     "lastrevid": 2575394212
+    }
+   ],
+   "Salem": [
+    {
+     "qid": "Q43919",
+     "lastrevid": 2568060879
+    }
+   ],
+   "Harrisburg": [
+    {
+     "qid": "Q25280",
+     "lastrevid": 2575368944
+    }
+   ],
+   "Providence": [
+    {
+     "qid": "Q18383",
+     "lastrevid": 2575336008
+    }
+   ],
+   "Columbia": [
+    {
+     "qid": "Q38453",
+     "lastrevid": 2575396329
+    }
+   ],
+   "Pierre": [
+    {
+     "qid": "Q40747",
+     "lastrevid": 2575399561
+    }
+   ],
+   "Nashville": [
+    {
+     "qid": "Q23197",
+     "lastrevid": 2575348483
+    }
+   ],
+   "Austin": [
+    {
+     "qid": "Q16559",
+     "lastrevid": 2575323974
+    }
+   ],
+   "Salt Lake City": [
+    {
+     "qid": "Q23337",
+     "lastrevid": 2574799525
+    }
+   ],
+   "Montpelier": [
+    {
+     "qid": "Q26426",
+     "lastrevid": 2563705427
+    }
+   ],
+   "Richmond": [
+    {
+     "qid": "Q43421",
+     "lastrevid": 2563723978
+    }
+   ],
+   "Olympia": [
+    {
+     "qid": "Q42735",
+     "lastrevid": 2575401882
+    }
+   ],
+   "Charleston": [
+    {
+     "qid": "Q44564",
+     "lastrevid": 2574726704
+    }
+   ],
+   "Madison": [
+    {
+     "qid": "Q43788",
+     "lastrevid": 2575403245
+    }
+   ],
+   "Cheyenne": [
+    {
+     "qid": "Q39042",
+     "lastrevid": 2575397191
+    }
+   ]
+  },
+  "eu_member_states": {
+   "Austria": [
+    {
+     "qid": "Q40",
+     "lastrevid": 2575400113
+    }
+   ],
+   "Belgium": [
+    {
+     "qid": "Q31",
+     "lastrevid": 2575352944
+    }
+   ],
+   "Bulgaria": [
+    {
+     "qid": "Q219",
+     "lastrevid": 2575353874
+    }
+   ],
+   "Croatia": [
+    {
+     "qid": "Q224",
+     "lastrevid": 2575366468
+    }
+   ],
+   "Cyprus": [
+    {
+     "qid": "Q229",
+     "lastrevid": 2575374125
+    }
+   ],
+   "Czechia": [
+    {
+     "qid": "Q213",
+     "lastrevid": 2574625503
+    }
+   ],
+   "Denmark": [
+    {
+     "qid": "Q35",
+     "lastrevid": 2575354658
+    }
+   ],
+   "Estonia": [
+    {
+     "qid": "Q191",
+     "lastrevid": 2575355043
+    }
+   ],
+   "Finland": [
+    {
+     "qid": "Q33",
+     "lastrevid": 2575355343
+    }
+   ],
+   "France": [
+    {
+     "qid": "Q142",
+     "lastrevid": 2575399856
+    }
+   ],
+   "Germany": [
+    {
+     "qid": "Q183",
+     "lastrevid": 2575396734
+    }
+   ],
+   "Greece": [
+    {
+     "qid": "Q41",
+     "lastrevid": 2575363533
+    }
+   ],
+   "Hungary": [
+    {
+     "qid": "Q28",
+     "lastrevid": 2575462543
+    }
+   ],
+   "Ireland": [
+    {
+     "qid": "Q27",
+     "lastrevid": 2575352636
+    }
+   ],
+   "Italy": [
+    {
+     "qid": "Q38",
+     "lastrevid": 2575399777
+    }
+   ],
+   "Latvia": [
+    {
+     "qid": "Q211",
+     "lastrevid": 2575366692
+    }
+   ],
+   "Lithuania": [
+    {
+     "qid": "Q37",
+     "lastrevid": 2575366990
+    }
+   ],
+   "Luxembourg": [
+    {
+     "qid": "Q32",
+     "lastrevid": 2574619460
+    }
+   ],
+   "Malta": [
+    {
+     "qid": "Q233",
+     "lastrevid": 2575367308
+    }
+   ],
+   "Netherlands": [
+    {
+     "qid": "Q55",
+     "lastrevid": 2574829806
+    }
+   ],
+   "Poland": [
+    {
+     "qid": "Q36",
+     "lastrevid": 2575370224
+    }
+   ],
+   "Portugal": [
+    {
+     "qid": "Q45",
+     "lastrevid": 2575370264
+    }
+   ],
+   "Romania": [
+    {
+     "qid": "Q218",
+     "lastrevid": 2575370903
+    }
+   ],
+   "Slovakia": [
+    {
+     "qid": "Q214",
+     "lastrevid": 2575376763
+    }
+   ],
+   "Slovenia": [
+    {
+     "qid": "Q215",
+     "lastrevid": 2575375712
+    }
+   ],
+   "Spain": [
+    {
+     "qid": "Q29",
+     "lastrevid": 2575399741
+    }
+   ],
+   "Sweden": [
+    {
+     "qid": "Q34",
+     "lastrevid": 2575373221
+    }
+   ]
+  },
+  "greek_letters": {
+   "Alpha": "manual",
+   "Beta": "manual",
+   "Gamma": "manual",
+   "Delta": "manual",
+   "Epsilon": "manual",
+   "Zeta": "manual",
+   "Eta": "manual",
+   "Theta": "manual",
+   "Iota": "manual",
+   "Kappa": "manual",
+   "Lambda": "manual",
+   "Mu": "manual",
+   "Nu": "manual",
+   "Xi": "manual",
+   "Omicron": "manual",
+   "Pi": "manual",
+   "Rho": "manual",
+   "Sigma": "manual",
+   "Tau": "manual",
+   "Upsilon": "manual",
+   "Phi": "manual",
+   "Chi": "manual",
+   "Psi": "manual",
+   "Omega": "manual"
+  },
+  "zodiac_signs": {
+   "Aries": "manual",
+   "Taurus": "manual",
+   "Gemini": "manual",
+   "Cancer": "manual",
+   "Leo": "manual",
+   "Virgo": "manual",
+   "Libra": "manual",
+   "Scorpio": "manual",
+   "Sagittarius": "manual",
+   "Capricorn": "manual",
+   "Aquarius": "manual",
+   "Pisces": "manual"
+  },
+  "months": {
+   "January": [
+    {
+     "qid": "Q108",
+     "lastrevid": 2574998573
+    }
+   ],
+   "February": [
+    {
+     "qid": "Q109",
+     "lastrevid": 2574998614
+    }
+   ],
+   "March": [
+    {
+     "qid": "Q110",
+     "lastrevid": 2574998756
+    }
+   ],
+   "April": [
+    {
+     "qid": "Q118",
+     "lastrevid": 2574998791
+    }
+   ],
+   "May": [
+    {
+     "qid": "Q119",
+     "lastrevid": 2574998826
+    }
+   ],
+   "June": [
+    {
+     "qid": "Q120",
+     "lastrevid": 2574998861
+    }
+   ],
+   "July": [
+    {
+     "qid": "Q121",
+     "lastrevid": 2574998892
+    }
+   ],
+   "August": [
+    {
+     "qid": "Q122",
+     "lastrevid": 2574998948
+    }
+   ],
+   "September": [
+    {
+     "qid": "Q123",
+     "lastrevid": 2574998989
+    }
+   ],
+   "October": [
+    {
+     "qid": "Q124",
+     "lastrevid": 2574999026
+    }
+   ],
+   "November": [
+    {
+     "qid": "Q125",
+     "lastrevid": 2574999061
+    }
+   ],
+   "December": [
+    {
+     "qid": "Q126",
+     "lastrevid": 2574999103
+    }
+   ]
+  },
+  "south_american_countries": {
+   "Argentina": [
+    {
+     "qid": "Q414",
+     "lastrevid": 2575375873
+    }
+   ],
+   "Bolivia": [
+    {
+     "qid": "Q750",
+     "lastrevid": 2574626901
+    }
+   ],
+   "Brazil": [
+    {
+     "qid": "Q155",
+     "lastrevid": 2575353630
+    }
+   ],
+   "Chile": [
+    {
+     "qid": "Q298",
+     "lastrevid": 2575400232
+    }
+   ],
+   "Colombia": [
+    {
+     "qid": "Q739",
+     "lastrevid": 2574627662
+    }
+   ],
+   "Ecuador": [
+    {
+     "qid": "Q736",
+     "lastrevid": 2575354936
+    }
+   ],
+   "Guyana": [
+    {
+     "qid": "Q734",
+     "lastrevid": 2575363699
+    }
+   ],
+   "Paraguay": [
+    {
+     "qid": "Q733",
+     "lastrevid": 2574370246
+    }
+   ],
+   "Peru": [
+    {
+     "qid": "Q419",
+     "lastrevid": 2575370181
+    }
+   ],
+   "Suriname": [
+    {
+     "qid": "Q730",
+     "lastrevid": 2575373153
+    }
+   ],
+   "Uruguay": [
+    {
+     "qid": "Q77",
+     "lastrevid": 2574370323
+    }
+   ],
+   "Venezuela": [
+    {
+     "qid": "Q717",
+     "lastrevid": 2575562587
+    }
+   ]
+  },
+  "continents": {
+   "Africa": [
+    {
+     "qid": "Q15",
+     "lastrevid": 2575351125
+    }
+   ],
+   "Antarctica": [
+    {
+     "qid": "Q51",
+     "lastrevid": 2575017690
+    }
+   ],
+   "Asia": [
+    {
+     "qid": "Q48",
+     "lastrevid": 2575351312
+    }
+   ],
+   "Australia": [
+    {
+     "qid": "Q3960",
+     "lastrevid": 2575351839
+    },
+    {
+     "qid": "Q55643",
+     "lastrevid": 2575400331
+    }
+   ],
+   "Europe": [
+    {
+     "qid": "Q46",
+     "lastrevid": 2575328385
+    }
+   ],
+   "North America": [
+    {
+     "qid": "Q49",
+     "lastrevid": 2574645845
+    }
+   ],
+   "South America": [
+    {
+     "qid": "Q18",
+     "lastrevid": 2574646004
+    }
+   ]
+  },
+  "australian_states": {
+   "New South Wales": [
+    {
+     "qid": "Q3224",
+     "lastrevid": 2575257095
+    }
+   ],
+   "Queensland": [
+    {
+     "qid": "Q36074",
+     "lastrevid": 2575262968
+    }
+   ],
+   "South Australia": [
+    {
+     "qid": "Q35715",
+     "lastrevid": 2575262622
+    }
+   ],
+   "Tasmania": [
+    {
+     "qid": "Q34366",
+     "lastrevid": 2574420771
+    }
+   ],
+   "Victoria": [
+    {
+     "qid": "Q36687",
+     "lastrevid": 2575263641
+    }
+   ],
+   "Western Australia": [
+    {
+     "qid": "Q3206",
+     "lastrevid": 2575256803
+    }
+   ]
+  }
+ },
+ "dropped": [
+  [
+   "es",
+   "us_states",
+   "Florida",
+   "El Estado del Sol",
+   "shared with South Dakota"
+  ],
+  [
+   "es",
+   "us_states",
+   "South Dakota",
+   "El Estado del Sol",
+   "shared with Florida"
+  ],
+  [
+   "zh",
+   "chemical_elements",
+   "Germanium",
+   "鈤",
+   "shared with Nihonium"
+  ],
+  [
+   "zh",
+   "chemical_elements",
+   "Nihonium",
+   "鈤",
+   "shared with Germanium"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "John Adams",
+   "亚当斯总统",
+   "shared with John Quincy Adams"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "John Quincy Adams",
+   "亚当斯总统",
+   "shared with John Adams"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "Andrew Johnson",
+   "詹森",
+   "shared with Lyndon B. Johnson"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "Theodore Roosevelt",
+   "罗斯福总统",
+   "shared with Franklin D. Roosevelt"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "Theodore Roosevelt",
+   "罗斯福",
+   "shared with Franklin D. Roosevelt"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "Franklin D. Roosevelt",
+   "罗斯福总统",
+   "shared with Theodore Roosevelt"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "Franklin D. Roosevelt",
+   "罗斯福",
+   "shared with Theodore Roosevelt"
+  ],
+  [
+   "zh",
+   "us_presidents",
+   "Lyndon B. Johnson",
+   "詹森",
+   "shared with Andrew Johnson"
+  ]
+ ],
+ "source": {
+  "fetch": {
+   "fetched_utc_start": "2026-11-27T21:45:37.018710+00:00",
+   "fetched_utc_end": "2026-11-27T22:24:06.594019+00:00",
+   "sparql": "https://query.wikidata.org/sparql",
+   "api": "https://www.wikidata.org/w/api.php",
+   "languages": [
+    "en",
+    "es",
+    "fr",
+    "zh",
+    "zh-hans",
+    "zh-cn",
+    "zh-sg",
+    "zh-my",
+    "zh-hant",
+    "zh-tw",
+    "zh-hk"
+   ],
+   "user_agent": "ACL2027-diversity-collapse-research/1.0 (academic research; contact via the project repository)"
+  },
+  "file": "wikidata_labels.json"
+ }
+}

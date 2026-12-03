@@ -1,0 +1,366 @@
+## olmo2_1b dpo base n= 141 {}
+  L 0 last -0.000 dVM +0.000 | all  0.001 | shuf  0.000 rand -0.000 | p 0.5179 holm 1.000
+  L 1 last -0.003 dVM +0.001 | all -0.116 | shuf -0.010 rand  0.001 | p 0.7648 holm 1.000
+  L 2 last -0.000 dVM +0.001 | all -0.180 | shuf -0.008 rand  0.001 | p 0.5241 holm 1.000
+  L 3 last  0.017 dVM -0.002 | all -0.206 | shuf  0.004 rand  0.013 | p 0.3933 holm 1.000
+  L 4 last  0.017 dVM -0.001 | all -0.210 | shuf  0.005 rand  0.043 | p 0.9443 holm 1.000
+  L 5 last  0.028 dVM +0.002 | all -0.059 | shuf  0.009 rand  0.040 | p 0.7305 holm 1.000
+  L 6 last  0.071 dVM +0.008 | all -0.039 | shuf  0.062 rand  0.015 | p 0.3006 holm 1.000
+  L 7 last  0.065 dVM +0.009 | all  0.013 | shuf  0.050 rand  0.024 | p 0.2203 holm 1.000
+  L 8 last  0.027 dVM +0.015 | all -0.002 | shuf  0.023 rand  0.047 | p 0.7158 holm 1.000
+  L 9 last -0.034 dVM +0.019 | all  0.158 | shuf -0.007 rand  0.048 | p 0.9786 holm 1.000
+  L10 last  0.220 dVM +0.017 | all  0.301 | shuf  0.238 rand  0.060 | p 0.7584 holm 1.000
+  L11 last  0.486 dVM -0.001 | all  0.567 | shuf  0.495 rand -0.045 | p 0.6613 holm 1.000
+  L12 last  0.668 dVM -0.041 | all  0.700 | shuf  0.668 rand -0.029 | p 0.5046 holm 1.000
+  L13 last  0.745 dVM -0.082 | all  0.760 | shuf  0.738 rand -0.044 | p 0.3949 holm 1.000
+  L14 last  0.789 dVM -0.096 | all  0.811 | shuf  0.784 rand  0.058 | p 0.4125 holm 1.000
+  L15 last  0.845 dVM -0.116 | all  0.845 | shuf  0.843 rand  0.016 | p 0.4545 holm 1.000
+## olmo2_1b dpo chat n= 99 {}
+  L 0 last  0.018 dVM -0.002 | all  0.009 | shuf  0.088 rand  0.008 | p 0.9847 holm 1.000
+  L 1 last  0.024 dVM -0.004 | all -0.020 | shuf  0.077 rand  0.017 | p 0.9614 holm 1.000
+  L 2 last  0.040 dVM +0.001 | all  0.084 | shuf  0.072 rand  0.002 | p 0.8617 holm 1.000
+  L 3 last  0.068 dVM +0.019 | all  0.153 | shuf  0.088 rand  0.019 | p 0.7426 holm 1.000
+  L 4 last  0.077 dVM +0.027 | all  0.146 | shuf  0.088 rand  0.016 | p 0.6147 holm 1.000
+  L 5 last  0.109 dVM +0.017 | all  0.192 | shuf  0.142 rand  0.015 | p 0.7999 holm 1.000
+  L 6 last  0.143 dVM -0.005 | all  0.214 | shuf  0.181 rand  0.063 | p 0.8315 holm 1.000
+  L 7 last  0.201 dVM -0.033 | all  0.381 | shuf  0.225 rand  0.085 | p 0.7198 holm 1.000
+  L 8 last  0.224 dVM -0.077 | all  0.427 | shuf  0.167 rand  0.037 | p 0.0804 holm 0.724
+  L 9 last  0.368 dVM -0.169 | all  0.571 | shuf  0.305 rand  0.099 | p 0.0550 holm 0.550
+  L10 last  0.486 dVM -0.168 | all  0.642 | shuf  0.407 rand  0.075 | p 0.0186 holm 0.205
+  L11 last  0.625 dVM -0.242 | all  0.804 | shuf  0.487 rand  0.072 | p 0.0041 holm 0.049
+  L12 last  0.789 dVM -0.292 | all  0.859 | shuf  0.610 rand  0.013 | p 0.0006 holm 0.008
+  L13 last  0.818 dVM -0.333 | all  0.892 | shuf  0.643 rand  0.021 | p 0.0004 holm 0.006
+  L14 last  0.891 dVM -0.345 | all  0.927 | shuf  0.691 rand  0.084 | p 0.0001 holm 0.002
+  L15 last  0.981 dVM -0.355 | all  0.981 | shuf  0.706 rand  0.048 | p 0.0002 holm 0.003
+## olmo2_1b final base n= 142 {}
+  L 0 last  0.001 dVM -0.000 | all  0.010 | shuf  0.005 rand  0.003 | p 0.7468 holm 1.000
+  L 1 last -0.007 dVM -0.000 | all -0.065 | shuf -0.016 rand  0.009 | p 0.9947 holm 1.000
+  L 2 last -0.023 dVM +0.000 | all -0.141 | shuf -0.025 rand  0.012 | p 0.9994 holm 1.000
+  L 3 last  0.010 dVM -0.001 | all -0.114 | shuf  0.001 rand  0.028 | p 0.8847 holm 1.000
+  L 4 last  0.001 dVM +0.000 | all -0.124 | shuf -0.008 rand  0.042 | p 0.9891 holm 1.000
+  L 5 last  0.023 dVM +0.003 | all  0.044 | shuf -0.004 rand  0.055 | p 0.9224 holm 1.000
+  L 6 last  0.039 dVM +0.002 | all  0.011 | shuf  0.020 rand  0.026 | p 0.3255 holm 1.000
+  L 7 last  0.030 dVM -0.002 | all -0.021 | shuf -0.009 rand  0.017 | p 0.3419 holm 1.000
+  L 8 last -0.033 dVM -0.004 | all -0.078 | shuf -0.043 rand  0.064 | p 0.9960 holm 1.000
+  L 9 last -0.080 dVM -0.002 | all  0.076 | shuf -0.058 rand  0.040 | p 0.9951 holm 1.000
+  L10 last  0.201 dVM +0.002 | all  0.225 | shuf  0.216 rand  0.065 | p 0.6918 holm 1.000
+  L11 last  0.428 dVM -0.010 | all  0.510 | shuf  0.437 rand -0.017 | p 0.6284 holm 1.000
+  L12 last  0.662 dVM -0.047 | all  0.689 | shuf  0.661 rand -0.048 | p 0.4897 holm 1.000
+  L13 last  0.738 dVM -0.090 | all  0.755 | shuf  0.727 rand -0.018 | p 0.3449 holm 1.000
+  L14 last  0.789 dVM -0.104 | all  0.818 | shuf  0.773 rand  0.055 | p 0.2643 holm 1.000
+  L15 last  0.854 dVM -0.130 | all  0.854 | shuf  0.838 rand  0.037 | p 0.2504 holm 1.000
+## olmo2_1b final chat n= 99 {}
+  L 0 last  0.012 dVM +0.004 | all  0.009 | shuf  0.074 rand  0.005 | p 0.9763 holm 1.000
+  L 1 last  0.005 dVM +0.001 | all  0.007 | shuf  0.056 rand  0.010 | p 0.9536 holm 1.000
+  L 2 last  0.022 dVM -0.003 | all  0.096 | shuf  0.056 rand  0.002 | p 0.8617 holm 1.000
+  L 3 last  0.063 dVM -0.005 | all  0.146 | shuf  0.097 rand  0.022 | p 0.8657 holm 1.000
+  L 4 last  0.078 dVM -0.007 | all  0.138 | shuf  0.088 rand  0.037 | p 0.6229 holm 1.000
+  L 5 last  0.114 dVM -0.007 | all  0.183 | shuf  0.160 rand  0.002 | p 0.8895 holm 1.000
+  L 6 last  0.151 dVM -0.037 | all  0.232 | shuf  0.182 rand  0.075 | p 0.7856 holm 1.000
+  L 7 last  0.230 dVM -0.069 | all  0.387 | shuf  0.223 rand  0.061 | p 0.4350 holm 1.000
+  L 8 last  0.212 dVM -0.144 | all  0.421 | shuf  0.124 rand  0.048 | p 0.0220 holm 0.238
+  L 9 last  0.362 dVM -0.212 | all  0.566 | shuf  0.279 rand  0.072 | p 0.0414 holm 0.373
+  L10 last  0.498 dVM -0.200 | all  0.641 | shuf  0.409 rand  0.051 | p 0.0216 holm 0.238
+  L11 last  0.629 dVM -0.260 | all  0.803 | shuf  0.488 rand  0.043 | p 0.0083 holm 0.100
+  L12 last  0.808 dVM -0.310 | all  0.870 | shuf  0.643 rand  0.023 | p 0.0033 holm 0.043
+  L13 last  0.840 dVM -0.353 | all  0.900 | shuf  0.685 rand  0.050 | p 0.0023 holm 0.032
+  L14 last  0.909 dVM -0.366 | all  0.935 | shuf  0.737 rand  0.096 | p 0.0013 holm 0.019
+  L15 last  0.982 dVM -0.379 | all  0.982 | shuf  0.757 rand  0.078 | p 0.0009 holm 0.014
+## olmo2_1b sft base n= 124 {}
+  L 0 last  0.001 dVM +0.000 | all  0.057 | shuf  0.005 rand  0.004 | p 0.7720 holm 1.000
+  L 1 last  0.000 dVM +0.000 | all -0.055 | shuf -0.004 rand  0.005 | p 0.7541 holm 1.000
+  L 2 last  0.002 dVM +0.000 | all -0.142 | shuf -0.006 rand  0.014 | p 0.8931 holm 1.000
+  L 3 last  0.029 dVM -0.003 | all -0.205 | shuf  0.020 rand  0.024 | p 0.3693 holm 1.000
+  L 4 last  0.007 dVM +0.002 | all -0.193 | shuf  0.012 rand  0.044 | p 0.9864 holm 1.000
+  L 5 last  0.033 dVM +0.008 | all  0.033 | shuf  0.023 rand  0.071 | p 0.9550 holm 1.000
+  L 6 last  0.090 dVM +0.017 | all  0.055 | shuf  0.088 rand  0.037 | p 0.4801 holm 1.000
+  L 7 last  0.098 dVM +0.011 | all  0.113 | shuf  0.089 rand  0.060 | p 0.3334 holm 1.000
+  L 8 last  0.045 dVM +0.015 | all  0.051 | shuf  0.060 rand  0.123 | p 0.9867 holm 1.000
+  L 9 last  0.001 dVM +0.020 | all  0.121 | shuf  0.047 rand  0.066 | p 0.9363 holm 1.000
+  L10 last  0.234 dVM +0.014 | all  0.232 | shuf  0.273 rand  0.061 | p 0.8904 holm 1.000
+  L11 last  0.451 dVM -0.002 | all  0.497 | shuf  0.470 rand  0.006 | p 0.7113 holm 1.000
+  L12 last  0.613 dVM -0.037 | all  0.621 | shuf  0.614 rand -0.018 | p 0.5125 holm 1.000
+  L13 last  0.680 dVM -0.072 | all  0.681 | shuf  0.677 rand -0.080 | p 0.4597 holm 1.000
+  L14 last  0.722 dVM -0.079 | all  0.743 | shuf  0.715 rand  0.016 | p 0.4151 holm 1.000
+  L15 last  0.764 dVM -0.095 | all  0.764 | shuf  0.748 rand -0.068 | p 0.3303 holm 1.000
+## olmo2_1b sft chat n= 88 {}
+  L 0 last  0.030 dVM +0.000 | all  0.008 | shuf -0.023 rand  0.007 | p 0.0997 holm 0.247
+  L 1 last  0.018 dVM +0.001 | all -0.024 | shuf -0.070 rand  0.014 | p 0.3851 holm 0.385
+  L 2 last  0.035 dVM +0.005 | all  0.114 | shuf -0.087 rand -0.002 | p 0.0134 holm 0.077
+  L 3 last  0.089 dVM +0.015 | all  0.240 | shuf -0.086 rand  0.013 | p 0.0026 holm 0.021
+  L 4 last  0.085 dVM +0.018 | all  0.286 | shuf -0.103 rand  0.025 | p 0.0490 holm 0.196
+  L 5 last  0.141 dVM +0.005 | all  0.393 | shuf -0.013 rand  0.051 | p 0.0129 holm 0.077
+  L 6 last  0.181 dVM -0.004 | all  0.433 | shuf  0.040 rand  0.125 | p 0.0824 holm 0.247
+  L 7 last  0.262 dVM -0.036 | all  0.631 | shuf  0.074 rand  0.120 | p 0.0027 holm 0.021
+  L 8 last  0.288 dVM -0.070 | all  0.584 | shuf  0.004 rand  0.137 | p 0.0020 holm 0.018
+  L 9 last  0.492 dVM -0.168 | all  0.631 | shuf  0.192 rand  0.152 | p 0.0004 holm 0.004
+  L10 last  0.560 dVM -0.151 | all  0.648 | shuf  0.248 rand  0.072 | p 0.0001 holm 0.002
+  L11 last  0.648 dVM -0.205 | all  0.791 | shuf  0.229 rand  0.120 | p 0.0003 holm 0.003
+  L12 last  0.780 dVM -0.257 | all  0.834 | shuf  0.359 rand -0.002 | p 0.0002 holm 0.003
+  L13 last  0.796 dVM -0.296 | all  0.866 | shuf  0.410 rand -0.043 | p 0.0002 holm 0.003
+  L14 last  0.871 dVM -0.305 | all  0.901 | shuf  0.466 rand -0.040 | p 0.0001 holm 0.002
+  L15 last  0.957 dVM -0.319 | all  0.957 | shuf  0.491 rand -0.105 | p 0.0001 holm 0.002
+## olmo3_7b instruct_dpo base n= 158 {}
+  L 0 last -0.002 dVM -0.001 | all -0.025 | shuf -0.001 rand -0.000 | p 0.8205 holm 1.000
+  L 1 last -0.002 dVM -0.000 | all -0.034 | shuf  0.001 rand  0.003 | p 0.9682 holm 1.000
+  L 2 last -0.004 dVM -0.000 | all -0.025 | shuf  0.008 rand -0.003 | p 0.9966 holm 1.000
+  L 3 last  0.001 dVM +0.000 | all -0.018 | shuf  0.008 rand  0.003 | p 0.8914 holm 1.000
+  L 4 last -0.003 dVM -0.001 | all  0.013 | shuf -0.000 rand -0.005 | p 0.6940 holm 1.000
+  L 5 last -0.003 dVM -0.001 | all  0.126 | shuf  0.004 rand -0.002 | p 0.7993 holm 1.000
+  L 6 last -0.004 dVM -0.003 | all  0.047 | shuf -0.000 rand -0.008 | p 0.6328 holm 1.000
+  L 7 last -0.012 dVM -0.005 | all  0.085 | shuf -0.018 rand -0.002 | p 0.8149 holm 1.000
+  L 8 last -0.033 dVM -0.003 | all  0.114 | shuf -0.038 rand  0.009 | p 0.9983 holm 1.000
+  L 9 last -0.040 dVM -0.004 | all  0.011 | shuf -0.050 rand  0.007 | p 0.9979 holm 1.000
+  L10 last -0.043 dVM -0.003 | all  0.048 | shuf -0.056 rand  0.002 | p 0.9907 holm 1.000
+  L11 last -0.052 dVM -0.004 | all -0.017 | shuf -0.069 rand  0.003 | p 0.9921 holm 1.000
+  L12 last -0.043 dVM -0.003 | all  0.027 | shuf -0.065 rand  0.015 | p 0.9944 holm 1.000
+  L13 last -0.084 dVM -0.003 | all  0.032 | shuf -0.096 rand  0.001 | p 0.9992 holm 1.000
+  L14 last -0.021 dVM +0.002 | all  0.053 | shuf -0.029 rand  0.050 | p 0.9966 holm 1.000
+  L15 last -0.025 dVM +0.003 | all  0.002 | shuf -0.033 rand  0.019 | p 0.9554 holm 1.000
+  L16 last  0.034 dVM -0.002 | all  0.104 | shuf  0.030 rand  0.037 | p 0.5375 holm 1.000
+  L17 last  0.072 dVM +0.004 | all  0.199 | shuf  0.075 rand  0.030 | p 0.5568 holm 1.000
+  L18 last  0.153 dVM +0.001 | all  0.255 | shuf  0.145 rand  0.032 | p 0.3802 holm 1.000
+  L19 last  0.203 dVM +0.003 | all  0.301 | shuf  0.187 rand  0.024 | p 0.2871 holm 1.000
+  L20 last  0.221 dVM +0.003 | all  0.318 | shuf  0.208 rand  0.030 | p 0.3250 holm 1.000
+  L21 last  0.259 dVM +0.001 | all  0.348 | shuf  0.249 rand  0.053 | p 0.3754 holm 1.000
+  L22 last  0.274 dVM -0.002 | all  0.381 | shuf  0.267 rand  0.063 | p 0.3973 holm 1.000
+  L23 last  0.304 dVM -0.004 | all  0.413 | shuf  0.293 rand  0.064 | p 0.3795 holm 1.000
+  L24 last  0.340 dVM -0.008 | all  0.461 | shuf  0.329 rand  0.055 | p 0.3649 holm 1.000
+  L25 last  0.427 dVM -0.008 | all  0.523 | shuf  0.416 rand  0.029 | p 0.3663 holm 1.000
+  L26 last  0.472 dVM -0.002 | all  0.570 | shuf  0.461 rand  0.035 | p 0.3698 holm 1.000
+  L27 last  0.497 dVM -0.008 | all  0.626 | shuf  0.485 rand  0.053 | p 0.3512 holm 1.000
+  L28 last  0.532 dVM -0.011 | all  0.631 | shuf  0.517 rand  0.075 | p 0.3263 holm 1.000
+  L29 last  0.603 dVM -0.024 | all  0.678 | shuf  0.584 rand  0.163 | p 0.2905 holm 1.000
+  L30 last  0.660 dVM -0.050 | all  0.690 | shuf  0.643 rand  0.248 | p 0.3028 holm 1.000
+  L31 last  0.669 dVM -0.110 | all  0.669 | shuf  0.651 rand  0.426 | p 0.2713 holm 1.000
+## olmo3_7b instruct_dpo chat n= 166 {}
+  L 0 last  0.002 dVM +0.000 | all  0.066 | shuf  0.004 rand  0.001 | p 0.6013 holm 1.000
+  L 1 last  0.013 dVM +0.002 | all  0.110 | shuf  0.016 rand -0.002 | p 0.6357 holm 1.000
+  L 2 last -0.000 dVM +0.003 | all  0.144 | shuf  0.004 rand -0.004 | p 0.7499 holm 1.000
+  L 3 last  0.005 dVM +0.004 | all  0.216 | shuf  0.006 rand  0.005 | p 0.5442 holm 1.000
+  L 4 last -0.007 dVM +0.005 | all  0.313 | shuf  0.004 rand  0.005 | p 0.9410 holm 1.000
+  L 5 last -0.009 dVM +0.005 | all  0.542 | shuf  0.005 rand  0.021 | p 0.9892 holm 1.000
+  L 6 last -0.008 dVM +0.004 | all  0.625 | shuf  0.014 rand  0.013 | p 0.9906 holm 1.000
+  L 7 last  0.005 dVM +0.004 | all  0.629 | shuf  0.021 rand  0.028 | p 0.9566 holm 1.000
+  L 8 last  0.004 dVM +0.004 | all  0.577 | shuf  0.011 rand  0.037 | p 0.9715 holm 1.000
+  L 9 last  0.012 dVM +0.004 | all  0.451 | shuf  0.015 rand  0.040 | p 0.9312 holm 1.000
+  L10 last  0.064 dVM +0.002 | all  0.465 | shuf  0.067 rand  0.017 | p 0.5887 holm 1.000
+  L11 last  0.056 dVM +0.001 | all  0.390 | shuf  0.058 rand  0.037 | p 0.5402 holm 1.000
+  L12 last  0.070 dVM -0.002 | all  0.283 | shuf  0.074 rand  0.068 | p 0.5915 holm 1.000
+  L13 last  0.104 dVM -0.009 | all  0.206 | shuf  0.107 rand  0.035 | p 0.5671 holm 1.000
+  L14 last  0.144 dVM -0.019 | all  0.177 | shuf  0.139 rand  0.073 | p 0.4071 holm 1.000
+  L15 last  0.178 dVM -0.026 | all  0.212 | shuf  0.178 rand  0.065 | p 0.5135 holm 1.000
+  L16 last  0.189 dVM -0.043 | all  0.245 | shuf  0.189 rand  0.062 | p 0.4919 holm 1.000
+  L17 last  0.280 dVM -0.057 | all  0.356 | shuf  0.278 rand  0.076 | p 0.4629 holm 1.000
+  L18 last  0.347 dVM -0.064 | all  0.405 | shuf  0.340 rand  0.012 | p 0.3943 holm 1.000
+  L19 last  0.337 dVM -0.069 | all  0.424 | shuf  0.323 rand -0.021 | p 0.3121 holm 1.000
+  L20 last  0.360 dVM -0.084 | all  0.454 | shuf  0.348 rand  0.007 | p 0.3520 holm 1.000
+  L21 last  0.412 dVM -0.096 | all  0.502 | shuf  0.399 rand -0.004 | p 0.3226 holm 1.000
+  L22 last  0.476 dVM -0.121 | all  0.546 | shuf  0.464 rand  0.022 | p 0.3503 holm 1.000
+  L23 last  0.498 dVM -0.130 | all  0.583 | shuf  0.491 rand  0.049 | p 0.3884 holm 1.000
+  L24 last  0.534 dVM -0.144 | all  0.608 | shuf  0.528 rand -0.010 | p 0.4213 holm 1.000
+  L25 last  0.599 dVM -0.179 | all  0.660 | shuf  0.597 rand  0.009 | p 0.4734 holm 1.000
+  L26 last  0.632 dVM -0.183 | all  0.701 | shuf  0.630 rand  0.012 | p 0.4731 holm 1.000
+  L27 last  0.665 dVM -0.225 | all  0.744 | shuf  0.664 rand  0.023 | p 0.4852 holm 1.000
+  L28 last  0.680 dVM -0.240 | all  0.740 | shuf  0.679 rand  0.077 | p 0.4757 holm 1.000
+  L29 last  0.745 dVM -0.261 | all  0.779 | shuf  0.747 rand  0.144 | p 0.5338 holm 1.000
+  L30 last  0.745 dVM -0.290 | all  0.765 | shuf  0.746 rand  0.239 | p 0.5178 holm 1.000
+  L31 last  0.518 dVM -0.324 | all  0.518 | shuf  0.518 rand  0.326 | p 0.4997 holm 1.000
+## olmo3_7b instruct_final base n= 160 {}
+  L 0 last -0.005 dVM -0.001 | all -0.019 | shuf -0.002 rand -0.002 | p 0.9297 holm 1.000
+  L 1 last -0.003 dVM -0.001 | all -0.030 | shuf -0.001 rand -0.002 | p 0.7841 holm 1.000
+  L 2 last -0.005 dVM -0.001 | all -0.020 | shuf  0.002 rand -0.004 | p 0.9775 holm 1.000
+  L 3 last  0.000 dVM -0.001 | all -0.012 | shuf  0.003 rand  0.002 | p 0.7004 holm 1.000
+  L 4 last -0.004 dVM -0.001 | all  0.018 | shuf -0.004 rand -0.007 | p 0.5293 holm 1.000
+  L 5 last -0.003 dVM -0.001 | all  0.115 | shuf  0.001 rand -0.003 | p 0.7154 holm 1.000
+  L 6 last -0.004 dVM -0.003 | all  0.065 | shuf -0.006 rand -0.007 | p 0.3905 holm 1.000
+  L 7 last -0.014 dVM -0.003 | all  0.098 | shuf -0.023 rand -0.007 | p 0.7298 holm 1.000
+  L 8 last -0.030 dVM -0.002 | all  0.127 | shuf -0.041 rand  0.005 | p 0.9970 holm 1.000
+  L 9 last -0.029 dVM -0.003 | all  0.050 | shuf -0.044 rand  0.007 | p 0.9845 holm 1.000
+  L10 last -0.033 dVM -0.003 | all  0.080 | shuf -0.045 rand -0.002 | p 0.9577 holm 1.000
+  L11 last -0.032 dVM -0.005 | all  0.022 | shuf -0.050 rand  0.013 | p 0.9826 holm 1.000
+  L12 last -0.023 dVM -0.003 | all  0.069 | shuf -0.045 rand  0.024 | p 0.9859 holm 1.000
+  L13 last -0.045 dVM -0.003 | all  0.070 | shuf -0.062 rand -0.002 | p 0.9578 holm 1.000
+  L14 last  0.009 dVM -0.001 | all  0.091 | shuf -0.001 rand  0.057 | p 0.9766 holm 1.000
+  L15 last  0.009 dVM +0.001 | all  0.029 | shuf  0.005 rand  0.032 | p 0.8294 holm 1.000
+  L16 last  0.069 dVM -0.003 | all  0.136 | shuf  0.065 rand  0.047 | p 0.3772 holm 1.000
+  L17 last  0.115 dVM +0.001 | all  0.232 | shuf  0.114 rand  0.032 | p 0.4862 holm 1.000
+  L18 last  0.195 dVM -0.003 | all  0.284 | shuf  0.185 rand  0.038 | p 0.3563 holm 1.000
+  L19 last  0.248 dVM -0.001 | all  0.331 | shuf  0.231 rand  0.025 | p 0.2586 holm 1.000
+  L20 last  0.268 dVM -0.002 | all  0.354 | shuf  0.255 rand  0.043 | p 0.3060 holm 1.000
+  L21 last  0.301 dVM -0.003 | all  0.377 | shuf  0.286 rand  0.061 | p 0.3074 holm 1.000
+  L22 last  0.313 dVM -0.007 | all  0.402 | shuf  0.304 rand  0.063 | p 0.3797 holm 1.000
+  L23 last  0.342 dVM -0.008 | all  0.431 | shuf  0.326 rand  0.066 | p 0.3143 holm 1.000
+  L24 last  0.372 dVM -0.012 | all  0.475 | shuf  0.358 rand  0.067 | p 0.3306 holm 1.000
+  L25 last  0.446 dVM -0.012 | all  0.533 | shuf  0.438 rand  0.035 | p 0.3948 holm 1.000
+  L26 last  0.484 dVM -0.007 | all  0.577 | shuf  0.476 rand  0.039 | p 0.3812 holm 1.000
+  L27 last  0.508 dVM -0.012 | all  0.629 | shuf  0.498 rand  0.046 | p 0.3750 holm 1.000
+  L28 last  0.541 dVM -0.015 | all  0.634 | shuf  0.532 rand  0.075 | p 0.3793 holm 1.000
+  L29 last  0.611 dVM -0.029 | all  0.687 | shuf  0.603 rand  0.170 | p 0.3939 holm 1.000
+  L30 last  0.672 dVM -0.055 | all  0.704 | shuf  0.663 rand  0.265 | p 0.3803 holm 1.000
+  L31 last  0.687 dVM -0.114 | all  0.687 | shuf  0.679 rand  0.449 | p 0.3864 holm 1.000
+## olmo3_7b instruct_final chat n= 168 {}
+  L 0 last  0.002 dVM +0.000 | all  0.072 | shuf  0.005 rand -0.001 | p 0.6482 holm 1.000
+  L 1 last  0.013 dVM +0.001 | all  0.119 | shuf  0.018 rand -0.003 | p 0.7284 holm 1.000
+  L 2 last -0.001 dVM +0.003 | all  0.145 | shuf  0.009 rand -0.005 | p 0.9334 holm 1.000
+  L 3 last  0.006 dVM +0.003 | all  0.210 | shuf  0.009 rand  0.000 | p 0.6164 holm 1.000
+  L 4 last -0.003 dVM +0.003 | all  0.304 | shuf  0.005 rand  0.006 | p 0.8497 holm 1.000
+  L 5 last -0.003 dVM +0.003 | all  0.530 | shuf  0.011 rand  0.025 | p 0.9843 holm 1.000
+  L 6 last  0.002 dVM +0.002 | all  0.635 | shuf  0.025 rand  0.019 | p 0.9964 holm 1.000
+  L 7 last  0.015 dVM +0.002 | all  0.627 | shuf  0.034 rand  0.023 | p 0.9843 holm 1.000
+  L 8 last  0.021 dVM +0.003 | all  0.575 | shuf  0.027 rand  0.042 | p 0.8896 holm 1.000
+  L 9 last  0.028 dVM +0.003 | all  0.461 | shuf  0.035 rand  0.046 | p 0.8235 holm 1.000
+  L10 last  0.080 dVM +0.001 | all  0.475 | shuf  0.080 rand  0.014 | p 0.4924 holm 1.000
+  L11 last  0.071 dVM +0.000 | all  0.392 | shuf  0.070 rand  0.033 | p 0.4722 holm 1.000
+  L12 last  0.084 dVM -0.002 | all  0.283 | shuf  0.084 rand  0.061 | p 0.5164 holm 1.000
+  L13 last  0.102 dVM -0.009 | all  0.209 | shuf  0.102 rand  0.038 | p 0.5082 holm 1.000
+  L14 last  0.141 dVM -0.018 | all  0.177 | shuf  0.132 rand  0.071 | p 0.3118 holm 1.000
+  L15 last  0.178 dVM -0.020 | all  0.216 | shuf  0.180 rand  0.067 | p 0.5374 holm 1.000
+  L16 last  0.196 dVM -0.033 | all  0.249 | shuf  0.193 rand  0.071 | p 0.4457 holm 1.000
+  L17 last  0.294 dVM -0.044 | all  0.358 | shuf  0.288 rand  0.066 | p 0.4185 holm 1.000
+  L18 last  0.368 dVM -0.054 | all  0.411 | shuf  0.356 rand -0.001 | p 0.3183 holm 1.000
+  L19 last  0.356 dVM -0.059 | all  0.428 | shuf  0.344 rand -0.001 | p 0.3269 holm 1.000
+  L20 last  0.378 dVM -0.071 | all  0.459 | shuf  0.367 rand  0.011 | p 0.3545 holm 1.000
+  L21 last  0.426 dVM -0.083 | all  0.504 | shuf  0.411 rand  0.005 | p 0.2907 holm 1.000
+  L22 last  0.492 dVM -0.108 | all  0.552 | shuf  0.480 rand  0.022 | p 0.3370 holm 1.000
+  L23 last  0.509 dVM -0.117 | all  0.584 | shuf  0.501 rand  0.036 | p 0.3643 holm 1.000
+  L24 last  0.540 dVM -0.132 | all  0.611 | shuf  0.534 rand -0.003 | p 0.3946 holm 1.000
+  L25 last  0.600 dVM -0.168 | all  0.664 | shuf  0.595 rand  0.011 | p 0.4005 holm 1.000
+  L26 last  0.634 dVM -0.175 | all  0.702 | shuf  0.631 rand  0.007 | p 0.4297 holm 1.000
+  L27 last  0.665 dVM -0.219 | all  0.747 | shuf  0.664 rand  0.029 | p 0.4795 holm 1.000
+  L28 last  0.681 dVM -0.236 | all  0.744 | shuf  0.680 rand  0.074 | p 0.4928 holm 1.000
+  L29 last  0.746 dVM -0.261 | all  0.786 | shuf  0.749 rand  0.141 | p 0.5471 holm 1.000
+  L30 last  0.752 dVM -0.295 | all  0.774 | shuf  0.752 rand  0.238 | p 0.5062 holm 1.000
+  L31 last  0.541 dVM -0.332 | all  0.541 | shuf  0.541 rand  0.326 | p 0.5087 holm 1.000
+## olmo3_7b instruct_sft base n= 101 {}
+  L 0 last -0.011 dVM +0.001 | all -0.070 | shuf -0.003 rand -0.016 | p 0.9039 holm 1.000
+  L 1 last -0.010 dVM +0.001 | all -0.178 | shuf -0.007 rand -0.009 | p 0.6924 holm 1.000
+  L 2 last -0.008 dVM +0.001 | all -0.078 | shuf  0.007 rand -0.025 | p 0.9719 holm 1.000
+  L 3 last -0.010 dVM +0.002 | all -0.030 | shuf  0.004 rand -0.025 | p 0.9157 holm 1.000
+  L 4 last -0.023 dVM +0.002 | all  0.085 | shuf -0.023 rand -0.024 | p 0.5058 holm 1.000
+  L 5 last -0.046 dVM +0.004 | all  0.228 | shuf -0.026 rand -0.026 | p 0.8806 holm 1.000
+  L 6 last -0.061 dVM +0.003 | all  0.176 | shuf -0.043 rand -0.027 | p 0.9244 holm 1.000
+  L 7 last -0.079 dVM +0.003 | all  0.262 | shuf -0.058 rand -0.041 | p 0.8885 holm 1.000
+  L 8 last -0.128 dVM +0.009 | all  0.231 | shuf -0.123 rand -0.004 | p 0.9999 holm 1.000
+  L 9 last -0.184 dVM +0.010 | all -0.102 | shuf -0.186 rand  0.022 | p 1.0000 holm 1.000
+  L10 last -0.264 dVM +0.015 | all -0.116 | shuf -0.268 rand -0.038 | p 1.0000 holm 1.000
+  L11 last -0.312 dVM +0.012 | all -0.306 | shuf -0.327 rand -0.014 | p 1.0000 holm 1.000
+  L12 last -0.346 dVM +0.015 | all -0.290 | shuf -0.373 rand  0.016 | p 1.0000 holm 1.000
+  L13 last -0.437 dVM +0.022 | all -0.334 | shuf -0.470 rand -0.038 | p 1.0000 holm 1.000
+  L14 last -0.432 dVM +0.032 | all -0.355 | shuf -0.453 rand  0.118 | p 1.0000 holm 1.000
+  L15 last -0.503 dVM +0.030 | all -0.522 | shuf -0.538 rand  0.102 | p 1.0000 holm 1.000
+  L16 last -0.440 dVM +0.027 | all -0.434 | shuf -0.505 rand  0.105 | p 1.0000 holm 1.000
+  L17 last -0.424 dVM +0.035 | all -0.319 | shuf -0.513 rand  0.141 | p 1.0000 holm 1.000
+  L18 last -0.339 dVM +0.034 | all -0.237 | shuf -0.449 rand  0.052 | p 1.0000 holm 1.000
+  L19 last -0.267 dVM +0.036 | all -0.171 | shuf -0.388 rand  0.026 | p 0.9996 holm 1.000
+  L20 last -0.242 dVM +0.036 | all -0.177 | shuf -0.366 rand  0.157 | p 0.9999 holm 1.000
+  L21 last -0.165 dVM +0.033 | all -0.104 | shuf -0.322 rand  0.103 | p 0.9988 holm 1.000
+  L22 last -0.114 dVM +0.027 | all -0.062 | shuf -0.287 rand  0.096 | p 0.9938 holm 1.000
+  L23 last -0.078 dVM +0.024 | all  0.006 | shuf -0.250 rand  0.058 | p 0.9425 holm 1.000
+  L24 last -0.042 dVM +0.020 | all  0.058 | shuf -0.219 rand  0.053 | p 0.8594 holm 1.000
+  L25 last  0.081 dVM +0.022 | all  0.164 | shuf -0.115 rand  0.077 | p 0.4841 holm 1.000
+  L26 last  0.126 dVM +0.024 | all  0.222 | shuf -0.073 rand  0.087 | p 0.3164 holm 1.000
+  L27 last  0.163 dVM +0.014 | all  0.324 | shuf -0.030 rand  0.017 | p 0.0550 holm 1.000
+  L28 last  0.177 dVM +0.014 | all  0.268 | shuf -0.020 rand  0.006 | p 0.0614 holm 1.000
+  L29 last  0.231 dVM -0.003 | all  0.299 | shuf  0.019 rand  0.143 | p 0.2446 holm 1.000
+  L30 last  0.302 dVM -0.030 | all  0.322 | shuf  0.103 rand  0.264 | p 0.4039 holm 1.000
+  L31 last  0.309 dVM -0.087 | all  0.309 | shuf  0.147 rand  0.572 | p 0.9390 holm 1.000
+## olmo3_7b instruct_sft chat n= 139 {}
+  L 0 last  0.008 dVM +0.001 | all  0.080 | shuf  0.001 rand -0.002 | p 0.2921 holm 1.000
+  L 1 last  0.031 dVM +0.005 | all  0.149 | shuf  0.030 rand -0.002 | p 0.4598 holm 1.000
+  L 2 last -0.001 dVM +0.007 | all  0.257 | shuf  0.007 rand -0.002 | p 0.7445 holm 1.000
+  L 3 last  0.007 dVM +0.006 | all  0.495 | shuf  0.024 rand  0.005 | p 0.9137 holm 1.000
+  L 4 last -0.002 dVM +0.008 | all  0.692 | shuf  0.011 rand  0.012 | p 0.8383 holm 1.000
+  L 5 last -0.002 dVM +0.009 | all  0.858 | shuf  0.017 rand  0.038 | p 0.9478 holm 1.000
+  L 6 last  0.028 dVM +0.007 | all  0.890 | shuf  0.041 rand  0.030 | p 0.8017 holm 1.000
+  L 7 last  0.082 dVM +0.007 | all  0.881 | shuf  0.089 rand  0.052 | p 0.6800 holm 1.000
+  L 8 last  0.107 dVM +0.009 | all  0.816 | shuf  0.119 rand  0.091 | p 0.8153 holm 1.000
+  L 9 last  0.114 dVM +0.011 | all  0.692 | shuf  0.113 rand  0.106 | p 0.4921 holm 1.000
+  L10 last  0.203 dVM +0.009 | all  0.678 | shuf  0.202 rand  0.085 | p 0.4805 holm 1.000
+  L11 last  0.150 dVM +0.007 | all  0.519 | shuf  0.152 rand  0.099 | p 0.5307 holm 1.000
+  L12 last  0.170 dVM +0.005 | all  0.325 | shuf  0.154 rand  0.164 | p 0.4623 holm 1.000
+  L13 last  0.235 dVM -0.007 | all  0.179 | shuf  0.230 rand  0.122 | p 0.4428 holm 1.000
+  L14 last  0.262 dVM -0.026 | all  0.093 | shuf  0.253 rand  0.168 | p 0.3655 holm 1.000
+  L15 last  0.298 dVM -0.039 | all  0.122 | shuf  0.286 rand  0.176 | p 0.3218 holm 1.000
+  L16 last  0.305 dVM -0.058 | all  0.122 | shuf  0.295 rand  0.156 | p 0.3782 holm 1.000
+  L17 last  0.385 dVM -0.078 | all  0.214 | shuf  0.372 rand  0.172 | p 0.3711 holm 1.000
+  L18 last  0.386 dVM -0.086 | all  0.258 | shuf  0.359 rand  0.053 | p 0.2385 holm 1.000
+  L19 last  0.350 dVM -0.093 | all  0.274 | shuf  0.312 rand  0.014 | p 0.1872 holm 1.000
+  L20 last  0.368 dVM -0.109 | all  0.311 | shuf  0.332 rand  0.035 | p 0.2108 holm 1.000
+  L21 last  0.436 dVM -0.126 | all  0.375 | shuf  0.392 rand  0.000 | p 0.1436 holm 1.000
+  L22 last  0.484 dVM -0.154 | all  0.418 | shuf  0.446 rand  0.065 | p 0.1683 holm 1.000
+  L23 last  0.513 dVM -0.164 | all  0.466 | shuf  0.479 rand  0.011 | p 0.1687 holm 1.000
+  L24 last  0.544 dVM -0.180 | all  0.492 | shuf  0.515 rand  0.024 | p 0.2169 holm 1.000
+  L25 last  0.599 dVM -0.211 | all  0.568 | shuf  0.578 rand  0.043 | p 0.2676 holm 1.000
+  L26 last  0.622 dVM -0.221 | all  0.614 | shuf  0.604 rand  0.029 | p 0.2919 holm 1.000
+  L27 last  0.650 dVM -0.262 | all  0.666 | shuf  0.626 rand  0.031 | p 0.2303 holm 1.000
+  L28 last  0.643 dVM -0.276 | all  0.632 | shuf  0.619 rand  0.086 | p 0.2361 holm 1.000
+  L29 last  0.676 dVM -0.296 | all  0.652 | shuf  0.656 rand  0.160 | p 0.2648 holm 1.000
+  L30 last  0.616 dVM -0.322 | all  0.595 | shuf  0.591 rand  0.290 | p 0.2302 holm 1.000
+  L31 last  0.142 dVM -0.346 | all  0.142 | shuf  0.129 rand  0.329 | p 0.9704 holm 1.000
+## olmo3_7b rlzero_general base n= 141 {}
+  L 0 last -0.001 dVM -0.000 | all  0.006 | shuf -0.010 rand  0.003 | p 0.9955 holm 1.000
+  L 1 last -0.001 dVM -0.000 | all  0.018 | shuf -0.012 rand  0.003 | p 0.9810 holm 1.000
+  L 2 last  0.000 dVM -0.000 | all  0.037 | shuf -0.021 rand -0.002 | p 0.0970 holm 1.000
+  L 3 last  0.002 dVM -0.000 | all  0.054 | shuf -0.021 rand -0.001 | p 0.0350 holm 1.000
+  L 4 last -0.001 dVM -0.000 | all  0.071 | shuf -0.012 rand  0.000 | p 0.8107 holm 1.000
+  L 5 last  0.001 dVM -0.000 | all  0.085 | shuf -0.001 rand -0.002 | p 0.3363 holm 1.000
+  L 6 last  0.004 dVM -0.000 | all  0.107 | shuf  0.041 rand  0.002 | p 0.9856 holm 1.000
+  L 7 last  0.002 dVM -0.000 | all  0.132 | shuf  0.050 rand  0.002 | p 0.9980 holm 1.000
+  L 8 last  0.003 dVM -0.000 | all  0.161 | shuf  0.058 rand -0.000 | p 0.9979 holm 1.000
+  L 9 last  0.006 dVM +0.000 | all  0.197 | shuf  0.057 rand  0.001 | p 0.9937 holm 1.000
+  L10 last  0.013 dVM +0.000 | all  0.234 | shuf  0.083 rand -0.003 | p 0.9999 holm 1.000
+  L11 last  0.023 dVM +0.001 | all  0.300 | shuf  0.105 rand  0.001 | p 1.0000 holm 1.000
+  L12 last  0.048 dVM +0.000 | all  0.433 | shuf  0.127 rand -0.004 | p 0.9937 holm 1.000
+  L13 last  0.116 dVM -0.001 | all  0.543 | shuf  0.194 rand -0.000 | p 0.9887 holm 1.000
+  L14 last  0.237 dVM -0.003 | all  0.621 | shuf  0.320 rand  0.002 | p 0.9891 holm 1.000
+  L15 last  0.334 dVM -0.005 | all  0.689 | shuf  0.414 rand  0.010 | p 0.9849 holm 1.000
+  L16 last  0.420 dVM -0.007 | all  0.745 | shuf  0.503 rand -0.001 | p 0.9745 holm 1.000
+  L17 last  0.542 dVM -0.011 | all  0.798 | shuf  0.622 rand  0.002 | p 0.9565 holm 1.000
+  L18 last  0.659 dVM -0.014 | all  0.820 | shuf  0.738 rand -0.002 | p 0.9258 holm 1.000
+  L19 last  0.695 dVM -0.015 | all  0.832 | shuf  0.773 rand  0.001 | p 0.9088 holm 1.000
+  L20 last  0.710 dVM -0.016 | all  0.836 | shuf  0.788 rand  0.013 | p 0.9095 holm 1.000
+  L21 last  0.724 dVM -0.017 | all  0.847 | shuf  0.798 rand  0.000 | p 0.9069 holm 1.000
+  L22 last  0.738 dVM -0.017 | all  0.858 | shuf  0.813 rand  0.001 | p 0.8988 holm 1.000
+  L23 last  0.744 dVM -0.017 | all  0.866 | shuf  0.820 rand  0.000 | p 0.9026 holm 1.000
+  L24 last  0.752 dVM -0.017 | all  0.872 | shuf  0.828 rand  0.013 | p 0.9043 holm 1.000
+  L25 last  0.778 dVM -0.019 | all  0.883 | shuf  0.856 rand  0.002 | p 0.8934 holm 1.000
+  L26 last  0.784 dVM -0.020 | all  0.891 | shuf  0.861 rand  0.003 | p 0.8870 holm 1.000
+  L27 last  0.791 dVM -0.020 | all  0.902 | shuf  0.866 rand -0.001 | p 0.8758 holm 1.000
+  L28 last  0.810 dVM -0.022 | all  0.966 | shuf  0.887 rand -0.009 | p 0.8844 holm 1.000
+  L29 last  0.896 dVM -0.025 | all  0.984 | shuf  0.963 rand  0.011 | p 0.8410 holm 1.000
+  L30 last  0.921 dVM -0.027 | all  0.995 | shuf  0.990 rand -0.002 | p 0.8473 holm 1.000
+  L31 last  1.005 dVM -0.034 | all  1.005 | shuf  1.059 rand  0.058 | p 0.7894 holm 1.000
+## olmo3_7b rlzero_general chat n= 155 {}
+  L 0 last -0.005 dVM -0.000 | all -0.007 | shuf -0.147 rand -0.002 | p 0.9003 holm 1.000
+  L 1 last -0.007 dVM -0.003 | all -0.006 | shuf -0.135 rand  0.002 | p 0.9974 holm 1.000
+  L 2 last -0.009 dVM -0.003 | all -0.003 | shuf -0.099 rand -0.002 | p 0.9532 holm 1.000
+  L 3 last -0.017 dVM -0.012 | all -0.007 | shuf -0.101 rand -0.003 | p 0.9292 holm 1.000
+  L 4 last -0.014 dVM -0.010 | all  0.011 | shuf -0.047 rand -0.006 | p 0.7747 holm 1.000
+  L 5 last -0.044 dVM -0.029 | all  0.031 | shuf  0.029 rand  0.011 | p 0.9877 holm 1.000
+  L 6 last -0.054 dVM -0.033 | all  0.067 | shuf  0.007 rand -0.025 | p 0.9461 holm 1.000
+  L 7 last -0.072 dVM -0.047 | all  0.115 | shuf -0.002 rand -0.010 | p 0.9777 holm 1.000
+  L 8 last -0.100 dVM -0.063 | all  0.192 | shuf -0.037 rand -0.002 | p 0.9937 holm 1.000
+  L 9 last -0.076 dVM -0.048 | all  0.265 | shuf  0.008 rand -0.063 | p 0.9755 holm 1.000
+  L10 last -0.037 dVM -0.043 | all  0.351 | shuf  0.045 rand -0.052 | p 0.9772 holm 1.000
+  L11 last  0.009 dVM -0.029 | all  0.458 | shuf  0.069 rand -0.055 | p 0.9421 holm 1.000
+  L12 last  0.121 dVM -0.002 | all  0.584 | shuf  0.162 rand -0.034 | p 0.9019 holm 1.000
+  L13 last  0.316 dVM +0.061 | all  0.677 | shuf  0.354 rand -0.065 | p 0.9108 holm 1.000
+  L14 last  0.455 dVM +0.126 | all  0.746 | shuf  0.488 rand -0.076 | p 0.9167 holm 1.000
+  L15 last  0.536 dVM +0.108 | all  0.784 | shuf  0.561 rand -0.009 | p 0.8341 holm 1.000
+  L16 last  0.612 dVM +0.124 | all  0.817 | shuf  0.622 rand -0.023 | p 0.6529 holm 1.000
+  L17 last  0.672 dVM +0.121 | all  0.841 | shuf  0.671 rand  0.019 | p 0.4826 holm 1.000
+  L18 last  0.709 dVM +0.119 | all  0.854 | shuf  0.707 rand -0.053 | p 0.4600 holm 1.000
+  L19 last  0.731 dVM +0.119 | all  0.866 | shuf  0.732 rand -0.011 | p 0.5133 holm 1.000
+  L20 last  0.737 dVM +0.119 | all  0.875 | shuf  0.736 rand -0.060 | p 0.4721 holm 1.000
+  L21 last  0.752 dVM +0.124 | all  0.886 | shuf  0.748 rand -0.033 | p 0.4525 holm 1.000
+  L22 last  0.752 dVM +0.123 | all  0.896 | shuf  0.744 rand  0.044 | p 0.3783 holm 1.000
+  L23 last  0.774 dVM +0.127 | all  0.906 | shuf  0.772 rand  0.029 | p 0.4701 holm 1.000
+  L24 last  0.789 dVM +0.125 | all  0.911 | shuf  0.786 rand -0.054 | p 0.4590 holm 1.000
+  L25 last  0.797 dVM +0.125 | all  0.920 | shuf  0.794 rand  0.055 | p 0.4697 holm 1.000
+  L26 last  0.805 dVM +0.125 | all  0.927 | shuf  0.802 rand  0.031 | p 0.4463 holm 1.000
+  L27 last  0.807 dVM +0.129 | all  0.938 | shuf  0.804 rand  0.109 | p 0.4322 holm 1.000
+  L28 last  0.836 dVM +0.122 | all  0.971 | shuf  0.830 rand  0.128 | p 0.4116 holm 1.000
+  L29 last  0.915 dVM +0.103 | all  0.982 | shuf  0.910 rand  0.186 | p 0.4144 holm 1.000
+  L30 last  0.932 dVM +0.093 | all  0.989 | shuf  0.925 rand  0.254 | p 0.3653 holm 1.000
+  L31 last  1.000 dVM +0.073 | all  1.000 | shuf  0.996 rand  0.320 | p 0.4158 holm 1.000

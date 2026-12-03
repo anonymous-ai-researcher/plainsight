@@ -1,0 +1,63 @@
+{
+ "other": "meta1flat/Olmo-3-7B-RL-Zero-IF",
+ "ok": true,
+ "issues": [],
+ "vocab_conflicts": [
+  [
+   100256,
+   "<|extra_id_0|>",
+   "<|system|>"
+  ],
+  [
+   100266,
+   "<functions>",
+   "<|user|>"
+  ],
+  [
+   100267,
+   "</functions>",
+   "<|assistant|>"
+  ],
+  [
+   100268,
+   "<function_calls>",
+   "<think>"
+  ],
+  [
+   100269,
+   "</function_calls>",
+   "</think>"
+  ],
+  [
+   100270,
+   "<|extra_id_1|>",
+   "<functions>"
+  ],
+  [
+   100271,
+   "<|extra_id_2|>",
+   "</functions>"
+  ],
+  [
+   100272,
+   "<|extra_id_3|>",
+   "<function_calls>"
+  ],
+  [
+   100273,
+   "<|extra_id_4|>",
+   "</function_calls>"
+  ],
+  [
+   100274,
+   "<|extra_id_5|>",
+   "<answer>"
+  ],
+  [
+   100275,
+   "<|extra_id_6|>",
+   "</answer>"
+  ]
+ ],
+ "used_conflicts": []
+}

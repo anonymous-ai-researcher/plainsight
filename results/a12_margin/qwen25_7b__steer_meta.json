@@ -1,0 +1,20 @@
+{
+ "family": "qwen25_7b",
+ "post": "final",
+ "layer": 22,
+ "alphas": [
+  0.5,
+  1.0,
+  1.25,
+  2.0
+ ],
+ "n_random": 3,
+ "steer_norm": {
+  "base": 44.09440231323242
+ },
+ "discovery_files": {
+  "base": "results_phase1/budget/qwen25_7b__final__base__discovery.pt"
+ },
+ "n_rows": 931,
+ "seconds": 444.54134249687195
+}

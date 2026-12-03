@@ -1,0 +1,29 @@
+% Budget: 0.6 page. Must stay in the main text (ARR: related work only in appendix counts as length abuse).
+% Extended version: Appendix A. Every sentence is backed by a page-cited note in ledger/claims_prior_work.md.
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Diversity collapse after post-training.}
+Post-trained models produce less varied outputs than their base models, both within a prompt and across prompts \citep{kirk2024understanding,omahony2024attributing,murthy2025one,west2025base}.
+Stage-resolved studies locate the loss at supervised fine-tuning or preference optimization depending on the recipe, while reinforcement learning from a base model largely preserves diversity \citep{karouzos2026where,peeperkorn2025mind,yang2026probability,liu2026alignmenttax}.
+Collapse is semantic rather than lexical \citep{karouzos2026where}, grows with model size \citep{springer2026annotations,wright2026epistemic}, and extends to default perspectives and in-context steerability \citep{dierking2026lost,sorensen2026spectrum}.
+Most strikingly, instruction-tuned models describe a target distribution correctly yet fail to sample from it \citep{jang2026cannot}, and can enumerate many more valid answers than they produce by sampling \citep{kirsten2026epistemic}.
+These studies are behavioral; we ask what happens inside the model.
+
+\paragraph{Explanations of the collapse.}
+Theory predicts that KL-regularized optimization reweights the reference distribution and, for equally rewarded answers, preserves its order \citep{gxchen2026kl}; typicality bias in preference data yields a power-law sharpening of the base distribution \citep{zhang2026verbalized}.
+Yet temperature cannot restore base-model behavior because extra mass leaks to invalid outputs \citep{west2025base,banayeeanzade2026sampling}, temperature is an order-preserving transformation that carries no information about validity \citep{skobelev2026finetuning}, and sequence-level sharpening differs from token-level temperature \citep{karan2025reasoning}.
+Other accounts attribute concentration to stylistic prefixes that steer the base model into low-entropy paths \citep{yang2026probability,fei2024nudging}, or to SFT selecting a distribution already present in the base model \citep{samanta2026physical}.
+We test these accounts jointly with a single decomposition.
+
+\paragraph{Mechanistic analyses of post-training.}
+Fine-tuning often wraps rather than removes pretrained capabilities \citep{jain2024mechanistically,kotha2024understanding}, and DPO can bypass preserved toxic features through a distributed offset \citep{lee2024mechanistic}.
+Post-training leaves knowledge storage and truthfulness directions largely intact while changing refusal \citep{du2025posttraining}; refused knowledge remains linearly decodable \citep{shrivastava2025linearly}.
+Entropy neurons regulate confidence in pretrained models \citep{stolfo2024confidence}, but their weights barely change with post-training \citep{du2025posttraining}.
+Layer-level and feature-level analyses of preference tuning exist \citep{chaudhury2025localized,sinha2026mechanistic}, and global representation geometry has been traced across training stages \citep{li2025tracing}, although global spectral statistics can move in the opposite direction of degradation \citep{wang2026rank}.
+None of these studies addresses the distribution over valid answers that diversity depends on.
+The closest analogue is in distilled image generators, where diversity loss reflects misallocated activation variance \citep{anonymous2026rediverse}; in an autoregressive model, however, the alternatives at a decision step must be encoded in a single hidden state.
+
+\paragraph{Restoring diversity.}
+Methods operate on prompts \citep{zhang2026verbalized}, decoding \citep{peeperkorn2025mind,wang2026baco}, weights \citep{zhang2026slr,wu2025timber}, activations \citep{zhu2026stars,anand2026pasta,xenos2026contrastive}, or training \citep{zhang2024forcing,springer2026annotations,arabi2026sample}.
+We use them as baselines and explain, where possible, why they work.

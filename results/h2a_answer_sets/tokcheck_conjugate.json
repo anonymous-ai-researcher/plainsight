@@ -1,0 +1,52 @@
+[
+ {
+  "family": "olmo2_1b",
+  "tokenizer": "allenai/OLMo-2-0425-1B-Instruct",
+  "counts": {
+   "instances": 5427,
+   "forms": 381465
+  },
+  "n_issues": 0,
+  "issues": []
+ },
+ {
+  "family": "olmo2_7b",
+  "tokenizer": "allenai/OLMo-2-1124-7B-Instruct",
+  "counts": {
+   "instances": 5427,
+   "forms": 381465
+  },
+  "n_issues": 0,
+  "issues": []
+ },
+ {
+  "family": "olmo3_7b",
+  "tokenizer": "allenai/Olmo-3-7B-Instruct",
+  "counts": {
+   "instances": 5427,
+   "forms": 381465
+  },
+  "n_issues": 0,
+  "issues": []
+ },
+ {
+  "family": "tulu3_8b",
+  "tokenizer": "allenai/Llama-3.1-Tulu-3-8B",
+  "counts": {
+   "instances": 5427,
+   "forms": 381465
+  },
+  "n_issues": 0,
+  "issues": []
+ },
+ {
+  "family": "qwen25_7b",
+  "tokenizer": "Qwen/Qwen2.5-7B-Instruct",
+  "counts": {
+   "instances": 5427,
+   "forms": 381465
+  },
+  "n_issues": 0,
+  "issues": []
+ }
+]

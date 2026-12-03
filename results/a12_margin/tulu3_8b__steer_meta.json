@@ -1,0 +1,20 @@
+{
+ "family": "tulu3_8b",
+ "post": "final",
+ "layer": 17,
+ "alphas": [
+  0.5,
+  1.0,
+  1.25,
+  2.0
+ ],
+ "n_random": 3,
+ "steer_norm": {
+  "base": 4.513121128082275
+ },
+ "discovery_files": {
+  "base": "results_phase1/budget/tulu3_8b__final__base__discovery.pt"
+ },
+ "n_rows": 931,
+ "seconds": 580.6866509914398
+}

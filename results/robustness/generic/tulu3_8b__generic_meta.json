@@ -1,0 +1,21 @@
+{
+ "family": "tulu3_8b",
+ "post": "final",
+ "layer": 17,
+ "discovery_file": "results_phase1/budget/tulu3_8b__final__base__discovery.pt",
+ "n_passages": 204,
+ "n_generic_prompts": 408,
+ "cut_points": [
+  0.5,
+  1.0
+ ],
+ "norm_v": 4.513121128082275,
+ "norm_v_g_raw": 1.88472318649292,
+ "cos_v_vg": 0.23105201125144958,
+ "cos_null_q99": 0.041343145072460175,
+ "cos_null_mean": 0.012285756878554821,
+ "mu_g_along_v": 0.5319540500640869,
+ "mu_g_norm": 1.9456521272659302,
+ "seconds": 338.70981764793396,
+ "gpu": "NVIDIA RTX 6000 Ada Generation"
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "other": "meta1flat/Olmo-3-1025-7B",
+  "ok": true,
+  "issues": [],
+  "vocab_conflicts": [
+   [
+    100266,
+    "<functions>",
+    "<|extra_id_1|>"
+   ],
+   [
+    100267,
+    "</functions>",
+    "<|extra_id_2|>"
+   ],
+   [
+    100268,
+    "<function_calls>",
+    "<|extra_id_3|>"
+   ],
+   [
+    100269,
+    "</function_calls>",
+    "<|extra_id_4|>"
+   ],
+   [
+    100270,
+    "<|extra_id_1|>",
+    "<|extra_id_5|>"
+   ],
+   [
+    100271,
+    "<|extra_id_2|>",
+    "<|extra_id_6|>"
+   ],
+   [
+    100272,
+    "<|extra_id_3|>",
+    "<|extra_id_7|>"
+   ],
+   [
+    100273,
+    "<|extra_id_4|>",
+    "<|extra_id_8|>"
+   ],
+   [
+    100274,
+    "<|extra_id_5|>",
+    "<|extra_id_9|>"
+   ],
+   [
+    100275,
+    "<|extra_id_6|>",
+    "<|extra_id_10|>"
+   ]
+  ],
+  "used_conflicts": []
+ },
+ {
+  "other": "meta1flat/Olmo-3-7B-Instruct",
+  "ok": true,
+  "issues": [],
+  "vocab_conflicts": [],
+  "used_conflicts": []
+ }
+]

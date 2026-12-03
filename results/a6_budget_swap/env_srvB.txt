@@ -1,0 +1,6 @@
+2.14.1+cu126 12.6 5.24.0 2.4.6
+Problem with GPU 0000:24:00.0: Unknown Error
+GPU 2 UUID: GPU-c12709c3-6bdc-3d9a-0476-3d9cc9bdf0fa
+UUID query above failed because GPU 0000:24:00.0 reports Unknown Error; physical index 2 fallback:
+name, driver_version
+NVIDIA RTX A6000, 525.125.06
