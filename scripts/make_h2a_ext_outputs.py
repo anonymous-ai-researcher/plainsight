@@ -52,13 +52,13 @@ def main():
          r"\setlength{\tabcolsep}{2.6pt}", r"\begin{tabular}{@{}ll c r c r c c r c r c@{}}", r"\toprule",
          r" & & & \multicolumn{4}{c}{completion format} & & \multicolumn{4}{c}{answer-cue format} \\",
          r"\cmidrule(lr){4-7}\cmidrule(lr){9-12}",
-         r"Family & $L$ & Tier & $\Delta G$ [95\% CI] & VM & Holm $p$ & H2a & & $\Delta G$ [95\% CI] & VM & Holm $p$ & H2a \\",
+         r"Family & $L$ & Set & $\Delta G$ [95\% CI] & $\vmass_{\mathrm{rel}}$ & Holm $p$ & H2a & & $\Delta G$ [95\% CI] & $\vmass_{\mathrm{rel}}$ & Holm $p$ & H2a \\",
          r"\midrule"]
     for f in FAMS:
         first = True
         for Lg in ("es", "fr"):
             for t in (1, 2):
-                row = [NAME[f] if first else "", Lg if t == 1 else "", str(t)]
+                row = [NAME[f] if first else "", Lg if t == 1 else "", "S" if t == 1 else "K"]
                 first = False
                 for i, ctx in enumerate(("base", "chat_cue")):
                     c = C[f"{f}|{ctx}|{Lg}|t{t}"]
@@ -71,7 +71,7 @@ def main():
         if f != FAMS[-1]:
             L.append(r"\addlinespace[2pt]")
     L += [r"\bottomrule", r"\end{tabular}",
-          r"\caption{H2a extension (exploratory, not registered): OLMo~2 13B, Gemma~2 9B, and OLMo~2 32B in Spanish and French, base and final checkpoints scored on RTX 6000 Ada GPUs with English rescored on the same GPUs (tier 1: sampling tasks; tier 2: knowledge tasks). $\Delta G=G_L-G_{\mathrm{en}}$ in nats (negative: the gap is smaller in language $L$), the mean over tasks of the paired per-instance differences, with a 95\% interval from resampling tasks. VM: valid mass of the post-trained model in $L$ relative to English (all cells evaluable). Holm $p$: one-sided task-level $t$ test, Holm over the four cells of a family and format. H2a: $p<0.01$.}",
+          r"\caption{H2a extension (exploratory, not registered): OLMo~2 13B, Gemma~2 9B, and OLMo~2 32B in Spanish and French, base and final checkpoints scored on RTX 6000 Ada GPUs with English rescored on the same GPUs (S: sampling tasks; K: knowledge tasks). $\Delta G=G_L-G_{\mathrm{en}}$ in nats (negative: the gap is smaller in language $L$), the mean over tasks of the paired per-instance differences, with a 95\% interval from resampling tasks. $\vmass_{\mathrm{rel}}$: valid mass of the post-trained model in $L$ relative to English (all cells evaluable). Holm $p$: one-sided task-level $t$ test, Holm over the four cells of a family and format. H2a: $p<0.01$.}",
           r"\label{tab:h2a-ext}", r"\end{table*}"]
     (P / "tables" / "h2a_ext.tex").write_text("\n".join(L) + "\n")
     print("ok")

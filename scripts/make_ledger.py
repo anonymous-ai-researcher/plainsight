@@ -51,7 +51,7 @@ def main():
     # ---- pilot criteria: outcomes are those of the main study, stated with the macros of that analysis
     add("C1", "The gap is positive, and smaller for RL-Zero than for the Instruct line.",
         "Positive on the sampling tasks in \\MCOnePosTOne{} of 8 families and on the knowledge tasks in \\MCOnePosTTwo{} "
-        "(not OLMo~2 1B); RL-Zero-General is smaller on both.", P)
+        "(not OLMo~2 1B); RL-Zero General is smaller on both.", P)
     add("C2", "The 95\\% interval of the format share is narrower than 0.25.",
         "In \\MCTwoPass{} of \\MCTwoTotal{} combinations of family and kind of task.", P)
     add("C3", "At some layer, copying the base state recovers half of the gap within two points of valid mass and beats "
@@ -76,7 +76,7 @@ def main():
     swap3 = next(r for r in sens.split("\\\\") if "Olmo 3 7B" in r).split("&")[10].strip()
     assert swap3 == "$-$35", swap3
     add("A6", "OLMo~2 7B and Qwen2.5 are recoverable by copying within $k\\le8$ dimensions.", f"$k={k7}$ and $k={kq}$.", H)
-    add("A6", "They are recoverable by $m\\le16$ components.", "By no set within the tolerance of two points (by 8 and 2 "
+    add("A6", "They are recoverable by $n_{\\mathrm{c}}\\le16$ components.", "By no set within the tolerance of two points (by 8 and 2 "
         "components at five points).", X)
     add("A6", "Olmo~3 is not recoverable by subspaces.", "No subspace up to $k=16$ meets the criterion.", H)
     add("A6", "Olmo~3 is partly recoverable by components.", "No set meets the criterion, and the interval of the "
@@ -224,7 +224,7 @@ def main():
             prev = s
         cap = ("Every registered prediction and pilot criterion with its outcome" + cont + ". Studies are named as in this "
                "appendix; criteria C1 to C3 are judged in the main study, and the predictions of A6 by the per-prompt test "
-               "that was registered for them. Primary families are OLMo~2 7B, T\\\"ulu~3, and Qwen2.5 unless stated."
+               "that was registered for them. Primary families are OLMo~2 7B, T\\\"ulu~3, and Qwen2.5 unless stated. One remark registered with A6, that T\\\"ulu~3 is possibly recoverable with a larger budget, was hedged and is not counted."
                if tag == "a" else "Every registered prediction with its outcome (continued).")
         T += ["\\bottomrule", "\\end{tabular}", f"\\caption{{{cap}}}", f"\\label{{tab:ledger-{tag}}}", "\\end{table*}"]
         (out / f"ledger_{tag}.tex").write_text("\n".join(T) + "\n")

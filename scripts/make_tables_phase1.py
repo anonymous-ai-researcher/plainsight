@@ -41,8 +41,8 @@ def ckpt_table(cfg) -> str:
             "    \\bottomrule\n  \\end{tabular}\n"
             "  \\caption{Checkpoints of the main study, pinned to the commit each repository resolved to before any "
             "weights were downloaded (first eight characters). Every post-trained checkpoint is compared with the base "
-            "checkpoint of its family; all checkpoints of a family are share the tokenizer and chat template of "
-            "its final instruction-tuned model.}\n  \\label{tab:ckpt-main}\n\\end{table*}\n")
+            "checkpoint of its family; all checkpoints of a family share the tokenizer and chat template of "
+            "its final instruction-tuned model. The base of OLMo~2 1B is the branch \\repo{stage2-ingredient3-step23852-tokens51B} of its repository, not the main branch, and the main branch of the Olmo~3 base repository is byte-identical to its last stage-3 checkpoint (\\repo{stage3-step11921}); see the text.}\n  \\label{tab:ckpt-main}\n\\end{table*}\n")
 
 
 def formats_table() -> str:
@@ -189,7 +189,7 @@ def interim_patch_table(S: dict, tol: float = 0.02, alpha: float = 0.01) -> str:
             "  \\begin{tabular}{@{}llrrcrrrrrrr@{}}\n    \\toprule\n"
             "    & & & & Layers & \\multicolumn{3}{c}{True donor, last position} & Same task & \\multicolumn{2}{c}{Other task} & Random \\\\\n"
             "    \\cmidrule(lr){6-8}\\cmidrule(lr){10-11}\n"
-            "    Model & Format & $n$ & Layers & passing A4 & Layer & Rec. & $\\Delta$VM (pt) & Rec. & Rec. & $\\Delta$VM (pt) & Rec. \\\\\n"
+            "    Model & Format & $n$ & Layers & passing A4 & Layer & Rec. & $\\Delta\\vmass$ (pt) & Rec. & Rec. & $\\Delta\\vmass$ (pt) & Rec. \\\\\n"
             "    \\midrule\n" + "\n".join(rows) + "\n    \\bottomrule\n  \\end{tabular}\n"
             "  \\caption{Interim patching results of the main study on the held-out knowledge tasks (OLMo~2 1B and 7B, "
             "final checkpoint, base model as donor). \\emph{Passing A4}: layers at which last-position patching recovers at "
@@ -197,7 +197,7 @@ def interim_patch_table(S: dict, tol: float = 0.02, alpha: float = 0.01) -> str:
             f"(random direction and a donor prompt from another task; Holm-corrected sign-flip tests over layers, $p<{alpha:g}$). "
             "The remaining columns are taken at the first layer where the true donor recovers at least half of the gap "
             "(or at its best layer). \\emph{Same task}: a donor prompt of the same task with a different template; "
-            "under A4 it is not a control. Rec.: fraction of the gap recovered; $\\Delta$VM: change in valid mass; compl.: completion format. "
+            "under A4 it is not a control. Rec.: fraction of the gap recovered; $\\Delta\\vmass$: change in valid mass; compl.: completion format. "
             "$n$: prompts with a gap of at least 0.1 nats.}\n  \\label{tab:interim-patch}\n\\end{table*}\n")
 
 

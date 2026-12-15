@@ -1,0 +1,6 @@
+% Budget: the main text ends here and must fit in eight pages. Appendix R gives the full version.
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+On closed answer sets, post-training narrows answers mostly in the weights and mostly by widening a margin: the alternatives keep their order, hidden, not erased, and in plain sight. One direction learned on other tasks narrows the margin, and a truncation sampler whose band spans it returns as much diversity, losing validity where the band admits an invalid token. A narrow sample is no evidence of lost answers; confidence on single-answer questions and narrowness on many-answer ones may be one change, a wider margin \citep{hu2026navigating}; and methods that restore diversity should be compared with tuned truncation at equal validity.
+
+Future work can test whether open-ended generation hides alternative meanings in the same way, whether the alternatives of Olmo~3 and OLMo~2 1B are erased or beyond one edit, and whether training can keep the margin narrow (Appendix~\ref{app:outlook}).

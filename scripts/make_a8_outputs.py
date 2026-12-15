@@ -130,7 +130,7 @@ def main():
              r"\setlength{\tabcolsep}{2.6pt}", r"\begin{tabular}{@{}l l r r l r r l r r r r c@{}}", r"\toprule",
              r" & \multicolumn{3}{c}{steering} & \multicolumn{3}{c}{temperature} & \multicolumn{3}{c}{min-p and temperature} & \multicolumn{2}{c}{steering minus} & \\",
              r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}",
-             r"Family & $\alpha$ & gain & $\Delta$VM & $T$ & gain & $\Delta$VM & $m$/$T$ & gain & $\Delta$VM & temp. & min-p & A8 \\",
+             r"Family & $\alpha$ & gain & $\Delta\vmass$ & $T$ & gain & $\Delta\vmass$ & $m$/$T$ & gain & $\Delta\vmass$ & temp. & min-p & A8 \\",
              r"\midrule"]
         for f in FAMS:
             E = S["families"][f][ctx]
@@ -147,7 +147,7 @@ def main():
             if f == "qwen25_7b":
                 L.append(r"\addlinespace")
         L += [r"\bottomrule", r"\end{tabular}",
-              (rf"\caption{{A8, {cap}, 28 confirmation tasks (560 prompts). $\alpha$, $T$, $m$/$T$: each method's operating point, chosen on the eight held-out tasks as the largest mean $\log\Neff$ with a valid-mass change of at least $-2$ points there. Gain: mean change of $\log\Neff$ over the valid first tokens from the post-trained model (nats); $\Delta$VM: change of valid first-token mass (points) on the confirmation tasks. Steering minus: mean over tasks of the paired difference of $\log\Neff$ between the steering point and the other method's point, with the one-sided task-level $p$ (Holm over the three primary families in the completion format, where this is the registered test against temperature). A8: the registered criterion (steering beats temperature and keeps $\Delta$VM $\ge -2$ on the confirmation tasks). Prompts where min-p keeps no valid first token count as $\log\Neff=0$ (amendment A8.1).}}" if ctx == "base" else
+              (rf"\caption{{A8, {cap}, 28 confirmation tasks (560 prompts). $\alpha$, $T$, $m$/$T$: each method's operating point, chosen on the eight held-out tasks as the largest mean $\log\Neff$ with a valid-mass change of at least $-2$ points there. Gain: mean change of $\log\Neff$ over the valid first tokens from the post-trained model (nats); $\Delta\vmass$: change of valid first-token mass (points) on the confirmation tasks. Steering minus: mean over tasks of the paired difference of $\log\Neff$ between the steering point and the other method's point, with the one-sided task-level $p$ (Holm over the three primary families in the completion format, where this is the registered test against temperature). A8: the registered criterion (steering beats temperature and keeps $\Delta\vmass$ $\ge -2$ on the confirmation tasks). Prompts where min-p keeps no valid first token count as $\log\Neff=0$ (amendment A8.1).}}" if ctx == "base" else
                r"\caption{A8, plain chat format, with each family's chat steering vector; reported, not judged. The 28 confirmation tasks (560 prompts); columns as in Table~\ref{tab:a8}, with the criterion of the last column shown for comparison only.}"),
               rf"\label{{{lab}}}", r"\end{table*}"]
         (P / "tables" / f"a8_{ctx}.tex").write_text("\n".join(L) + "\n")

@@ -349,7 +349,7 @@ def fig_lens(summary, fam, out: Path):
         ax.set_yscale("log"); _log_ticks(ax, "y")
         ax.set_ylim(max(0.8, ys.min() * 0.8), top)
         ax.set_xlim(0, 1)
-        ax.set_xlabel("relative depth (layer / $L$)")
+        ax.set_xlabel("relative depth (layer / last layer)")
         if j == 0:
             ax.set_ylabel("$N_1$ over valid first tokens")
     ax = axes[-1]
@@ -361,7 +361,7 @@ def fig_lens(summary, fam, out: Path):
         y = np.asarray(l["valid_mass"]); x = np.linspace(0, 1, len(y))
         ax.plot(x, y, color=V.stage_color(m), lw=1.5 if ls == "-" else 1.1, ls=ls, zorder=3)
     ax.set_ylim(0, 1.04); ax.set_xlim(0, 1)
-    ax.set_xlabel("relative depth (layer / $L$)")
+    ax.set_xlabel("relative depth (layer / last layer)")
     ax.set_ylabel("valid first-token mass")
     items = [("line", lab, dict(color=V.stage_color(m), lw=1.5 if ls == "-" else 1.1, ls=ls)) for m, c, lab, ls in series]
     items.append(("patch", "gap, each in its own format", dict(facecolor=GAP_FILL, lw=0)))
@@ -459,6 +459,9 @@ def fig_patching(summary, p, out: Path, alpha=0.01, tol=0.02):
                                                 if abs(v) > 1e-12 else "0"))
     axv.set_ylabel("Δ valid mass")
     axv.set_xlabel("patched layer (base residual into post)")
+    for ax_, letter in ((ax, "a"), (axv, "b")):
+        ax_.text(0.018, 0.965, letter, transform=ax_.transAxes, ha="left", va="top", fontsize=V.FS_TITLE,
+                 fontweight="bold", color=V.INK, zorder=9)
     V.soften(axv)
     if a4:
         # the other-task donor removes most of the valid mass: report its range instead of rescaling the panel
@@ -567,6 +570,9 @@ def fig_temperature(summary, fam, out: Path, tol=0.02):
     axv.set_ylabel("valid mass")
     axv.set_xlabel("readout temperature $T$ (log scale)")
     V.soften(axv)
+    for ax_, letter, y_ in ((ax, "a", 0.965), (axv, "b", 0.78)):    # b sits below the valid-mass band
+        ax_.text(0.018, y_, letter, transform=ax_.transAxes, ha="left", va="top", fontsize=V.FS_TITLE,
+                 fontweight="bold", color=V.INK, zorder=9)
     # If every candidate collides (wide bands, a flat curve on the base line), add headroom above the data and retry:
     # the upper corners of the plot area then become free. Never shorten the text instead.
     for _ in range(6):
@@ -584,7 +590,7 @@ def fig_temperature(summary, fam, out: Path, tol=0.02):
              va="top", fontsize=V.FS_LABEL, color=V.INK2)
     rec_txt = f"recovers {pct(rf['est'])}" if gap0 > 0 else "no gap to recover"
     V.legend_grid(fig, 0.02, 0.9, [
-        [("line", "Base, native format", dict(color=V.STAGE["base"], lw=1.5)),
+        [("line", "Base, completion format", dict(color=V.STAGE["base"], lw=1.5)),
          ("line", f"{V.STAGE_LABEL[V.stage_key(main)]} at temperature $T$",
           dict(color=post_col, lw=1.5, marker="o", ms=2.6, mec="white", mew=0.4))],
         [("patch", "valid mass lost", hatch),
@@ -836,7 +842,7 @@ def fig_dose(summary, out: Path, families=None):
         av.set_yticks([0, 0.5, 1])
         av.set_xticks([0, 0.25, 0.5, 0.75, 1, 1.25])
         av.set_xticklabels(["0", ".25", ".5", ".75", "1", "1.25"])
-        av.set_xlabel(r"interpolation weight $\alpha$", fontsize=V.FS_LABEL)
+        av.set_xlabel(r"interpolation coefficient $\alpha$", fontsize=V.FS_LABEL)
         fig.text(x0, 0.765, _family_title(fam), ha="left", va="bottom", fontsize=V.FS_LABEL, color=V.INK,
                  fontweight="medium")
     lo_ = min(a.get_ylim()[0] for a in axes_g); hi_ = max(a.get_ylim()[1] for a in axes_g)
@@ -846,6 +852,8 @@ def fig_dose(summary, out: Path, families=None):
         a.tick_params(labelleft=False)
     axes_g[0].set_ylabel("gap $G$ (nats)", fontsize=V.FS_LABEL)
     axes_v[0].set_ylabel("valid mass\n(chat format)", fontsize=V.FS_LABEL, linespacing=1.1)
+    for letter, y_ in (("a", 0.785), ("b", 0.362)):    # a: gap; b: valid mass
+        fig.text(0.008, y_, letter, ha="left", va="center", fontsize=V.FS_TITLE, fontweight="bold", color=V.INK)
     fig.text(0.02, 0.985, "Dose response: weights base + α (final − base)", ha="left", va="top",
              fontsize=V.FS_TITLE, fontweight="medium", color=V.INK)
     V.legend_row(fig, 0.02, 0.885, [
@@ -1126,6 +1134,8 @@ def fig_patch_families(summary, out: Path, context="base", alpha=0.01, tol=0.02)
     fig.text((left + right) / 2, 0.012, "patched layer (relative depth)", ha="center", va="bottom",
              fontsize=V.FS_LABEL, color=V.INK)
     fig.text(left - 0.008, 0.417, "A4", ha="right", va="center", fontsize=V.FS_TEXT, color=V.INK2)
+    for letter, y_ in (("a", 0.878), ("b", 0.417)):    # a: recovery rows with the strip; b: valid mass
+        fig.text(0.008, y_, letter, ha="left", va="center", fontsize=V.FS_TITLE, fontweight="bold", color=V.INK)
     V.legend_row(fig, 0.02, 0.975, [
         ("line", "base residual, last position", dict(color=col, lw=1.5, marker="o", ms=2.0, mec="white", mew=0.3)),
         ("line", "random direction", dict(color=V.CONTROL["random"], lw=0.8, ls=(0, (2, 1.2)))),
@@ -1225,13 +1235,15 @@ def fig_budget(sb, out: Path, families=None, alpha=0.01, tol=0.02):
                  fontsize=V.FS_LABEL, color=V.INK, fontweight="medium")
         fig.text(x0, 0.868, sub, ha="left", va="top", fontsize=V.FS_TEXT, color=V.INK2)
     A[0].set_ylabel("recovered", linespacing=1.1)
-    Bv[0].set_ylabel("Δ VM (pt)", linespacing=1.1)
+    Bv[0].set_ylabel("Δ valid (pt)", linespacing=1.1)
     C[0].set_ylabel("recovered", linespacing=1.1)
-    Dv[0].set_ylabel("Δ VM (pt)", linespacing=1.1)
+    Dv[0].set_ylabel("Δ valid (pt)", linespacing=1.1)
     fig.text(left - 0.008, ys[0] + ys[1] / 2, "A6", ha="right", va="center", fontsize=V.FS_TEXT, color=V.INK2)
     fig.text((left + right) / 2, 0.362, "intervened layer (relative depth)", ha="center", va="center",
              fontsize=V.FS_TEXT, color=V.INK2)
-    fig.text((left + right) / 2, 0.03, "number of components m (ranked on the discovery tasks)", ha="center",
+    for letter, y_ in (("a", 0.878), ("b", 0.362)):    # a: one direction per layer; b: component sets
+        fig.text(0.008, y_, letter, ha="left", va="center", fontsize=V.FS_TITLE, fontweight="bold", color=V.INK)
+    fig.text((left + right) / 2, 0.03, r"number of components $n_{\mathrm{c}}$ (ranked on the discovery tasks)", ha="center",
              va="bottom", fontsize=V.FS_TEXT, color=V.INK2)
     V.legend_grid(fig, 0.02, 0.975, [
         [("line", "steering, no base model", dict(color=cs, lw=1.5)),
@@ -1348,14 +1360,16 @@ def fig_budget_swap(sb, sw, out: Path, families=None, alpha=0.01, tol=0.02):
         fig.text(x0, 0.835, f"registered: {subs[0]}", ha="left", va="top", fontsize=V.FS_TEXT, color=V.INK2)
         fig.text(x0, 0.805, f"swapped: {subs[1]}", ha="left", va="top", fontsize=V.FS_TEXT, color=V.INK2)
     A[0].set_ylabel("recovered", linespacing=1.1)
-    Bv[0].set_ylabel("Δ VM (pt)", linespacing=1.1)
+    Bv[0].set_ylabel("Δ valid (pt)", linespacing=1.1)
     C[0].set_ylabel("recovered", linespacing=1.1)
-    Dv[0].set_ylabel("Δ VM (pt)", linespacing=1.1)
+    Dv[0].set_ylabel("Δ valid (pt)", linespacing=1.1)
     fig.text(left - 0.008, ys[0] + ys[1] * 0.725, "reg.", ha="right", va="center", fontsize=V.FS_TEXT, color=V.INK2)
     fig.text(left - 0.008, ys[0] + ys[1] * 0.275, "swap", ha="right", va="center", fontsize=V.FS_TEXT, color=V.INK2)
     fig.text((left + right) / 2, 0.332, "intervened layer (relative depth)", ha="center", va="center",
              fontsize=V.FS_TEXT, color=V.INK2)
-    fig.text((left + right) / 2, 0.028, "number of components m (ranked on the discovery tasks)", ha="center",
+    for letter, y_ in (("a", 0.848), ("b", 0.332)):    # a: one direction per layer; b: component sets
+        fig.text(0.008, y_, letter, ha="left", va="center", fontsize=V.FS_TITLE, fontweight="bold", color=V.INK)
+    fig.text((left + right) / 2, 0.028, r"number of components $n_{\mathrm{c}}$ (ranked on the discovery tasks)", ha="center",
              va="bottom", fontsize=V.FS_TEXT, color=V.INK2)
     V.legend_grid(fig, 0.02, 0.978, [
         [("line", "steering, registered split", dict(color=cs, lw=1.5)),
@@ -1500,7 +1514,7 @@ def fig_a7(cells: dict, out: Path, order=("olmo2_7b", "tulu3_8b", "qwen25_7b", "
         ax.set_xlabel("fraction of the gap recovered", fontsize=V.FS_TEXT, color=V.INK2, labelpad=2)
         # statistics column
         sx = x0 + w + 0.008
-        cols = (("layer", 0.040), ("ΔVM", 0.088), ("tasks +", 0.140))
+        cols = (("layer", 0.040), ("Δ valid", 0.088), ("tasks +", 0.140))
         for lab, dx in cols:
             fig.text(sx + dx, top + 0.012, lab, ha="right", va="bottom", fontsize=V.FS_TEXT, color=V.INK2)
         tr = ax.transData
@@ -1513,7 +1527,7 @@ def fig_a7(cells: dict, out: Path, order=("olmo2_7b", "tulu3_8b", "qwen25_7b", "
             vals = (str(cells[f][f"{kind}_layer"]), f"{100 * c['dvm']:+.2f}".replace("-", "−"),
                     f"{first['n_pos']}/{cells[f]['n_tasks']}")
             for (lab, dx), v in zip(cols, vals):
-                over = lab == "ΔVM" and c["dvm"] < -tol
+                over = lab == "Δ valid" and c["dvm"] < -tol
                 fig.text(sx + dx, yf, v, ha="right", va="center_baseline",
                          fontsize=V.FS_TEXT, color=V.INK if not over else V.INK, fontweight="semibold" if over else "regular")
         title = {"steer": "registered steering direction, k = 1", "a4": "base residual, decision position (A4)"}[kind]
@@ -1543,7 +1557,7 @@ def fig_a7(cells: dict, out: Path, order=("olmo2_7b", "tulu3_8b", "qwen25_7b", "
         row_step=0.192 / FH, handle_pt=11, gap_pt=10)
     for k, line in enumerate(["Columns:  layer, the layer intervened on;  tasks +, tasks on which the intervention "
                               "beats the first control;",
-                              "ΔVM, change in valid mass in points, bold when it falls by more than %.0f points.   "
+                              "Δ valid, change in valid mass in points, bold when it falls by more than %.0f points.   "
                               "Arrowhead with n: n tasks beyond the axis."
                               % (100 * tol)]):
         fig.text(0.008, yt(0.496 + 0.163 * k), line, ha="left", va="center_baseline", fontsize=V.FS_TEXT, color=V.INK2)
@@ -2219,7 +2233,7 @@ def fig_framework(cells: dict, ruler: dict, out: Path, name="fig_framework"):
     if cut:
         ax.text(xt, yy(max(ruler["post"]["valid"][n_] for n_ in cut)) - 0.035, "valid, cut", ha="left", va="center", **T)
     yl = 2.00
-    for i, (mk, col, ms, s) in enumerate((("o", V.INK, 5.0, "preferred"), ("o", cp, 4.2, "alternative"),
+    for i, (mk, col, ms, s) in enumerate((("o", V.INK, 5.0, "preferred"), ("o", cp, 4.2, "other valid"),
                                            ("X", INVALID, 4.4, "invalid"))):
         x0 = xc + 0.05 + [0, 0.56, 1.18][i]
         ax.plot([x0], [yl], marker=mk, ms=ms, color=col, mec="white", mew=0.4, ls="none", zorder=6)
@@ -2481,7 +2495,7 @@ def trunc_paths(E, split="test"):
 
 
 def fig_trunc(S: dict, out: Path, families=("olmo2_7b", "tulu3_8b", "qwen25_7b", "olmo3_7b", "olmo2_1b"), context="base",
-              tol=2.0, name="fig_trunc", xlim=(-14, 1)):
+              tol=2.0, name="fig_trunc", xlim=(-14, 1), first_letter=0):
     """A13: diversity against validity for four samplers on the 28 confirmation tasks, one panel per family, drawn as
     fig_pareto. Paths: temperature (T) and the upper envelopes of min-p, top-p, and top-k with temperature; open
     markers: operating points chosen on the held-out tasks; star: the base model."""
@@ -2532,7 +2546,7 @@ def fig_trunc(S: dict, out: Path, families=("olmo2_7b", "tulu3_8b", "qwen25_7b",
             ax.set_ylabel("gain in log $N_1$ (nats)", fontsize=V.FS_LABEL, color=V.INK2)
         else:
             ax.set_yticklabels([])
-        V.fig_title(fig, ax, "abcdefgh"[j], _family_title(f), y=top + 0.06)
+        V.fig_title(fig, ax, "abcdefghijkl"[first_letter + j], _family_title(f), y=top + 0.06)
     fig.text((left + right) / 2, 0.035, "valid-mass change (points)", ha="center", va="bottom", fontsize=V.FS_TEXT,
              color=V.INK2)
     V.legend_grid(fig, 0.008, 0.958, [

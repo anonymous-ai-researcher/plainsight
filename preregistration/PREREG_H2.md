@@ -1,6 +1,6 @@
 # Preregistration of H2 (task inference): H2a conjugate prompts, H2b assistant-mode direction, H2c prefix invariance
 
-Registered 2026-11-27, before any H2 run. Design: project doc 07 (`preregistration/PREREG_H2.md`, v1.0, the four choices confirmed by the user: languages es, fr, zh without transliteration; the five A6 families; the direction as chat minus completion; the 21-way prefix probe with five task folds). Config: section `h2a` of `configs/phase1.yaml` and `configs/phase1_pinned.yaml`.
+Registered 2026-11-27, before any H2 run. Design: internal design document (v1.0), with four choices fixed in advance (languages es, fr, zh without transliteration; the five A6 families; the direction as chat minus completion; the 21-way prefix probe with five task folds). Config: section `h2a` of `configs/phase1.yaml` and `configs/phase1_pinned.yaml`.
 
 ## H2a: conjugate prompts
 
@@ -47,7 +47,7 @@ The quick test (two layers, six tasks, 20 permutations) gave a probe accuracy of
 
 ## Translations
 
-Templates are ours. Chinese: reviewed by a native speaker (the user) before the run. Spanish and French: back-translated below by us (not by an independent translator; we state this in the paper).
+Templates are ours. Chinese: reviewed by a fluent speaker before the run. Spanish and French: back-translated below by us (not by an independent translator; we state this in the paper).
 
 ### Knowledge templates (index: English | es | back-translation | fr | back-translation)
 

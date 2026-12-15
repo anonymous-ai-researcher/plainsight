@@ -3,7 +3,9 @@
 # them with paper/figures (pixel by pixel at 100 dpi) and paper/tables (byte by byte).
 # Usage (from the repository root):  bash reproduce/regenerate_paper_outputs.sh
 # Writes only to /tmp/regen (override with REGEN=...); the paper directory is never changed. CPU only, about 10 minutes.
-# The Qwen2.5 7B tokenizer is fetched from the Hugging Face Hub once (set TOK to a local copy to work offline).
+# Tokenizers are fetched from the Hugging Face Hub once: Qwen2.5 7B for two figures (set TOK to a local copy to work
+# offline) and those of four final checkpoints for the table of invalid tokens (set META to a directory that holds
+# local copies under <META>/<repository name>).
 set -e
 PY=${PY:-python}; cd "$(dirname "$0")/.."; ROOT=$(pwd)
 export MPLBACKEND=Agg
@@ -24,6 +26,7 @@ $PY scripts/make_h2a_ext_outputs.py --cluster $A/h2a_extension/analysis_cluster/
 $PY scripts/make_h2bc_outputs.py --summary $A/h2c_rerun/results_phase1/analysis_h2/summary_h2bc.json --paper $SP --raw_dir $A/h2c_rerun/results_phase1/h2 >/dev/null
 $PY scripts/make_robust_outputs.py --trunc $A/robustness/analysis_trunc/summary_trunc.json --generic $A/robustness/analysis_generic/summary_generic.json --shots $A/robustness/analysis_shots/summary_shots.server.json --a8 $A/a8_decoding/results_pareto/analysis_pareto/summary_pareto.json --paper $SP >/dev/null 2>&1
 $PY scripts/make_ledger.py --paper $SP >/dev/null
+$PY scripts/make_invalid_outputs.py --rank $RANK ${META:+--meta $META} --paper $SP >/dev/null 2>&1
 $PY scripts/make_framework_fig.py --rank $RANK --paper $SP --tokenizer $TOK --summary $FINAL --minp 4,0.2 >/dev/null
 $PY scripts/make_teaser.py --rank $RANK --paper $SP --figs /tmp/regen/f --tokenizer $TOK >/dev/null
 $PY scripts/make_what_fig.py --a7 /tmp/regen/a7 --a9 $R/a9_scale/results_scale --rank $RANK/analysis_rank/summary_rank.json --margin $A/a12_margin/analysis_margin/summary_margin.json --config configs/margin.yaml --paper $SP --figs /tmp/regen/f >/dev/null

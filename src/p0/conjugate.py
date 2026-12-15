@@ -3,7 +3,7 @@ aligned one to one with the English instances (same task, same template index; u
 
 Wording is ours. Templates are translated by meaning, not word by word; the gender of Spanish and French category
 nouns sets the article and agreement, and Chinese uses the measure word of each category. The Chinese text was
-written for review by a native speaker; the Spanish and French text is checked by back-translation (PREREG_H2).
+written for review by a fluent speaker; the Spanish and French text is checked by back-translation (PREREG_H2).
 Tier-2 entity names in each language come from Wikidata (scripts/fetch_wikidata_labels.py, resolved in the offline analysis machine
 into a table {task: {English name: [surface forms]}}); without that table only tier 1 is built.
 

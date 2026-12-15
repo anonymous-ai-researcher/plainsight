@@ -10,7 +10,3 @@ pyyaml>=6.0
 matplotlib>=3.8
 pillow>=10.0
 pytest>=8.0
-# figure, table, and contents checks (reproduce/) and the figure tests
-pymupdf>=1.24
-# optional: the H2a answer-set resolver and its tests (simplified to traditional Chinese)
-opencc-python-reimplemented>=0.1.7

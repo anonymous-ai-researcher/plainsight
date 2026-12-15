@@ -71,13 +71,13 @@ def main():
          r"\setlength{\tabcolsep}{1.9pt}", r"\begin{tabular}{@{}ll c r c r c c c r c r c c@{}}", r"\toprule",
          r" & & & \multicolumn{5}{c}{completion format (primary)} & & \multicolumn{5}{c}{answer-cue format (robustness)} \\",
          r"\cmidrule(lr){4-8}\cmidrule(lr){10-14}",
-         r"Family & $L$ & Tier & $\Delta G$ [95\% CI] & VM & Holm $p$ & H2a & reg. & & $\Delta G$ [95\% CI] & VM & Holm $p$ & H2a & reg. \\",
+         r"Family & $L$ & Set & $\Delta G$ [95\% CI] & $\vmass_{\mathrm{rel}}$ & Holm $p$ & H2a & reg. & & $\Delta G$ [95\% CI] & $\vmass_{\mathrm{rel}}$ & Holm $p$ & H2a & reg. \\",
          r"\midrule"]
     for f in FAMS:
         first = True
         for Lg in ("es", "fr", "zh"):
             for t in (1, 2):
-                row = [NAME[f] if first else "", Lg if t == 1 else "", str(t)]
+                row = [NAME[f] if first else "", Lg if t == 1 else "", "S" if t == 1 else "K"]
                 first = False
                 for i, ctx in enumerate(("base", "chat_cue")):
                     k = f"{f}|{ctx}|{Lg}|t{t}"
@@ -91,7 +91,7 @@ def main():
         if f != FAMS[-1]:
             L.append(r"\addlinespace[2pt]")
     L += [r"\bottomrule", r"\end{tabular}",
-          r"\caption{H2a, all cells (tier 1: sampling tasks; tier 2: knowledge tasks). $\Delta G=G_L-G_{\mathrm{en}}$ in nats (negative: the gap is smaller in language $L$), the mean over tasks of the paired per-instance differences, with a 95\% interval from resampling tasks. VM: valid mass of the post-trained model in $L$ relative to English; a cell is evaluable (n.e.: not evaluable) if it is at least 0.5. Holm $p$: one-sided task-level $t$ test (amendment ``cluster''), Holm over the six cells of a family and format. H2a: the amended verdict ($p<0.01$); reg.: the registered verdict with per-prompt sign flips. Chinese templates and entity names had not been reviewed by a native speaker when these runs were made.}",
+          r"\caption{H2a, all cells (S: sampling tasks; K: knowledge tasks). $\Delta G=G_L-G_{\mathrm{en}}$ in nats (negative: the gap is smaller in language $L$), the mean over tasks of the paired per-instance differences, with a 95\% interval from resampling tasks. $\vmass_{\mathrm{rel}}$: valid mass of the post-trained model in $L$ relative to English; a cell is evaluable (n.e.: not evaluable) if it is at least 0.5. Holm $p$: one-sided task-level $t$ test (amendment ``cluster''), Holm over the six cells of a family and format. H2a: the amended verdict ($p<0.01$); reg.: the registered verdict with per-prompt sign flips.}",
           r"\label{tab:h2a}", r"\end{table*}"]
     (P / "tables" / "h2a_main.tex").write_text("\n".join(L) + "\n")
     print("ok")

@@ -124,10 +124,10 @@ def main():
         add(f"DPOLargest{K}", words.get(top[ctx].count("DPO"), str(top[ctx].count("DPO"))))
     add("Lines", words[len(LINES)])
     L += ["\\bottomrule", "\\end{tabular}",
-          "\\caption{A12 (exploratory) on the sampling tasks. Top: the margin of the alternatives in the base model, "
+          "\\caption{A12 (exploratory) on the sampling tasks. Upper part: the margin of the alternatives in the base model, "
           "the post-trained model, and the post-trained model steered at its A8 operating point $\\alpha$ "
           "(completion format), with the share of the widening from base to post that steering and random directions "
-          "of the same norm close. Bottom: the share (\\%) of the widening from base to final that arises in "
+          "of the same norm close. Lower part: the share (\\%) of the widening from base to final that arises in "
           "supervised fine-tuning, preference optimization, and the final reinforcement-learning stage, with the "
           "largest in bold. Tables~\\ref{tab:a12-steer} and~\\ref{tab:a12-stage} give the confirmation tasks.}",
           "\\label{tab:a12-tier1}", "\\end{table*}"]

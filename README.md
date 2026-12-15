@@ -6,6 +6,8 @@
 
 *Code, pre-registrations, per-prompt results, and the paper source for an anonymous submission.*
 
+<https://anonymous.4open.science/r/plainsight>
+
 <br>
 
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.13-3776AB?logo=python&logoColor=white)
@@ -100,12 +102,12 @@ listed with its outcome in Appendix O.
 ## ✦ What is in this repository
 
 ```
-hidden-in-plain-sight/
-├── paper.pdf                    the paper (8 pages + appendices A–Q)
+plainsight/
+├── paper.pdf                    the paper (8 pages + appendices A–R)
 ├── paper/                       its LaTeX source; every number is a macro generated from results/
 │   ├── tables/                  generated tables and macros (do not edit; see reproduce/)
 │   ├── figures/                 the 44 figures (vector PDF)
-│   └── ledger/                  claim → evidence ledgers and the provenance of every figure
+│   └── ledger/                  the provenance of every figure
 ├── src/p0/                      the library
 │   ├── tasks.py, data_lists.py, data_a7.py   tasks and closed answer sets
 │   ├── prompts.py               completion, chat, and answer-cue formats
@@ -144,12 +146,14 @@ Expected output (about 4 minutes on one CPU core):
 ```
 44 figures compared, 44 identical
 {}
-70 tables compared, 0 differ
+75 tables compared, 0 differ
 ```
 
-The script writes only to `/tmp/regen` and never touches `paper/`. Figures 1 and 2 need the Qwen2.5 7B tokenizer,
-which is fetched once from the Hugging Face Hub; to stay offline, point `TOK` at a local copy:
-`TOK=/path/to/Qwen2.5-7B bash reproduce/regenerate_paper_outputs.sh`.
+The script writes only to `/tmp/regen` and never touches `paper/`. Figures 1 and 2 need the Qwen2.5 7B tokenizer, and
+the table of invalid tokens (Appendix L) the tokenizers of four final checkpoints; they are fetched once from the
+Hugging Face Hub. To stay offline, point `TOK` at a local copy of the first and `META` at a directory with local copies
+of the others (`<META>/<repository name>`):
+`TOK=/path/to/Qwen2.5-7B META=/path/to/tokenizers bash reproduce/regenerate_paper_outputs.sh`.
 
 Then build the paper and run the tests:
 
@@ -301,8 +305,9 @@ names are the three machines (see below).
 ## ✦ Pre-registration and amendments
 
 `preregistration/` holds the registered documents of A6–A15 and H2, each with its date, design, test, criterion, and
-predictions; results were appended afterwards under a separate heading, leaving the registered text unchanged. Some
-documents were translated into English for this release. The pilot criteria (C1–C3) and every amendment (A1–A15,
+predictions; results were appended afterwards under a separate heading, leaving the registered text unchanged. Details
+that identify people or machines were removed for this release.
+`H2A_ZH_BACKTRANSLATION.md` was added after the H2a runs (it replaces a registered review that was not made). The pilot criteria (C1–C3) and every amendment (A1–A15,
 "cluster", A6.1, A8.1, A11.1, …) with its reason and status are in Appendix O of the paper, together with two ledger
 tables of all 41 registered predictions and their outcomes, computed by `scripts/make_ledger.py` from the same
 summaries as the tables.

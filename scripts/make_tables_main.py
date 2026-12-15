@@ -89,8 +89,8 @@ def gap_table(S) -> str:
             "  \\caption{Diversity gap $\\Gap$ of each family's final checkpoint and the format share of its Shapley "
             "decomposition (the weight share is one minus the format share), with 95\\% hierarchical bootstrap "
             "intervals. The final checkpoint is the Instruct model for Olmo~3. The knowledge columns cover all knowledge tasks; the "
-            "held-out columns use only the eight tasks added for the main study, on which amendment A5 is judged. "
-            "n.s.: the interval of $\\Gap$ includes zero, so the share is undefined and not reported.}\n"
+            "held-out columns use only the eight tasks added for the main study, on which the amended criterion of precision is judged. "
+            "n.s.: the interval of $\\Gap$ includes zero, so the share is undefined and not reported. For T\\\"ulu~3 on the knowledge tasks the lower end of the interval is 0.005, printed as 0.00, so that the interval excludes zero.}\n"
             "  \\label{tab:main-gap}\n\\end{table*}\n")
 
 
@@ -115,7 +115,34 @@ def stages_table(S) -> str:
             "format; the base model in the completion format) to the next, with 95\\% intervals. The three stages add "
             "up to the gap of the final checkpoint. The final stage is RL with verifiable rewards for OLMo~2, Olmo~3, "
             "and T\\\"ulu~3. Qwen2.5 and Gemma~2 release only the final checkpoint; their gap appears in the last column "
-            "as a single step from the base model.}\n  \\label{tab:main-stages}\n\\end{table*}\n")
+            "as a single step from the base model. The intervals come from resamples of their own, so that an end can differ in its last digit from Table~\\ref{tab:main-gap}.}\n  \\label{tab:main-stages}\n\\end{table*}\n")
+
+
+def cells_table(S) -> str:
+    """Effective number of answers in the four cells of the 2x2 design, and the interaction as a fraction of the gap."""
+    M = {(m["family"], m["model"], m["context"], m["tier"]): m["logN1"]["est"] for m in S["model_means"]}
+    rows = []
+    for fam in ORDER:
+        for j, (tier, name) in enumerate(((1, "sampling"), (2, "knowledge"))):
+            post = MAIN[fam]
+            c = [math.exp(M[(fam, mo, ctx, tier)]) for mo, ctx in
+                 (("base", "base"), ("base", "chat"), (post, "base"), (post, "chat"))]
+            d = dec(S, fam, post, tier)
+            inter = ci(d["interaction_frac"], 2) if d["share_defined"] else "n.s."
+            rows.append(f"    {FAM[fam] if j == 0 else ''} & {name} & " + " & ".join(f"{x:.1f}" for x in c)
+                        + f" & {inter} \\\\" + ("\n    \\addlinespace[1pt]" if j == 1 and fam != ORDER[-1] else ""))
+    return (HDR + "\\begin{table*}[t]\n  \\centering\\footnotesize\n  \\begin{tabular}{@{}llccccc@{}}\n    \\toprule\n"
+            "    & & \\multicolumn{2}{c}{Base weights} & \\multicolumn{2}{c}{Post-trained weights} & \\\\\n"
+            "    \\cmidrule(lr){3-4}\\cmidrule(lr){5-6}\n"
+            "    Family & Tasks & completion & chat & completion & chat & $I/\\Gap$ \\\\\n    \\midrule\n" + "\n".join(rows) + "\n"
+            "    \\bottomrule\n  \\end{tabular}\n"
+            "  \\caption{The four cells of the $2\\times2$ design for each family's final checkpoint: the effective number "
+            "of answers, reported as the exponential of the mean of $\\log\\Neff$ over prompts, for base and post-trained "
+            "weights in the completion and the chat format. The gap $\\Gap$ compares the first cell with the last. "
+            "$I/\\Gap$: the interaction of Proposition~1 as a fraction of the gap, with its 95\\% interval; where it is "
+            "far from zero, the effect of one factor depends on the level of the other, and a share is the mean of two "
+            "different effects. n.s.: the interval of $\\Gap$ includes zero.}\n"
+            "  \\label{tab:main-cells}\n\\end{table*}\n")
 
 
 def olmo3_table(S) -> str:
@@ -136,7 +163,7 @@ def olmo3_table(S) -> str:
             "\n    \\bottomrule\n  \\end{tabular}\n"
             "  \\caption{Olmo~3 7B: gap (nats) and format share of every checkpoint, with 95\\% intervals. The five "
             "RL-Zero runs start from the base model and differ in their RL data (general chat, instruction following, "
-            "code, math, and a mixture). n.s.: interval of $\\Gap$ includes zero.}\n"
+            "code, math, and a mix of all four). n.s.: interval of $\\Gap$ includes zero.}\n"
             "  \\label{tab:main-olmo3}\n\\end{table*}\n")
 
 
@@ -177,8 +204,8 @@ def patch_table(S) -> str:
             "    & & & & Layers & Best within & \\multicolumn{3}{c}{True donor, last position} & Same task & "
             "\\multicolumn{2}{c}{Other task} & Random \\\\\n"
             "    \\cmidrule(lr){7-9}\\cmidrule(lr){11-12}\n"
-            "    Family & Format & $n$ & Layers & passing A4 & tolerance & Layer & Rec. & $\\Delta$VM (pt) & Rec. & Rec. & "
-            "$\\Delta$VM (pt) & Rec. \\\\\n    \\midrule\n" + "\n".join(rows) +
+            "    Family & Format & $n$ & Layers & passing A4 & tolerance & Layer & Rec. & $\\Delta\\vmass$ (pt) & Rec. & Rec. & "
+            "$\\Delta\\vmass$ (pt) & Rec. \\\\\n    \\midrule\n" + "\n".join(rows) +
             "\n    \\bottomrule\n  \\end{tabular}\n"
             "  \\caption{Patching screens of the main study: the base model's residual stream at the decision position "
             "is written into the final checkpoint at one layer, on the held-out knowledge tasks. "
@@ -189,7 +216,7 @@ def patch_table(S) -> str:
             "parentheses). The remaining columns are taken at the first passing layer, or else at the first layer "
             "where the true donor recovers half of the gap, or else at its best layer. \\emph{Same task}: a donor "
             "prompt of the same task with another template, not a control under A4. Rec.: fraction of the gap "
-            "recovered; $\\Delta$VM: change in valid mass; compl.: completion format; $n$: prompts with a gap of at "
+            "recovered; $\\Delta\\vmass$: change in valid mass; compl.: completion format; $n$: prompts with a gap of at "
             "least 0.1 nats.}\n  \\label{tab:main-patch}\n\\end{table*}\n")
 
 
@@ -382,6 +409,7 @@ def macros(S, C) -> tuple[str, dict]:
             k = f"{CODE[d['family']]}T{'One' if c['tier'] == 1 else 'Two'}A{a}"
             mac(f"MDoseG{k}", num(c["G"]["est"]))
             mac(f"MDoseVM{k}", num(c["valid_mass"]["est"]))
+            mac(f"MDoseCtx{k}", num(c["context"]["est"])); mac(f"MDoseW{k}", num(c["weights"]["est"]))
     # pre-registered criteria
     P = S["pass"]
     for t in (1, 2):
@@ -435,10 +463,11 @@ def main():
     (T / "main_h1.tex").write_text(h1_table(S))
     (T / "main_tier0.tex").write_text(tier0_table(S))
     (T / "main_cue.tex").write_text(cue_table(S, C))
+    (T / "main_cells.tex").write_text(cells_table(S))
     m, rec = macros(S, C)
     (T / "main_macros.tex").write_text(m)
     (Path(a.final) / "main_macros.json").write_text(json.dumps(rec, indent=1, default=str))
-    print(f"wrote 8 files to {T}; {sum(1 for k in rec if not k.startswith('_'))} macros")
+    print(f"wrote 9 files to {T}; {sum(1 for k in rec if not k.startswith('_'))} macros")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,570 @@
+{
+ "olmo2_7b|base": {
+  "n_selected": 558,
+  "n_nonseparable": 186,
+  "share": {
+   "opening": 33.333333333333336,
+   "variant": 11.290322580645162,
+   "other": 55.376344086021504
+  },
+  "top": [
+   [
+    "The",
+    "opening",
+    41
+   ],
+   [
+    "Rome",
+    "other",
+    20
+   ],
+   [
+    "Mexico",
+    "other",
+    19
+   ],
+   [
+    "Can",
+    "variant",
+    18
+   ],
+   [
+    "A",
+    "opening",
+    15
+   ],
+   [
+    "California",
+    "other",
+    12
+   ],
+   [
+    "Strawberry",
+    "other",
+    12
+   ],
+   [
+    "King",
+    "other",
+    9
+   ],
+   [
+    "Delhi",
+    "other",
+    8
+   ],
+   [
+    "Blue",
+    "other",
+    5
+   ],
+   [
+    "Animal",
+    "other",
+    4
+   ],
+   [
+    "(",
+    "opening",
+    3
+   ]
+  ]
+ },
+ "olmo2_7b|post": {
+  "n_selected": 558,
+  "n_nonseparable": 388,
+  "share": {
+   "opening": 27.31958762886598,
+   "variant": 28.8659793814433,
+   "other": 43.81443298969072
+  },
+  "top": [
+   [
+    "The",
+    "opening",
+    41
+   ],
+   [
+    "Yes",
+    "opening",
+    22
+   ],
+   [
+    "Rome",
+    "other",
+    20
+   ],
+   [
+    "Mexico",
+    "other",
+    20
+   ],
+   [
+    "Salt",
+    "variant",
+    20
+   ],
+   [
+    "Pl",
+    "variant",
+    18
+   ],
+   [
+    "Saud",
+    "variant",
+    17
+   ],
+   [
+    "Brazil",
+    "other",
+    16
+   ],
+   [
+    "United",
+    "other",
+    16
+   ],
+   [
+    "Ace",
+    "other",
+    14
+   ],
+   [
+    "A",
+    "opening",
+    13
+   ],
+   [
+    "Har",
+    "variant",
+    11
+   ]
+  ]
+ },
+ "tulu3_8b|base": {
+  "n_selected": 559,
+  "n_nonseparable": 225,
+  "share": {
+   "opening": 63.111111111111114,
+   "variant": 4.444444444444445,
+   "other": 32.44444444444444
+  },
+  "top": [
+   [
+    "The",
+    "opening",
+    79
+   ],
+   [
+    "A",
+    "opening",
+    21
+   ],
+   [
+    "Delhi",
+    "other",
+    19
+   ],
+   [
+    "Yes",
+    "opening",
+    18
+   ],
+   [
+    "Ok",
+    "opening",
+    16
+   ],
+   [
+    "Rome",
+    "other",
+    10
+   ],
+   [
+    "Salt",
+    "variant",
+    10
+   ],
+   [
+    "Strawberry",
+    "other",
+    8
+   ],
+   [
+    "Iraq",
+    "other",
+    8
+   ],
+   [
+    "Red",
+    "other",
+    6
+   ],
+   [
+    "Great",
+    "other",
+    5
+   ],
+   [
+    "Jordan",
+    "other",
+    5
+   ]
+  ]
+ },
+ "tulu3_8b|post": {
+  "n_selected": 559,
+  "n_nonseparable": 264,
+  "share": {
+   "opening": 38.25757575757576,
+   "variant": 19.318181818181817,
+   "other": 42.42424242424242
+  },
+  "top": [
+   [
+    "The",
+    "opening",
+    73
+   ],
+   [
+    "Rome",
+    "other",
+    20
+   ],
+   [
+    "Salt",
+    "variant",
+    20
+   ],
+   [
+    "Delhi",
+    "other",
+    19
+   ],
+   [
+    "Pl",
+    "variant",
+    17
+   ],
+   [
+    "Strawberry",
+    "other",
+    15
+   ],
+   [
+    "Dist",
+    "other",
+    9
+   ],
+   [
+    "Yes",
+    "opening",
+    8
+   ],
+   [
+    "Ok",
+    "opening",
+    8
+   ],
+   [
+    "H",
+    "other",
+    8
+   ],
+   [
+    "A",
+    "opening",
+    8
+   ],
+   [
+    "King",
+    "other",
+    7
+   ]
+  ]
+ },
+ "qwen25_7b|base": {
+  "n_selected": 550,
+  "n_nonseparable": 97,
+  "share": {
+   "opening": 53.608247422680414,
+   "variant": 0.0,
+   "other": 46.391752577319586
+  },
+  "top": [
+   [
+    "The",
+    "opening",
+    45
+   ],
+   [
+    "Rome",
+    "other",
+    17
+   ],
+   [
+    "Blue",
+    "other",
+    13
+   ],
+   [
+    "Mexico",
+    "other",
+    5
+   ],
+   [
+    "Delhi",
+    "other",
+    4
+   ],
+   [
+    "A",
+    "opening",
+    3
+   ],
+   [
+    "I",
+    "opening",
+    2
+   ],
+   [
+    "Tokyo",
+    "other",
+    1
+   ],
+   [
+    "Sure",
+    "opening",
+    1
+   ],
+   [
+    "Barcelona",
+    "other",
+    1
+   ],
+   [
+    "Brazil",
+    "other",
+    1
+   ],
+   [
+    "Yes",
+    "opening",
+    1
+   ]
+  ]
+ },
+ "qwen25_7b|post": {
+  "n_selected": 550,
+  "n_nonseparable": 176,
+  "share": {
+   "opening": 29.545454545454547,
+   "variant": 15.909090909090908,
+   "other": 54.54545454545455
+  },
+  "top": [
+   [
+    "The",
+    "opening",
+    37
+   ],
+   [
+    "Rome",
+    "other",
+    16
+   ],
+   [
+    "Catalan",
+    "other",
+    14
+   ],
+   [
+    "Blue",
+    "other",
+    10
+   ],
+   [
+    "沙特",
+    "other",
+    9
+   ],
+   [
+    "Cube",
+    "variant",
+    7
+   ],
+   [
+    "México",
+    "other",
+    6
+   ],
+   [
+    "(",
+    "opening",
+    5
+   ],
+   [
+    "India",
+    "other",
+    5
+   ],
+   [
+    "Har",
+    "variant",
+    5
+   ],
+   [
+    "He",
+    "opening",
+    5
+   ],
+   [
+    "Barcelona",
+    "other",
+    4
+   ]
+  ]
+ },
+ "olmo3_7b|base": {
+  "n_selected": 559,
+  "n_nonseparable": 168,
+  "share": {
+   "opening": 39.285714285714285,
+   "variant": 1.7857142857142858,
+   "other": 58.92857142857143
+  },
+  "top": [
+   [
+    "The",
+    "opening",
+    41
+   ],
+   [
+    "Mexico",
+    "other",
+    20
+   ],
+   [
+    "Delhi",
+    "other",
+    19
+   ],
+   [
+    "Rome",
+    "other",
+    14
+   ],
+   [
+    "California",
+    "other",
+    12
+   ],
+   [
+    "Yes",
+    "opening",
+    11
+   ],
+   [
+    "King",
+    "other",
+    11
+   ],
+   [
+    "Ok",
+    "opening",
+    10
+   ],
+   [
+    "Strawberry",
+    "other",
+    9
+   ],
+   [
+    "Blue",
+    "other",
+    9
+   ],
+   [
+    "A",
+    "opening",
+    4
+   ],
+   [
+    "Salt",
+    "variant",
+    3
+   ]
+  ]
+ },
+ "olmo3_7b|post": {
+  "n_selected": 559,
+  "n_nonseparable": 367,
+  "share": {
+   "opening": 33.514986376021795,
+   "variant": 37.32970027247956,
+   "other": 29.155313351498638
+  },
+  "top": [
+   [
+    "(",
+    "opening",
+    59
+   ],
+   [
+    "The",
+    "opening",
+    41
+   ],
+   [
+    "Hon",
+    "variant",
+    19
+   ],
+   [
+    "Salt",
+    "variant",
+    19
+   ],
+   [
+    "Pl",
+    "variant",
+    19
+   ],
+   [
+    "Alan",
+    "variant",
+    19
+   ],
+   [
+    "Saudi",
+    "variant",
+    17
+   ],
+   [
+    "Lakes",
+    "other",
+    16
+   ],
+   [
+    "Mexico",
+    "other",
+    15
+   ],
+   [
+    "Species",
+    "variant",
+    12
+   ],
+   [
+    "J",
+    "other",
+    11
+   ],
+   [
+    "Barcelona",
+    "other",
+    10
+   ]
+  ]
+ }
+}

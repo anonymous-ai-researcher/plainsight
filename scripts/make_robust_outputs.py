@@ -116,8 +116,8 @@ def main():
              " & \\multicolumn{2}{c}{steering} & \\multicolumn{3}{c}{temperature} & \\multicolumn{3}{c}{min-p} & "
              "\\multicolumn{3}{c}{top-p} & \\multicolumn{3}{c}{top-k} \\\\",
              "\\cmidrule(lr){2-3}\\cmidrule(lr){4-6}\\cmidrule(lr){7-9}\\cmidrule(lr){10-12}\\cmidrule(l){13-15}",
-             "Family & gain & $\\Delta$VM & $T$ & gain & $\\Delta$VM & $m$/$T$ & gain & $\\Delta$VM & $p$/$T$ & gain & "
-             "$\\Delta$VM & $k$/$T$ & gain & $\\Delta$VM \\\\", "\\midrule"]
+             "Family & gain & $\\Delta\\vmass$ & $T$ & gain & $\\Delta\\vmass$ & $m$/$T$ & gain & $\\Delta\\vmass$ & $p$/$T$ & gain & "
+             "$\\Delta\\vmass$ & $k$/$T$ & gain & $\\Delta\\vmass$ \\\\", "\\midrule"]
         for f in FIVE:
             if f == "olmo3_7b":
                 L.append("\\addlinespace")
@@ -127,11 +127,11 @@ def main():
                 r += [setting(o[m]["cell"]), sg(o[m]["gain"]), sg(100 * o[m]["dvm"], 1)]
             L.append(" & ".join(r) + " \\\\")
         L += ["\\bottomrule", "\\end{tabular}",
-              (f"\\caption{{A13, {cap}, 28 confirmation tasks: the operating point of each method (chosen on the held-out tasks "
+              (f"\\caption{{A13, {cap}, 28 confirmation tasks: the operating point of each method ($T$: the temperature; $\\minp$, $p$, $k$: the threshold of min-p, the mass kept by top-p, and the number of tokens kept by top-k, each applied after the temperature $T$; chosen on the held-out tasks "
               "with the rule of A8), its gain in $\\log\\Neff$ (nats), and its change of valid mass (points). All methods "
               "were computed in one run on RTX 6000 Ada GPUs; the operating points of steering, temperature, and min-p "
               "are those of A8 (Table~\\ref{tab:a8}), and their gains differ from A8 by at most \\RobAEightMaxDiff{} nats "
-              "in either format.}" if c == "base" else
+              "in each of the two formats.}" if c == "base" else
                "\\caption{A13, plain chat format, 28 confirmation tasks: columns as in Table~\\ref{tab:rob-trunc}; the operating "
                "points of steering, temperature, and min-p are those of A8 in this format (Table~\\ref{tab:a8-chat}).}"),
               f"\\label{{tab:{lab}}}", "\\end{table*}"]
@@ -198,7 +198,7 @@ def main():
     # figure of the four samplers' paths (both formats) and the gains at a common loss of two points (as A8, interpolated)
     figs = Path(a.paper) / "figures"
     for c, nm in (("base", "trunc"), ("chat", "trunc_chat")):
-        issues = F.fig_trunc(T, Path("/tmp/robust_fig"), context=c, name=f"fig_{nm}")
+        issues = F.fig_trunc(T, Path("/tmp/robust_fig"), context=c, name=f"fig_{nm}", first_letter=0 if c == "base" else 5)
         assert not issues, issues
         shutil.copy(f"/tmp/robust_fig/fig_{nm}.pdf", figs / f"{nm}.pdf")
     at = {f: {m: F.interp_at(F.trunc_paths(T["families"][f]["base"])[m], -2.0) for m in ("minp", "topk", "topp", "temp")} for f in FIVE}
@@ -234,8 +234,8 @@ def main():
          "\\setlength{\\tabcolsep}{2.4pt}\\footnotesize", "\\begin{tabular}{@{}l rrr rrrr rrrr r ll@{}}", "\\toprule",
          " & & & & \\multicolumn{4}{c}{registered direction $v$} & \\multicolumn{4}{c}{generic direction $v_g$} & & "
          "\\multicolumn{2}{c}{tests ($p$)} \\\\", "\\cmidrule(lr){5-8}\\cmidrule(lr){9-12}\\cmidrule(l){14-15}",
-         "Family & $\\cos$ & $\\tfrac{\\|v_g\\|}{\\|v\\|}$ & proj. & $\\alpha$ & gain & $\\Delta$VM & rec. & $\\alpha$ & gain & "
-         "$\\Delta$VM & rec. & rand. & $v$ over $v_g$ & $v_g$ over rand. \\\\", "\\midrule"]
+         "Family & $\\cos$ & $\\tfrac{\\|v_g\\|}{\\|v\\|}$ & proj. & $\\alpha$ & gain & $\\Delta\\vmass$ & rec. & $\\alpha$ & gain & "
+         "$\\Delta\\vmass$ & rec. & rand. & $v$ over $v_g$ & $v_g$ over rand. \\\\", "\\midrule"]
     for f in FIVE:
         if f == "olmo3_7b":
             L.append("\\addlinespace")
@@ -252,7 +252,7 @@ def main():
     L += ["\\bottomrule", "\\end{tabular}",
           "\\caption{A14, completion format, 28 confirmation tasks. $\\cos$: cosine between the registered direction $v$ and "
           "the direction $v_g$ learned on generic text (99th percentile of the absolute cosine of 1000 random unit vectors: at most "
-          "\\RobCosNullMax); norm ratio before rescaling; proj.: the component of the mean base-minus-post difference on generic text along $v$, as a fraction of the norm of $v$. For each direction, the operating point (A8 rule), its gain in "
+          "\\RobCosNullMax); norm ratio before rescaling; proj.: the component of the mean base-minus-post difference on generic text along $v$, as a fraction of the norm of $v$. For each direction, the strength $\\alpha$ at the operating point (A8 rule), its gain in "
           "$\\log\\Neff$ (nats), change of valid mass (points), and recovery (\\% of the gap); rand.: recovery of five random "
           "directions at the strength of $v_g$. Tests: mean over tasks of the paired difference of $\\log\\Neff$ with the "
           "one-sided task-level $p$ (Holm over the three primary families; uncorrected below the rule).}",
@@ -293,10 +293,10 @@ def main():
     mac("ShotsMaxPosOther", f"{100 * max(p[0] for p in pos_all if p[3] != 'base'):.0f}\\%")
     vm0 = [sh(f, "base_k0", t)["vm"]["vm_bb"] for f in EIGHT for t in ("tier1", "tier2")]
     mac("ShotsZeroVMRange", f"{min(vm0):.2f} to {max(vm0):.2f}")
-    head = "$k{=}0$ & $k{=}1$ & $k{=}3$ (registered) & $k{=}5$ & other three"
+    head = "0 shots & 1 shot & 3 shots (registered) & 5 shots & other three"
     for kind, lab in (("share", "rob-shots"), ("gap", "rob-shots-gap")):
         L = ["% generated by scripts/make_robust_outputs.py; do not edit", "\\begin{table*}[t]", "\\centering\\small" + BLUE,
-             "\\setlength{\\tabcolsep}{4pt}", "\\begin{tabular}{@{}ll lllll@{}}", "\\toprule",
+             "\\setlength{\\tabcolsep}{2.8pt}", "\\begin{tabular}{@{}ll lllll@{}}", "\\toprule",
              f"Family & Tasks & {head} \\\\", "\\midrule"]
         for f in EIGHT:
             for t, tl in (("tier1", "sampling"), ("tier2", "knowledge")):
@@ -311,7 +311,7 @@ def main():
                         s = x["format_share"]
                         r.append(neg(f"{100 * s['est']:.0f} [{100 * s['lo']:.0f}, {100 * s['hi']:.0f}]"))
                 L.append(" & ".join(r) + " \\\\")
-        cap = ("A15: the format share (\\%, 95\\% interval) when the completion format has $k$ demonstrations or three "
+        cap = ("A15: the format share (\\%, 95\\% interval) when the completion format has zero, one, three, or five demonstrations (shots) or three "
                "other demonstrations, paired with the plain chat format; n.s.: the interval of the gap includes zero, so "
                "the share is undefined and not reported (amendment A5)." if kind == "share" else
                "A15: the gap $G$ (nats) for each completion variant, with the mean valid mass of the base and of the post-trained model in that "
