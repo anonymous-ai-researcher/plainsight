@@ -1,0 +1,123 @@
+{
+ "family": "olmo2_13b",
+ "base": "allenai/OLMo-2-1124-13B@3fefddc1bf18a30e1d9b91000271630718f2aa8b",
+ "base_commit": "unavailable: Cannot reach https://huggingface.co/api/models/allenai/OLMo-2-1124-13B/revision/3fefddc1bf18a30e1d9b91000271630718f2aa8b: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+ "n_layers": 40,
+ "posts": {
+  "sft": {
+   "name": "allenai/OLMo-2-1124-13B-SFT@b7ec47ed94f3f1d244d9d3cc53eb5d269f8eceec",
+   "commit": "unavailable: Cannot reach https://huggingface.co/api/models/allenai/OLMo-2-1124-13B-SFT/revision/b7ec47ed94f3f1d244d9d3cc53eb5d269f8eceec: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+   "tensors": {
+    "model.embed_tokens.weight": {
+     "rel": 0.0031163247767835855,
+     "cos_med": 0.9999958872795105
+    },
+    "lm_head.weight": {
+     "rel": 0.019482959061861038,
+     "cos_med": 0.9998322129249573
+    },
+    "model.norm.weight": {
+     "rel": 0.0017093339702114463,
+     "cos_med": 0.9999991655349731
+    },
+    "model.layers.0.self_attn.q_proj.weight": {
+     "rel": 0.0359049066901207,
+     "cos_med": 0.8605232834815979
+    },
+    "model.layers.0.mlp.down_proj.weight": {
+     "rel": 0.024472670629620552,
+     "cos_med": 0.9996947050094604
+    },
+    "model.layers.20.self_attn.o_proj.weight": {
+     "rel": 0.024727780371904373,
+     "cos_med": 0.9996901154518127
+    },
+    "model.layers.20.mlp.up_proj.weight": {
+     "rel": 0.02591584622859955,
+     "cos_med": 0.9996618628501892
+    },
+    "model.layers.39.mlp.down_proj.weight": {
+     "rel": 0.025431526824831963,
+     "cos_med": 0.9996747374534607
+    }
+   }
+  },
+  "dpo": {
+   "name": "allenai/OLMo-2-1124-13B-DPO@97a7f33fc8b419808db4ff92795244021e5cf5c2",
+   "commit": "unavailable: Cannot reach https://huggingface.co/api/models/allenai/OLMo-2-1124-13B-DPO/revision/97a7f33fc8b419808db4ff92795244021e5cf5c2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+   "tensors": {
+    "model.embed_tokens.weight": {
+     "rel": 0.0031165198888629675,
+     "cos_med": 0.9999958872795105
+    },
+    "lm_head.weight": {
+     "rel": 0.019488532096147537,
+     "cos_med": 0.9998319745063782
+    },
+    "model.norm.weight": {
+     "rel": 0.0017093339702114463,
+     "cos_med": 0.9999991655349731
+    },
+    "model.layers.0.self_attn.q_proj.weight": {
+     "rel": 0.03614422678947449,
+     "cos_med": 0.8563864231109619
+    },
+    "model.layers.0.mlp.down_proj.weight": {
+     "rel": 0.0244971364736557,
+     "cos_med": 0.9996941089630127
+    },
+    "model.layers.20.self_attn.o_proj.weight": {
+     "rel": 0.024763043969869614,
+     "cos_med": 0.9996892213821411
+    },
+    "model.layers.20.mlp.up_proj.weight": {
+     "rel": 0.025939621031284332,
+     "cos_med": 0.9996612071990967
+    },
+    "model.layers.39.mlp.down_proj.weight": {
+     "rel": 0.02547866851091385,
+     "cos_med": 0.99967360496521
+    }
+   }
+  },
+  "final": {
+   "name": "allenai/OLMo-2-1124-13B-Instruct@3a5c85baefbb1896a54d56fe2e76c0395627ddf4",
+   "commit": "unavailable: Cannot reach https://huggingface.co/api/models/allenai/OLMo-2-1124-13B-Instruct/revision/3a5c85baefbb1896a54d56fe2e76c0395627ddf4: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.",
+   "tensors": {
+    "model.embed_tokens.weight": {
+     "rel": 0.0031165573745965958,
+     "cos_med": 0.9999958872795105
+    },
+    "lm_head.weight": {
+     "rel": 0.01949022337794304,
+     "cos_med": 0.9998319149017334
+    },
+    "model.norm.weight": {
+     "rel": 0.0017093339702114463,
+     "cos_med": 0.9999991655349731
+    },
+    "model.layers.0.self_attn.q_proj.weight": {
+     "rel": 0.03619750589132309,
+     "cos_med": 0.8554989099502563
+    },
+    "model.layers.0.mlp.down_proj.weight": {
+     "rel": 0.024510255083441734,
+     "cos_med": 0.999693751335144
+    },
+    "model.layers.20.self_attn.o_proj.weight": {
+     "rel": 0.02477838657796383,
+     "cos_med": 0.9996888637542725
+    },
+    "model.layers.20.mlp.up_proj.weight": {
+     "rel": 0.025952676311135292,
+     "cos_med": 0.999660849571228
+    },
+    "model.layers.39.mlp.down_proj.weight": {
+     "rel": 0.025499658659100533,
+     "cos_med": 0.9996731281280518
+    }
+   }
+  }
+ },
+ "base_branches": "unavailable: Cannot reach https://huggingface.co/api/models/allenai/OLMo-2-1124-13B/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable."
+}

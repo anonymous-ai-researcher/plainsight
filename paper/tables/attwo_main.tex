@@ -1,0 +1,16 @@
+\begin{table}[t]
+  \centering\small
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Method & OLMo 2 7B & T\"ulu 3 8B & Qwen2.5 7B \\
+    \midrule
+    Steering & \textbf{\AEightSteerAtTwoOTwoSeven} & \AEightSteerAtTwoTulu & \AEightSteerAtTwoQwen \\
+    Temperature & \AEightTempAtTwoOTwoSeven & \AEightTempAtTwoTulu & \AEightTempAtTwoQwen \\
+    \rowcolor{minpshade} Min-p & \AEightMinpAtTwoOTwoSeven & \textbf{\AEightMinpAtTwoTulu} & \textbf{\AEightMinpAtTwoQwen} \\
+    Top-p & \RobTopPAtTwoOTwoSeven & \RobTopPAtTwoTulu & \RobTopPAtTwoQwen \\
+    Top-k & \RobTopKAtTwoOTwoSeven & \RobTopKAtTwoTulu & \RobTopKAtTwoQwen \\
+    \bottomrule
+  \end{tabular}
+  \caption{Gain in $\log\Neff$ (nats) at a common loss of two points of valid mass, on the 28 confirmation tasks in the completion format. The min-p row is shaded, and bold marks the largest gain in each family. Each value is interpolated along the method's path in Figures~\ref{fig:pareto} and~\ref{fig:trunc}; these readings are descriptive and carry no test.}
+  \label{tab:attwo}
+\end{table}

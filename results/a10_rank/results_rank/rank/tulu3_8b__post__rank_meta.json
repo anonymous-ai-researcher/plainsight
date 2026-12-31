@@ -1,0 +1,7 @@
+{
+ "family": "tulu3_8b",
+ "checkpoint": "final",
+ "devices": "cuda:0",
+ "n_rows": 1862,
+ "seconds": 35.13484978675842
+}

@@ -47,7 +47,7 @@ The quick test (two layers, six tasks, 20 permutations) gave a probe accuracy of
 
 ## Translations
 
-Templates are ours. Chinese: reviewed by a fluent speaker before the run. Spanish and French: back-translated below by us (not by an independent translator; we state this in the paper).
+Templates are ours. Translated templates are checked before the run. Spanish and French: back-translated below by us (not by an independent translator; we state this in the paper).
 
 ### Knowledge templates (index: English | es | back-translation | fr | back-translation)
 

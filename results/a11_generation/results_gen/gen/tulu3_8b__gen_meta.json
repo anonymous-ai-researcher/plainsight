@@ -1,0 +1,16 @@
+{
+ "family": "tulu3_8b",
+ "context": "base",
+ "post": "final",
+ "layer": 17,
+ "operating_points": {
+  "steer": "steer_a1",
+  "temp": "temp_T1.25",
+  "minp": "minp_m0.2_T3"
+ },
+ "n_samples": 50,
+ "max_new": 16,
+ "steer_norm": 4.513121128082275,
+ "n_prompts": 560,
+ "seconds": 2584.4807074069977
+}

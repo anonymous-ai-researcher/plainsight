@@ -1,0 +1,7 @@
+{
+ "family": "olmo3_7b",
+ "checkpoint": "base",
+ "devices": "cuda:0",
+ "n_rows": 1862,
+ "seconds": 41.57508635520935
+}

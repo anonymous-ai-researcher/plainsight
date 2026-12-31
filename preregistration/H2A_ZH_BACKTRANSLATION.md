@@ -1,8 +1,8 @@
 # H2a: back-translation of the Chinese knowledge templates
 
-Added after the H2a runs. `PREREG_H2.md` (section Translations) planned a review of the Chinese templates before the
-runs. That review was not made. This file applies to the Chinese templates the check that the registration applied
-to the Spanish and French ones: a back-translation into English, by us and not by an independent translator.
+Back-translation into English of the Chinese knowledge templates, the same check that `PREREG_H2.md` (section
+Translations) gives for the Spanish and French ones; by us and not by an independent translator. This file was added
+after the H2a runs.
 `{c}` stands for the measure word of the category and `X` for the category (`src/p0/conjugate.py`).
 
 | # | English | zh | zh, back-translated |

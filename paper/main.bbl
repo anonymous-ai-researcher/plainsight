@@ -1,0 +1,537 @@
+\begin{thebibliography}{66}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Anand et~al.(2026)Anand, Singh, Sun, Hakkani{-}T{\"{u}}r, and
+  Feamster}]{anand2026pasta}
+Aniket Anand, Janvijay Singh, Zhewei Sun, Dilek Hakkani{-}T{\"{u}}r, and Nick
+  Feamster. 2026.
+\newblock \href {https://aclanthology.org/2026.emnlp-main.708/} {{Measuring,
+  Localizing, and Reducing the AI-Like Writing Style of Post-Trained LLMs}}.
+\newblock In \emph{Proc. {EMNLP}'26}, pages 16400--16436. Association for
+  Computational Linguistics.
+
+\bibitem[{Arabi et~al.(2026)Arabi, Smith, and Yadav}]{arabi2026sample}
+Kasra Arabi, Virginia Smith, and Chhavi Yadav. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2609.34929} {{Sample What You
+  Say: Aligning Language Models to Sample the Distributions They State}}.
+\newblock \emph{CoRR}, abs/2609.34929.
+
+\bibitem[{Banayeeanzade et~al.(2026)Banayeeanzade, Yang, Tarsadiya, Bahrani,
+  Blas, Samuel, Jia, Razaviyayn, and Karimireddy}]{banayeeanzade2026sampling}
+Amin Banayeeanzade, Qingchuan Yang, Dhruv Tarsadiya, Fatemeh Bahrani, Leonardo
+  Blas, Alfy Samuel, Robin Jia, Meisam Razaviyayn, and Sai~Praneeth
+  Karimireddy. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2605.11128} {{Sampling More,
+  Getting Less: Calibration is the Diversity Bottleneck in LLMs}}.
+\newblock \emph{CoRR}, abs/2605.11128.
+
+\bibitem[{Belinkov(2022)}]{belinkov2022probing}
+Yonatan Belinkov. 2022.
+\newblock \href {https://doi.org/10.1162/coli\_a\_00422} {{Probing Classifiers:
+  Promises, Shortcomings, and Advances}}.
+\newblock \emph{Comput. Linguistics}, 48(1):207--219.
+
+\bibitem[{Belrose et~al.(2023)Belrose, Ostrovsky, McKinney, Furman, Smith,
+  Halawi, Biderman, and Steinhardt}]{belrose2023tuned}
+Nora Belrose, Igor Ostrovsky, Lev McKinney, Zach Furman, Logan Smith, Danny
+  Halawi, Stella Biderman, and Jacob Steinhardt. 2023.
+\newblock \href {https://doi.org/10.48550/arXiv.2303.08112} {{Eliciting Latent
+  Predictions from Transformers with the Tuned Lens}}.
+\newblock \emph{CoRR}, abs/2303.08112.
+
+\bibitem[{Chaudhury(2025)}]{chaudhury2025localized}
+Archie Chaudhury. 2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2510.16167} {{Alignment is
+  Localized: {A} Causal Probe into Preference Layers}}.
+\newblock \emph{CoRR}, abs/2510.16167.
+
+\bibitem[{Dang et~al.(2025)Dang, Baek, Wen, Kolter, and
+  Raghunathan}]{dang2025assessing}
+Xingyu Dang, Christina Baek, Kaiyue Wen, Zico Kolter, and Aditi Raghunathan.
+  2025.
+\newblock \href {https://openreview.net/forum?id=S2IKxulLT1} {{Weight
+  Ensembling Improves Reasoning in Language Models}}.
+\newblock In \emph{Proc. {COLM}'25}. OpenReview.net.
+
+\bibitem[{Dierking et~al.(2026)Dierking, Shapira, and
+  Boehmer}]{dierking2026lost}
+Jessica Dierking, Itai Shapira, and Niclas Boehmer. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2610.02614} {{What Is Lost in
+  Post-Training? Default Collapse and the Loss of In-Context Steerability
+  Across Diverse Perspectives}}.
+\newblock \emph{CoRR}, abs/2610.02614.
+
+\bibitem[{Du et~al.(2025)Du, Li, Cai, Saraipour, Zhang, Lakkaraju, Sun, and
+  Zhang}]{du2025posttraining}
+Hongzhe Du, Weikai Li, Min Cai, Karim Saraipour, Zimin Zhang, Himabindu
+  Lakkaraju, Yizhou Sun, and Shichang Zhang. 2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2504.02904} {{How Post-Training
+  Reshapes LLMs: {A} Mechanistic View on Knowledge, Truthfulness, Refusal, and
+  Confidence}}.
+\newblock In \emph{Proc. {COLM}'25}. OpenReview.net.
+
+\bibitem[{Du and Tanaka{-}Ishii(2026)}]{du2026escaping}
+Xin Du and Kumiko Tanaka{-}Ishii. 2026.
+\newblock \href {https://proceedings.mlr.press/v306/du26m.html} {{Escaping Mode
+  Collapse in {LLM} Generation via Geometric Regulation}}.
+\newblock In \emph{Proc. {ICML}'26}, volume 306 of \emph{Proceedings of Machine
+  Learning Research}, pages 26696--26714. {PMLR}.
+
+\bibitem[{Dubey(1975)}]{dubey1975uniqueness}
+Pradeep Dubey. 1975.
+\newblock \href {https://doi.org/10.1007/BF01780630} {{On the Uniqueness of the
+  Shapley Value}}.
+\newblock \emph{International Journal of Game Theory}, 4(3):131--139.
+
+\bibitem[{Fan et~al.(2018)Fan, Lewis, and Dauphin}]{fan2018hierarchical}
+Angela Fan, Mike Lewis, and Yann~N. Dauphin. 2018.
+\newblock \href {https://aclanthology.org/P18-1082/} {{Hierarchical Neural
+  Story Generation}}.
+\newblock In \emph{Proc. {ACL}'18}, pages 889--898. Association for
+  Computational Linguistics.
+
+\bibitem[{Fei et~al.(2024)Fei, Razeghi, and Singh}]{fei2024nudging}
+Yu~Fei, Yasaman Razeghi, and Sameer Singh. 2024.
+\newblock \href {https://doi.org/10.48550/arXiv.2410.09300} {{Nudging:
+  Inference-time Alignment via Model Collaboration}}.
+\newblock \emph{CoRR}, abs/2410.09300.
+
+\bibitem[{{Gemma Team}(2024)}]{gemmateam2024gemma2}
+{Gemma Team}. 2024.
+\newblock \href {https://doi.org/10.48550/arXiv.2408.00118} {{Gemma 2:
+  Improving Open Language Models at a Practical Size}}.
+\newblock \emph{CoRR}, abs/2408.00118.
+
+\bibitem[{GX{-}Chen et~al.(2026)GX{-}Chen, Prakash, Guo, Fergus, and
+  Ranganath}]{gxchen2026kl}
+Anthony GX{-}Chen, Jatin Prakash, Jeff Guo, Rob Fergus, and Rajesh Ranganath.
+  2026.
+\newblock \href
+  {https://proceedings.iclr.cc/paper\_files/paper/2026/hash/5306f6ce1082d29e4968acdacab84fd7-Abstract-Conference.html}
+  {{KL-Regularized Reinforcement Learning for Generative Modelling is Designed
+  to Mode Collapse}}.
+\newblock In \emph{Proc. {ICLR}'26}. OpenReview.net.
+
+\bibitem[{Hewitt and Liang(2019)}]{hewitt2019designing}
+John Hewitt and Percy Liang. 2019.
+\newblock \href {https://doi.org/10.18653/v1/D19-1275} {{Designing and
+  Interpreting Probes with Control Tasks}}.
+\newblock In \emph{Proc. {EMNLP-IJCNLP}'19}, pages 2733--2743. Association for
+  Computational Linguistics.
+
+\bibitem[{Hewitt et~al.(2022)Hewitt, Manning, and Liang}]{hewitt2022truncation}
+John Hewitt, Christopher~D. Manning, and Percy Liang. 2022.
+\newblock \href {https://doi.org/10.18653/v1/2022.findings-emnlp.249}
+  {{Truncation Sampling as Language Model Desmoothing}}.
+\newblock In \emph{Findings of {EMNLP}'22}, pages 3414--3427. Association for
+  Computational Linguistics.
+
+\bibitem[{Hill(1973)}]{hill1973diversity}
+M.~O. Hill. 1973.
+\newblock \href {https://doi.org/10.2307/1934352} {{Diversity and Evenness: A
+  Unifying Notation and Its Consequences}}.
+\newblock \emph{Ecology}, 54(2):427--432.
+
+\bibitem[{Holtzman et~al.(2020)Holtzman, Buys, Du, Forbes, and
+  Choi}]{holtzman2020curious}
+Ari Holtzman, Jan Buys, Li~Du, Maxwell Forbes, and Yejin Choi. 2020.
+\newblock \href {https://openreview.net/forum?id=rygGQyrFvH} {{The Curious Case
+  of Neural Text Degeneration}}.
+\newblock In \emph{Proc. {ICLR}'20}. OpenReview.net.
+
+\bibitem[{Horoz et~al.(2026)Horoz, Kara, Oktay, Akan, Kara, Bhattad, and
+  Rehg}]{horoz2026rediverse}
+Furkan Horoz, Ozgur Kara, Kaan Oktay, Adil~Kaan Akan, Atakan Kara, Anand
+  Bhattad, and James~Matthew Rehg. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2611.18550} {{Restoring
+  Diversity in Distilled Image and Video Generators by Probing Activations}}.
+\newblock \emph{CoRR}, abs/2611.18550.
+
+\bibitem[{Hu et~al.(2026)Hu, Minixhofer, and Collier}]{hu2026navigating}
+Tiancheng Hu, Benjamin Minixhofer, and Nigel Collier. 2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.findings-acl.2104}
+  {{Navigating the Alignment-Calibration Trade-off: {A} Pareto-Superior
+  Frontier via Model Merging}}.
+\newblock In \emph{Findings of {ACL}'26}, pages 42405--42422. Association for
+  Computational Linguistics.
+
+\bibitem[{Jain et~al.(2024)Jain, Kirk, Lubana, Dick, Tanaka, Grefenstette,
+  Rockt{\"{a}}schel, and Krueger}]{jain2024mechanistically}
+Samyak Jain, Robert Kirk, Ekdeep~Singh Lubana, Robert~P. Dick, Hidenori Tanaka,
+  Edward Grefenstette, Tim Rockt{\"{a}}schel, and David Krueger. 2024.
+\newblock \href {https://openreview.net/forum?id=A0HKeKl4Nl} {{Mechanistically
+  Analyzing the Effects of Fine-Tuning on Procedurally Defined Tasks}}.
+\newblock In \emph{Proc. {ICLR}'24}. OpenReview.net.
+
+\bibitem[{Jain et~al.(2025)Jain, Lanchantin, Nickel, Ross, Ullrich, Wilson, and
+  Watson-Daniels}]{jain2025taskdependent}
+Shomik Jain, Jack Lanchantin, Maximilian Nickel, Candace Ross, Karen Ullrich,
+  Ashia Wilson, and Jamelle Watson-Daniels. 2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2509.21267} {{Task-Dependent
+  Evaluation of {LLM} Output Homogenization: A Taxonomy-Guided Framework}}.
+\newblock \emph{CoRR}, abs/2509.21267.
+
+\bibitem[{Jang et~al.(2026)Jang, Kim, and Lee}]{jang2026cannot}
+Chaemin Jang, Jihee Kim, and Dongman Lee. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2607.25292} {{Instruction-Tuned
+  Language Models Cannot Sample from Distributions They Can Describe}}.
+\newblock \emph{CoRR}, abs/2607.25292.
+
+\bibitem[{Jiang et~al.(2025)Jiang, Chai, Li, Liu, Fok, Dziri, Tsvetkov, Sap,
+  and Choi}]{jiang2025hivemind}
+Liwei Jiang, Yuanjun Chai, Margaret Li, Mickel Liu, Raymond Fok, Nouha Dziri,
+  Yulia Tsvetkov, Maarten Sap, and Yejin Choi. 2025.
+\newblock \href
+  {http://papers.nips.cc/paper\_files/paper/2025/hash/754d5a526a5ee5a47220664a0eb92751-Abstract-Datasets\_and\_Benchmarks\_Track.html}
+  {{Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and
+  Beyond)}}.
+\newblock In \emph{Advances in Neural Information Processing Systems 38
+  (NeurIPS'25)}.
+
+\bibitem[{Karan and Du(2026)}]{karan2025reasoning}
+Aayush Karan and Yilun Du. 2026.
+\newblock \href
+  {https://proceedings.iclr.cc/paper\_files/paper/2026/hash/01498f17142547dadb60999c39bd0a09-Abstract-Conference.html}
+  {{Reasoning with Sampling: Your Base Model is Smarter Than You Think}}.
+\newblock In \emph{Proc. {ICLR}'26}. OpenReview.net.
+
+\bibitem[{Karouzos et~al.(2026)Karouzos, Tan, and Aletras}]{karouzos2026where}
+Constantinos Karouzos, Xingwei Tan, and Nikolaos Aletras. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2604.16027} {{Where does output
+  diversity collapse in post-training?}}
+\newblock \emph{CoRR}, abs/2604.16027.
+
+\bibitem[{Kirk et~al.(2024)Kirk, Mediratta, Nalmpantis, Luketina, Hambro,
+  Grefenstette, and Raileanu}]{kirk2024understanding}
+Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, Jelena Luketina, Eric
+  Hambro, Edward Grefenstette, and Roberta Raileanu. 2024.
+\newblock \href {https://openreview.net/forum?id=PXD3FAVHJT} {{Understanding
+  the Effects of {RLHF} on {LLM} Generalisation and Diversity}}.
+\newblock In \emph{Proc. {ICLR}'24}. OpenReview.net.
+
+\bibitem[{Kirsten et~al.(2026)Kirsten, Kr{\"{a}}mer, and
+  Zafar}]{kirsten2026epistemic}
+Elisabeth Kirsten, Nicole Kr{\"{a}}mer, and Muhammad~Bilal Zafar. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2609.04835} {{On Epistemic
+  Diversity in Large Language Models}}.
+\newblock \emph{CoRR}, abs/2609.04835.
+
+\bibitem[{Kotha et~al.(2024)Kotha, Springer, and
+  Raghunathan}]{kotha2024understanding}
+Suhas Kotha, Jacob~Mitchell Springer, and Aditi Raghunathan. 2024.
+\newblock \href {https://openreview.net/forum?id=VrHiF2hsrm} {{Understanding
+  Catastrophic Forgetting in Language Models via Implicit Inference}}.
+\newblock In \emph{Proc. {ICLR}'24}. OpenReview.net.
+
+\bibitem[{Lambert et~al.(2024)Lambert, Morrison, Pyatkin, Huang, Ivison,
+  Brahman, Miranda, Liu, Dziri, Lyu, Gu, Malik, Graf, Hwang, Yang, Bras,
+  Tafjord, Wilhelm, Soldaini, Smith, Wang, Dasigi, and
+  Hajishirzi}]{lambert2024tulu3}
+Nathan Lambert, Jacob Morrison, Valentina Pyatkin, Shengyi Huang, Hamish
+  Ivison, Faeze Brahman, Lester James~V. Miranda, Alisa Liu, Nouha Dziri, Shane
+  Lyu, Yuling Gu, Saumya Malik, Victoria Graf, Jena~D. Hwang, Jiangjiang Yang,
+  Ronan~Le Bras, Oyvind Tafjord, Chris Wilhelm, Luca Soldaini, and 4 others.
+  2024.
+\newblock \href {https://doi.org/10.48550/arXiv.2411.15124} {{T{\"{U}}LU 3:
+  Pushing Frontiers in Open Language Model Post-Training}}.
+\newblock \emph{CoRR}, abs/2411.15124.
+
+\bibitem[{Lee et~al.(2024)Lee, Bai, Pres, Wattenberg, Kummerfeld, and
+  Mihalcea}]{lee2024mechanistic}
+Andrew Lee, Xiaoyan Bai, Itamar Pres, Martin Wattenberg, Jonathan~K.
+  Kummerfeld, and Rada Mihalcea. 2024.
+\newblock \href {https://proceedings.mlr.press/v235/lee24a.html} {{A
+  Mechanistic Understanding of Alignment Algorithms: {A} Case Study on {DPO}
+  and Toxicity}}.
+\newblock In \emph{Proc. {ICML}'24}, volume 235 of \emph{Proceedings of Machine
+  Learning Research}, pages 26361--26378. {PMLR}.
+
+\bibitem[{Li et~al.(2025)Li, Agrawal, Ghosh, Teru, Santoro, Lajoie, and
+  Richards}]{li2025tracing}
+Melody~Zixuan Li, Kumar~Krishna Agrawal, Arna Ghosh, Komal~Kumar Teru, Adam
+  Santoro, Guillaume Lajoie, and Blake~A. Richards. 2025.
+\newblock \href
+  {http://papers.nips.cc/paper\_files/paper/2025/hash/4eac651e6c06d6b374332cd14ab50f55-Abstract-Conference.html}
+  {{Tracing the Representation Geometry of Language Models from Pretraining to
+  Post-training}}.
+\newblock In \emph{Advances in Neural Information Processing Systems 38
+  (NeurIPS'25)}.
+
+\bibitem[{Liu(2026)}]{liu2026alignmenttax}
+Mingyi Liu. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2603.24124} {{The Alignment
+  Tax: Response Homogenization in Aligned LLMs and Its Implications for
+  Uncertainty Estimation}}.
+\newblock \emph{CoRR}, abs/2603.24124.
+
+\bibitem[{{Llama Team}(2024)}]{dubey2024llama3}
+{Llama Team}. 2024.
+\newblock \href {https://doi.org/10.48550/arXiv.2407.21783} {{The Llama 3 Herd
+  of Models}}.
+\newblock \emph{CoRR}, abs/2407.21783.
+
+\bibitem[{Murthy et~al.(2025)Murthy, Ullman, and Hu}]{murthy2025one}
+Sonia~K. Murthy, Tomer~D. Ullman, and Jennifer Hu. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.naacl-long.561} {{One Fish,
+  Two Fish, but Not the Whole Sea: Alignment Reduces Language Models'
+  Conceptual Diversity}}.
+\newblock In \emph{Proc. {NAACL}'25}, pages 11241--11258. Association for
+  Computational Linguistics.
+
+\bibitem[{Nguyen et~al.(2025)Nguyen, Baker, Neo, Roush, Kirsch, and
+  Shwartz-Ziv}]{nguyen2025minp}
+Minh~Nhat Nguyen, Andrew Baker, Clement Neo, Allen~G. Roush, Andreas Kirsch,
+  and Ravid Shwartz-Ziv. 2025.
+\newblock \href {https://openreview.net/forum?id=FBkpCyujtS} {{Turning Up the
+  Heat: Min-p Sampling for Creative and Coherent {LLM} Outputs}}.
+\newblock In \emph{Proc. {ICLR}'25}. OpenReview.net.
+
+\bibitem[{{nostalgebraist}(2020)}]{nostalgebraist2020logitlens}
+{nostalgebraist}. 2020.
+\newblock \href
+  {https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens}
+  {{interpreting {GPT}: the logit lens}}.
+\newblock \emph{LessWrong}.
+
+\bibitem[{O'Mahony et~al.(2024)O'Mahony, Grinsztajn, Schoelkopf, and
+  Biderman}]{omahony2024attributing}
+Laura O'Mahony, Leo Grinsztajn, Hailey Schoelkopf, and Stella Biderman. 2024.
+\newblock \href {https://openreview.net/forum?id=3pDMYjpOxk} {{Attributing Mode
+  Collapse in the Fine-Tuning of Large Language Models}}.
+\newblock In \emph{Proc. {ICLR}'24 Workshop on Mathematical and Empirical
+  Understanding of Foundation Models (ME-FoMo)}.
+
+\bibitem[{Peeperkorn et~al.(2025)Peeperkorn, Kouwenhoven, Brown, and
+  Jordanous}]{peeperkorn2025mind}
+Max Peeperkorn, Tom Kouwenhoven, Dan Brown, and Anna Jordanous. 2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2507.20956} {{Mind the Gap:
+  Conformative Decoding to Improve Output Diversity of Instruction-Tuned Large
+  Language Models}}.
+\newblock \emph{CoRR}, abs/2507.20956.
+
+\bibitem[{R{\'{e}}nyi(1961)}]{renyi1961measures}
+Alfr{\'{e}}d R{\'{e}}nyi. 1961.
+\newblock \href {https://projecteuclid.org/euclid.bsmsp/1200512181} {{On
+  Measures of Entropy and Information}}.
+\newblock In \emph{Proc. Fourth Berkeley Symposium on Mathematical Statistics
+  and Probability, Volume 1: Contributions to the Theory of Statistics}, pages
+  547--561. University of California Press.
+
+\bibitem[{Samanta et~al.(2026)Samanta, Holtzman, and
+  West}]{samanta2026physical}
+Kunal Samanta, Ari Holtzman, and Peter West. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2606.29933} {{Towards Physical
+  Intuitions for Alignment Dynamics: {A} Case Study With Randomness
+  Crystallization}}.
+\newblock \emph{CoRR}, abs/2606.29933.
+
+\bibitem[{Schaeffer et~al.(2026)Schaeffer, Miranda, Kazdan, Chudnovsky, and
+  Koyejo}]{schaeffer2026hivemind}
+Rylan Schaeffer, Brando Miranda, Joshua Kazdan, Jessica Chudnovsky, and Sanmi
+  Koyejo. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2609.33936} {{How Strong Is the
+  Evidence for the Artificial Hivemind? Reevaluating Evidence for the
+  Open-Ended Homogeneity of Language Models}}.
+\newblock \emph{CoRR}, abs/2609.33936.
+
+\bibitem[{Shapley(1953)}]{shapley1953value}
+Lloyd~S. Shapley. 1953.
+\newblock \href {https://doi.org/10.1515/9781400881970-018} {{A Value for
+  $n$-Person Games}}.
+\newblock In \emph{Contributions to the Theory of Games, Volume {II}},
+  number~28 in Annals of Mathematics Studies, pages 307--317. Princeton
+  University Press.
+
+\bibitem[{Shrivastava and Holtzman(2025)}]{shrivastava2025linearly}
+Aryan Shrivastava and Ari Holtzman. 2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2507.00239} {{Linearly Decoding
+  Refused Knowledge in Aligned Language Models}}.
+\newblock \emph{CoRR}, abs/2507.00239.
+
+\bibitem[{Sinha et~al.(2026)Sinha, Garg, Elluru, Singh, and
+  Garg}]{sinha2026mechanistic}
+Aarush Sinha, Ishan Garg, Veeraraju Elluru, Arth Singh, and Kushal Garg. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2606.09850} {{Mechanistic
+  Analysis of Alignment Algorithms in Language Models}}.
+\newblock \emph{CoRR}, abs/2606.09850.
+
+\bibitem[{Skobelev et~al.(2026)Skobelev, Fithian, and
+  Han}]{skobelev2026finetuning}
+Kirill Skobelev, Eric Fithian, and X.~Y. Han. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2609.16454} {{Fine-Tuning Fixes
+  Mode Collapse and Over-Dispersion in LLMs}}.
+\newblock \emph{CoRR}, abs/2609.16454.
+
+\bibitem[{Sorensen et~al.(2026)Sorensen, Newman, Moore, Park, Fisher,
+  Mireshghallah, Jiang, and Choi}]{sorensen2026spectrum}
+Taylor Sorensen, Benjamin Newman, Jared Moore, Chan~Young Park, Jillian Fisher,
+  Niloofar Mireshghallah, Liwei Jiang, and Yejin Choi. 2026.
+\newblock \href
+  {https://proceedings.iclr.cc/paper\_files/paper/2026/hash/7b6d77bf723ab4fed4f88baf544683fb-Abstract-Conference.html}
+  {{Spectrum Tuning: Post-Training for Distributional Coverage and In-Context
+  Steerability}}.
+\newblock In \emph{Proc. {ICLR}'26}. OpenReview.net.
+
+\bibitem[{Springer et~al.(2026)Springer, Advani, Aichberger, Bradley, Malach,
+  Saremi, Williamson, Nakkiran, Littwin, and
+  Raghunathan}]{springer2026annotations}
+Jacob~Mitchell Springer, Madhu Advani, Lukas Aichberger, Arwen Bradley, Eran
+  Malach, Omid Saremi, Sinead Williamson, Preetum Nakkiran, Etai Littwin, and
+  Aditi Raghunathan. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2605.09995} {{Annotations
+  Mitigate Post-Training Mode Collapse}}.
+\newblock \emph{CoRR}, abs/2605.09995.
+
+\bibitem[{Stolfo et~al.(2024)Stolfo, Wu, Gurnee, Belinkov, Song, Sachan, and
+  Nanda}]{stolfo2024confidence}
+Alessandro Stolfo, Ben Wu, Wes Gurnee, Yonatan Belinkov, Xingyi Song, Mrinmaya
+  Sachan, and Neel Nanda. 2024.
+\newblock \href
+  {http://papers.nips.cc/paper\_files/paper/2024/hash/e21955c93dede886af1d0d362c756757-Abstract-Conference.html}
+  {{Confidence Regulation Neurons in Language Models}}.
+\newblock In \emph{Advances in Neural Information Processing Systems 37
+  (NeurIPS'24)}.
+
+\bibitem[{{Team Olmo} et~al.(2025){Team Olmo}, Ettinger, Bertsch, Kuehl,
+  Graham, Heineman, Groeneveld, Brahman, Timbers, Ivison, Morrison, Poznanski,
+  Lo, Soldaini, Jordan, Chen, Noukhovitch, Lambert, Walsh, Dasigi, Berry,
+  Malik, Shah, Geng, Arora, Gupta, Anderson, Xiao, Murray, Romero, Graf, Asai,
+  Bhagia, Wettig, Liu, Rangapur, Anastasiades, Huang, Schwenk, Trivedi,
+  Magnusson, Lochner, Liu, Miranda, Sap, Morgan, Schmitz, Guerquin, Wilson,
+  Huff, {Le Bras}, Xin, Shao, Skjonsberg, Shen, Li, Wilde, Pyatkin, Merrill,
+  Chang, Gu, Zeng, Sabharwal, Zettlemoyer, Koh, Farhadi, Smith, and
+  Hajishirzi}]{teamolmo2025olmo3}
+{Team Olmo}, Allyson Ettinger, Amanda Bertsch, Bailey Kuehl, David Graham,
+  David Heineman, Dirk Groeneveld, Faeze Brahman, Finbarr Timbers, Hamish
+  Ivison, Jacob Morrison, Jake Poznanski, Kyle Lo, Luca Soldaini, Matt Jordan,
+  Mayee Chen, Michael Noukhovitch, Nathan Lambert, Pete Walsh, and 49 others.
+  2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2512.13961} {{Olmo 3}}.
+\newblock \emph{CoRR}, abs/2512.13961.
+
+\bibitem[{{Team OLMo} et~al.(2025){Team OLMo}, Walsh, Soldaini, Groeneveld, Lo,
+  Arora, Bhagia, Gu, Huang, Jordan, Lambert, Schwenk, Tafjord, Anderson,
+  Atkinson, Brahman, Clark, Dasigi, Dziri, Ettinger, Guerquin, Heineman,
+  Ivison, Koh, Liu, Malik, Merrill, Miranda, Morrison, Murray, Nam, Poznanski,
+  Pyatkin, Rangapur, Schmitz, Skjonsberg, Wadden, Wilhelm, Wilson, Zettlemoyer,
+  Farhadi, Smith, and Hajishirzi}]{teamolmo2025olmo2}
+{Team OLMo}, Pete Walsh, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Shane Arora,
+  Akshita Bhagia, Yuling Gu, Shengyi Huang, Matt Jordan, Nathan Lambert, Dustin
+  Schwenk, Oyvind Tafjord, Taira Anderson, David Atkinson, Faeze Brahman,
+  Christopher Clark, Pradeep Dasigi, Nouha Dziri, and 24 others. 2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2501.00656} {{2 OLMo 2
+  Furious}}.
+\newblock \emph{CoRR}, abs/2501.00656.
+
+\bibitem[{Verine et~al.(2025)Verine, Bronnec, Zheng, Allauzen, Chevaleyre, and
+  N{\'{e}}grevergne}]{verine2025improving}
+Alexandre Verine, Florian~Le Bronnec, Kunhao Zheng, Alexandre Allauzen, Yann
+  Chevaleyre, and Benjamin N{\'{e}}grevergne. 2025.
+\newblock \href {https://proceedings.mlr.press/v267/verine25a.html} {{Improving
+  Diversity in Language Models: When Temperature Fails, Change the Loss}}.
+\newblock In \emph{Proc. {ICML}'25}, volume 267 of \emph{Proceedings of Machine
+  Learning Research}. {PMLR}.
+
+\bibitem[{Wang et~al.(2026)Wang, Yang, Huang, Chen, May, and
+  Lee}]{wang2026baco}
+Yichen Wang, Chenghao Yang, Tenghao Huang, Muhao Chen, Jonathan May, and Mina
+  Lee. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2511.05650} {{Optimizing
+  Diversity and Quality through Base-Aligned Model Collaboration}}.
+\newblock In \emph{Proc. {ICML}'26}, volume 306 of \emph{Proceedings of Machine
+  Learning Research}. {PMLR}.
+
+\bibitem[{Wang(2026)}]{wang2026rank}
+Zhaohui~Geoffrey Wang. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2610.09647} {{When Rank Rises
+  as LLMs Degrade}}.
+\newblock \emph{CoRR}, abs/2610.09647.
+
+\bibitem[{West and Potts(2025)}]{west2025base}
+Peter West and Christopher Potts. 2025.
+\newblock \href {https://openreview.net/forum?id=vqN8uom4A1} {{Base Models Beat
+  Aligned Models at Randomness and Creativity}}.
+\newblock In \emph{Proc. {COLM}'25}. OpenReview.net.
+
+\bibitem[{Wright et~al.(2026)Wright, Masud, Moore, Yadav, Antoniak,
+  Christensen, Park, and Augenstein}]{wright2026epistemic}
+Dustin Wright, Sarah Masud, Jared Moore, Srishti Yadav, Maria Antoniak,
+  Peter~Ebert Christensen, Chan~Young Park, and Isabelle Augenstein. 2026.
+\newblock \href {https://aclanthology.org/2026.emnlp-main.1542/} {{What and
+  Whose Knowledge? Measuring Epistemic Diversity in Large Language Models}}.
+\newblock In \emph{Proc. {EMNLP}'26}, pages 35186--35203. Association for
+  Computational Linguistics.
+
+\bibitem[{Wu et~al.(2025)Wu, Yang, Liu, Wang, Xu, and Wong}]{wu2025timber}
+Taiqiang Wu, Runming Yang, Tao Liu, Jiahao Wang, Zenan Xu, and Ngai Wong. 2025.
+\newblock \href {https://doi.org/10.48550/arXiv.2509.23595} {{Timber:
+  Training-free Instruct Model Refining with Base via Effective Rank}}.
+\newblock \emph{CoRR}, abs/2509.23595.
+
+\bibitem[{Xenos et~al.(2026)Xenos, Plitsis, Foteinopoulou, Panagakis, and
+  Patras}]{xenos2026contrastive}
+Alexandros Xenos, Manos Plitsis, Niki Foteinopoulou, Yannis Panagakis, and
+  Ioannis Patras. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2610.14025} {{Contrastive
+  Covariance Subspaces for Activation Steering}}.
+\newblock \emph{CoRR}, abs/2610.14025.
+
+\bibitem[{Yang et~al.(2024)Yang, Yang, Zhang, Hui, Zheng, Yu, Li, Liu, Huang,
+  Wei, Lin, Yang, Tu, Zhang, Yang, Yang, Zhou, Lin, Dang, Lu, Bao, Yang, Yu,
+  Li, Xue, Zhang, Zhu, Men, Lin, Li, Xia, Ren, Ren, Fan, Su, Zhang, Wan, Liu,
+  Cui, Zhang, and Qiu}]{qwen2024qwen25}
+An~Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen Yu,
+  Chengyuan Li, Dayiheng Liu, Fei Huang, Haoran Wei, Huan Lin, Jian Yang,
+  Jianhong Tu, Jianwei Zhang, Jianxin Yang, Jiaxi Yang, Jingren Zhou, Junyang
+  Lin, Kai Dang, and 22 others. 2024.
+\newblock \href {https://doi.org/10.48550/arXiv.2412.15115} {{Qwen2.5 Technical
+  Report}}.
+\newblock \emph{CoRR}, abs/2412.15115.
+
+\bibitem[{Yang et~al.(2026)Yang, Li, and Holtzman}]{yang2026probability}
+Chenghao Yang, Sida Li, and Ari Holtzman. 2026.
+\newblock \href {https://openreview.net/forum?id=KotVuXj6CL} {{{LLM}
+  Probability Concentration: How Alignment Shrinks the Generative Horizon}}.
+\newblock \emph{Trans. Mach. Learn. Res.}, 2026.
+
+\bibitem[{Yun et~al.(2025)Yun, An, Wang, Peng, and Shang}]{yun2025price}
+Longfei Yun, Chenyang An, Zilong Wang, Letian Peng, and Jingbo Shang. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.findings-emnlp.836} {{The
+  Price of Format: Diversity Collapse in LLMs}}.
+\newblock In \emph{Findings of {EMNLP}'25}, pages 15454--15468. Association for
+  Computational Linguistics.
+
+\bibitem[{Zhang et~al.(2026{\natexlab{a}})Zhang, Wang, and Soh}]{zhang2026slr}
+Bowen Zhang, Meiyi Wang, and Harold Soh. 2026{\natexlab{a}}.
+\newblock \href {https://doi.org/10.48550/arXiv.2602.06665} {{Not All Layers
+  Need Tuning: Selective Layer Restoration Recovers Diversity}}.
+\newblock \emph{CoRR}, abs/2602.06665.
+
+\bibitem[{Zhang et~al.(2026{\natexlab{b}})Zhang, Yu, Chong, Sicilia, Tomz,
+  Manning, and Shi}]{zhang2026verbalized}
+Jiayi Zhang, Simon Yu, Derek Chong, Anthony Sicilia, Michael~R. Tomz,
+  Christopher~D. Manning, and Weiyan Shi. 2026{\natexlab{b}}.
+\newblock \href {https://proceedings.mlr.press/v306/zhang26hy.html}
+  {{Verbalized Sampling: How to Mitigate Mode Collapse and Unlock {LLM}
+  Diversity}}.
+\newblock In \emph{Proc. {ICML}'26}, volume 306 of \emph{Proceedings of Machine
+  Learning Research}, pages 160073--160152. {PMLR}.
+
+\bibitem[{Zhang et~al.(2024)Zhang, Schwarzschild, Carlini, Kolter, and
+  Ippolito}]{zhang2024forcing}
+Yiming Zhang, Avi Schwarzschild, Nicholas Carlini, Zico Kolter, and Daphne
+  Ippolito. 2024.
+\newblock \href {https://doi.org/10.48550/arXiv.2404.10859} {{Forcing Diffuse
+  Distributions out of Language Models}}.
+\newblock In \emph{Proc. {COLM}'24}. OpenReview.net.
+
+\bibitem[{Zhu et~al.(2026)Zhu, Khanh, Cheung, Yue, and Nguyen}]{zhu2026stars}
+Dongxuan Zhu, Ly~Tran~Ho Khanh, Andy~Yat{-}Ming Cheung, Man{-}Chung Yue, and
+  Viet~Anh Nguyen. 2026.
+\newblock \href
+  {https://proceedings.iclr.cc/paper\_files/paper/2026/hash/7bbb822b469288c05cf7a9c20d63ffd2-Abstract-Conference.html}
+  {{Exploring Diverse Generation Paths via Inference-time Stiefel Activation
+  Steering}}.
+\newblock In \emph{Proc. {ICLR}'26}. OpenReview.net.
+
+\end{thebibliography}

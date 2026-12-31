@@ -1,0 +1,653 @@
+{
+ "n_boot": 10000,
+ "families": {
+  "olmo2_7b": {
+   "n_prompts": 544,
+   "n_tasks": 28,
+   "steer_layer": 22,
+   "a4_layer": 28,
+   "steer": {
+    "recovery": {
+     "est": 0.5470339489002715,
+     "lo": 0.47069466848401414,
+     "hi": 0.6223476202286511
+    },
+    "dvm": -0.03338110397902817,
+    "controls": {
+     "steer_rand": {
+      "n_tasks": 28,
+      "t_task": 4.9504282338421735e-12,
+      "flip_task": 4.9999750001249995e-06,
+      "ci_task": {
+       "est": 0.43015847763363274,
+       "lo": 0.35522439808869877,
+       "hi": 0.5046035827174393
+      },
+      "control_recovery": -0.00201268670727709,
+      "n_tasks_positive": 28
+     }
+    },
+    "t_task": 4.9504282338421735e-12,
+    "flip_task": 4.9999750001249995e-06,
+    "per_task_recovery": {
+     "amino_acids": 0.3631324858730053,
+     "ancient_wonders": 0.40326575588342967,
+     "arabian_peninsula": 0.8263858010328498,
+     "asean_members": 0.6965168773982755,
+     "basic_tastes": 0.32371934768121385,
+     "beatles": 0.5919277593213601,
+     "brazilian_states": 0.7409528686221948,
+     "card_suits": 0.5611723670526868,
+     "central_american_countries": 0.7734967605223773,
+     "chess_pieces": 0.5457346321208647,
+     "dna_bases": 0.06459842515322141,
+     "dwarf_planets": 0.4898231179195371,
+     "galilean_moons": -0.17352778195721166,
+     "german_states": 0.6509206350809603,
+     "great_lakes": 0.5632981714523129,
+     "indian_states": 0.4847392405919286,
+     "italian_regions": 0.30645772983839725,
+     "ivy_league": 0.748500295569701,
+     "japanese_main_islands": 0.9575923672959836,
+     "mexican_states": 0.6153565270893828,
+     "nordic_countries": 0.9941298388474648,
+     "oceans": 0.7612676576818155,
+     "platonic_solids": 0.4811634148208715,
+     "quark_flavors": 0.6941538915239521,
+     "spanish_communities": 0.3964161459261977,
+     "taxonomic_ranks": 0.358299288228919,
+     "uk_countries": 0.36264225123879396,
+     "un_security_council": 0.5741629868803335
+    },
+    "p_holm": 1.485128470152652e-11,
+    "a7": false,
+    "primary": true
+   },
+   "a4": {
+    "recovery": {
+     "est": 0.7769460315642222,
+     "lo": 0.7206127492478112,
+     "hi": 0.8327196834837605
+    },
+    "dvm": -0.03943060847701846,
+    "controls": {
+     "a4_rand": {
+      "n_tasks": 28,
+      "t_task": 2.4137580975711964e-11,
+      "flip_task": 4.9999750001249995e-06,
+      "ci_task": {
+       "est": 0.5575407857572324,
+       "lo": 0.45778549428636023,
+       "hi": 0.6620610684888054
+      },
+      "control_recovery": 0.06651129524163231,
+      "n_tasks_positive": 28
+     },
+     "a4_cross": {
+      "n_tasks": 28,
+      "t_task": 0.0008911186981785592,
+      "flip_task": 0.0008449957750211249,
+      "ci_task": {
+       "est": 0.5202834497311457,
+       "lo": 0.23853277491389596,
+       "hi": 0.8163629876874401
+      },
+      "control_recovery": 0.12139525478755428,
+      "n_tasks_positive": 19
+     }
+    },
+    "t_task": 0.0008911186981785592,
+    "flip_task": 0.0008449957750211249,
+    "per_task_recovery": {
+     "amino_acids": 0.872299742865914,
+     "ancient_wonders": 0.5876428363389113,
+     "arabian_peninsula": 1.086902480081381,
+     "asean_members": 0.807918765580019,
+     "basic_tastes": 0.6471607066967012,
+     "beatles": 0.8347702987404728,
+     "brazilian_states": 0.776570367126128,
+     "card_suits": 0.710274954490147,
+     "central_american_countries": 0.9406778457580182,
+     "chess_pieces": 0.6600515968161104,
+     "dna_bases": 0.7109329382517398,
+     "dwarf_planets": 0.9847468898906331,
+     "galilean_moons": 0.2525412402567903,
+     "german_states": 0.7009613142334833,
+     "great_lakes": 0.45204878591124775,
+     "indian_states": 0.6932851427183783,
+     "italian_regions": 0.5963808820091907,
+     "ivy_league": 0.9196937292136332,
+     "japanese_main_islands": 0.7671130521133533,
+     "mexican_states": 0.934720310745889,
+     "nordic_countries": 1.1062982928851008,
+     "oceans": 0.9527797664208264,
+     "platonic_solids": 0.5204971543078507,
+     "quark_flavors": 0.800553644449571,
+     "spanish_communities": 0.6717942632292232,
+     "taxonomic_ranks": 0.7881692180551142,
+     "uk_countries": 0.736229892939705,
+     "un_security_council": 0.6118283780787198
+    },
+    "p_holm": 0.0017822373963571185,
+    "a7": false,
+    "primary": true
+   }
+  },
+  "tulu3_8b": {
+   "n_prompts": 494,
+   "n_tasks": 28,
+   "steer_layer": 17,
+   "a4_layer": 16,
+   "steer": {
+    "recovery": {
+     "est": 0.4586835284085035,
+     "lo": 0.3962000956108365,
+     "hi": 0.5243635247940314
+    },
+    "dvm": -0.02376754856046274,
+    "controls": {
+     "steer_rand": {
+      "n_tasks": 28,
+      "t_task": 3.654825274705649e-08,
+      "flip_task": 4.9999750001249995e-06,
+      "ci_task": {
+       "est": 0.30028841322889605,
+       "lo": 0.22821580615901638,
+       "hi": 0.38465802802277155
+      },
+      "control_recovery": -0.002658603975876074,
+      "n_tasks_positive": 28
+     }
+    },
+    "t_task": 3.654825274705649e-08,
+    "flip_task": 4.9999750001249995e-06,
+    "per_task_recovery": {
+     "amino_acids": 0.32548550052979935,
+     "ancient_wonders": 0.17401484123530198,
+     "arabian_peninsula": 0.5971286963894831,
+     "asean_members": 0.6217450922246076,
+     "basic_tastes": 0.40038787712739426,
+     "beatles": 0.360221494062569,
+     "brazilian_states": 0.5885501131157623,
+     "card_suits": 0.23668255470140934,
+     "central_american_countries": 0.6447076727005283,
+     "chess_pieces": 0.18774605927735374,
+     "dna_bases": 0.32437738739534056,
+     "dwarf_planets": 0.4444349000684168,
+     "galilean_moons": 0.8290241313169554,
+     "german_states": 0.6082583567032939,
+     "great_lakes": -0.1280567906531147,
+     "indian_states": 0.4097232185857989,
+     "italian_regions": 0.4782412547224789,
+     "ivy_league": 0.6864348962349516,
+     "japanese_main_islands": 0.2888017421310422,
+     "mexican_states": 0.7755615142015244,
+     "nordic_countries": 0.7680712008237924,
+     "oceans": 0.4890182963270064,
+     "platonic_solids": 0.5218255988571482,
+     "quark_flavors": 0.31520657802984525,
+     "spanish_communities": 0.33923672249554154,
+     "taxonomic_ranks": 0.48663605275611016,
+     "uk_countries": 0.5116853469366481,
+     "un_security_council": 0.469253870003554
+    },
+    "p_holm": 7.309650549411298e-08,
+    "a7": false,
+    "primary": true
+   },
+   "a4": {
+    "recovery": {
+     "est": 0.4854216000888263,
+     "lo": 0.39998096869902955,
+     "hi": 0.5512688117811926
+    },
+    "dvm": -0.009325202143475835,
+    "controls": {
+     "a4_rand": {
+      "n_tasks": 28,
+      "t_task": 1.7224867735254895e-06,
+      "flip_task": 4.9999750001249995e-06,
+      "ci_task": {
+       "est": 0.30352515379544404,
+       "lo": 0.20814254941935853,
+       "hi": 0.40834272609635347
+      },
+      "control_recovery": 0.030055634424326776,
+      "n_tasks_positive": 27
+     },
+     "a4_cross": {
+      "n_tasks": 28,
+      "t_task": 0.004482918848946795,
+      "flip_task": 0.0040449797751011245,
+      "ci_task": {
+       "est": 0.43954777257090777,
+       "lo": 0.14413926216425377,
+       "hi": 0.7473627193648366
+      },
+      "control_recovery": -0.11532934154377301,
+      "n_tasks_positive": 19
+     }
+    },
+    "t_task": 0.004482918848946795,
+    "flip_task": 0.0040449797751011245,
+    "per_task_recovery": {
+     "amino_acids": 0.3489996118368886,
+     "ancient_wonders": 0.5702150403171234,
+     "arabian_peninsula": 0.49705298405732135,
+     "asean_members": 0.6729345103938579,
+     "basic_tastes": 0.23754667471900434,
+     "beatles": 0.6110529970005159,
+     "brazilian_states": 0.5874185224751208,
+     "card_suits": -0.2418564907608434,
+     "central_american_countries": 0.6185598749812408,
+     "chess_pieces": 0.16959722439423913,
+     "dna_bases": 0.1852457158565213,
+     "dwarf_planets": 0.35468589546594476,
+     "galilean_moons": 0.28615038741048715,
+     "german_states": 0.5792398303533973,
+     "great_lakes": 0.7243402175120274,
+     "indian_states": 0.5963505419364243,
+     "italian_regions": 0.616236436637927,
+     "ivy_league": 0.29220167343546855,
+     "japanese_main_islands": 0.40045417865792754,
+     "mexican_states": 0.6790493497288562,
+     "nordic_countries": 0.667879229043195,
+     "oceans": 0.6315745915385083,
+     "platonic_solids": 0.23994874303808117,
+     "quark_flavors": 0.39709656466944215,
+     "spanish_communities": 0.6761062249401758,
+     "taxonomic_ranks": 0.6259617422226954,
+     "uk_countries": 0.17093482969902518,
+     "un_security_council": 0.5862028686798747
+    },
+    "primary": false
+   }
+  },
+  "qwen25_7b": {
+   "n_prompts": 533,
+   "n_tasks": 28,
+   "steer_layer": 22,
+   "a4_layer": 24,
+   "steer": {
+    "recovery": {
+     "est": 0.43648040992834714,
+     "lo": 0.34687251457353896,
+     "hi": 0.5252616663684243
+    },
+    "dvm": -0.01972027063157485,
+    "controls": {
+     "steer_rand": {
+      "n_tasks": 28,
+      "t_task": 3.098189822493772e-07,
+      "flip_task": 4.9999750001249995e-06,
+      "ci_task": {
+       "est": 0.27759366000368135,
+       "lo": 0.19672227827459307,
+       "hi": 0.3618344868881781
+      },
+      "control_recovery": 0.0002588642549309599,
+      "n_tasks_positive": 27
+     }
+    },
+    "t_task": 3.098189822493772e-07,
+    "flip_task": 4.9999750001249995e-06,
+    "per_task_recovery": {
+     "amino_acids": 0.7671477671677088,
+     "ancient_wonders": 0.16535038742537414,
+     "arabian_peninsula": 0.06578798542859181,
+     "asean_members": 0.5896467021834114,
+     "basic_tastes": 0.29446588800117546,
+     "beatles": 0.4373695772254238,
+     "brazilian_states": 0.02429454748130696,
+     "card_suits": 0.6789613356525473,
+     "central_american_countries": 0.5643064669906548,
+     "chess_pieces": 0.08914496864245595,
+     "dna_bases": 0.358883843091542,
+     "dwarf_planets": 0.48330194985893027,
+     "galilean_moons": 0.4528265200353263,
+     "german_states": 0.2692696014682524,
+     "great_lakes": -0.7634024639611711,
+     "indian_states": 0.24625622781037024,
+     "italian_regions": 0.4880400705512705,
+     "ivy_league": 0.37185476186800526,
+     "japanese_main_islands": 0.7543198776973253,
+     "mexican_states": 0.4907312259610214,
+     "nordic_countries": 0.40421392175043813,
+     "oceans": 0.9403902636416568,
+     "platonic_solids": 0.23884511729811164,
+     "quark_flavors": 0.9674963736073793,
+     "spanish_communities": 0.5178610381524844,
+     "taxonomic_ranks": 0.13269975561702188,
+     "uk_countries": 0.29914246113717746,
+     "un_security_council": 0.8342214609749469
+    },
+    "p_holm": 3.098189822493772e-07,
+    "a7": false,
+    "primary": true
+   },
+   "a4": {
+    "recovery": {
+     "est": 0.674570585928022,
+     "lo": 0.6185530874234327,
+     "hi": 0.7225745980323718
+    },
+    "dvm": -0.01543612359950823,
+    "controls": {
+     "a4_rand": {
+      "n_tasks": 28,
+      "t_task": 1.7740415160680538e-09,
+      "flip_task": 4.9999750001249995e-06,
+      "ci_task": {
+       "est": 0.44014371841496974,
+       "lo": 0.34723829109787685,
+       "hi": 0.5420946107198499
+      },
+      "control_recovery": -0.010966387758696999,
+      "n_tasks_positive": 28
+     },
+     "a4_cross": {
+      "n_tasks": 28,
+      "t_task": 0.0016512197020476214,
+      "flip_task": 0.0019349903250483749,
+      "ci_task": {
+       "est": 0.44899787212523784,
+       "lo": 0.1857887489820431,
+       "hi": 0.7183021614724855
+      },
+      "control_recovery": -0.017553485360886415,
+      "n_tasks_positive": 19
+     }
+    },
+    "t_task": 0.0016512197020476214,
+    "flip_task": 0.0019349903250483749,
+    "per_task_recovery": {
+     "amino_acids": 0.7873470851739428,
+     "ancient_wonders": 0.46747009718377125,
+     "arabian_peninsula": 0.3671307670959534,
+     "asean_members": 0.715626616537205,
+     "basic_tastes": 0.672330437819848,
+     "beatles": 0.9347453748255132,
+     "brazilian_states": 0.5852678659871233,
+     "card_suits": 0.6818385811468377,
+     "central_american_countries": 0.6522982089166924,
+     "chess_pieces": 0.571371291926236,
+     "dna_bases": 0.716243658989612,
+     "dwarf_planets": 0.46945489690078274,
+     "galilean_moons": 0.5880356500229029,
+     "german_states": 0.775885300569373,
+     "great_lakes": 0.3905822961276449,
+     "indian_states": 0.3819662455288563,
+     "italian_regions": 0.6308370779185527,
+     "ivy_league": 0.5925735482792105,
+     "japanese_main_islands": 0.5290960727592775,
+     "mexican_states": 0.7356994310520721,
+     "nordic_countries": 0.6347689908680192,
+     "oceans": 0.6134792895840951,
+     "platonic_solids": 0.7789516262445142,
+     "quark_flavors": 0.5729371179637563,
+     "spanish_communities": 0.8161061840388226,
+     "taxonomic_ranks": 0.8503244103757969,
+     "uk_countries": 0.6558366320431178,
+     "un_security_council": 0.6821641067235921
+    },
+    "p_holm": 0.0017822373963571185,
+    "a7": true,
+    "primary": true
+   }
+  },
+  "olmo3_7b": {
+   "n_prompts": 500,
+   "n_tasks": 28,
+   "steer_layer": 19,
+   "a4_layer": 26,
+   "steer": {
+    "recovery": {
+     "est": 0.07932295073337782,
+     "lo": -0.017479278435056835,
+     "hi": 0.16861795340186803
+    },
+    "dvm": -0.013745204961946,
+    "controls": {
+     "steer_rand": {
+      "n_tasks": 28,
+      "t_task": 0.09823142522340485,
+      "flip_task": 0.09790951045244774,
+      "ci_task": {
+       "est": 0.04794536157191376,
+       "lo": -0.02307634279992336,
+       "hi": 0.11604408368878112
+      },
+      "control_recovery": 0.021609982844068513,
+      "n_tasks_positive": 17
+     }
+    },
+    "t_task": 0.09823142522340485,
+    "flip_task": 0.09790951045244774,
+    "per_task_recovery": {
+     "amino_acids": -0.21971867916387483,
+     "ancient_wonders": 0.806086424625793,
+     "arabian_peninsula": 0.11857162174289898,
+     "asean_members": 0.0110094625871955,
+     "basic_tastes": -0.013379770568858891,
+     "beatles": 0.30610112529330796,
+     "brazilian_states": 0.39302847708560174,
+     "card_suits": -0.09971962041119581,
+     "central_american_countries": -0.23286223295573324,
+     "chess_pieces": -0.8824496624384695,
+     "dna_bases": -0.28046839419103115,
+     "dwarf_planets": 0.031796455956845895,
+     "galilean_moons": 0.41878449401676393,
+     "german_states": 0.20829404192774476,
+     "great_lakes": -0.13283878490777715,
+     "indian_states": 0.21364470788650972,
+     "italian_regions": -0.1207993337226851,
+     "ivy_league": -0.2991475617248638,
+     "japanese_main_islands": 0.07323706615986954,
+     "mexican_states": 0.3012341157680381,
+     "nordic_countries": 0.14847314402966305,
+     "oceans": 0.6065413943961488,
+     "platonic_solids": 0.14736807758442033,
+     "quark_flavors": 0.18737673135466393,
+     "spanish_communities": -0.1158155131926715,
+     "taxonomic_ranks": 0.005407408534443192,
+     "uk_countries": 0.11873663225402108,
+     "un_security_council": 0.26226483792346095
+    },
+    "primary": false
+   },
+   "a4": {
+    "recovery": {
+     "est": 0.6395890008606291,
+     "lo": 0.4748999294222673,
+     "hi": 0.794069685696228
+    },
+    "dvm": -0.02938159078618628,
+    "controls": {
+     "a4_rand": {
+      "n_tasks": 28,
+      "t_task": 9.468997068602708e-06,
+      "flip_task": 1.4999925000374999e-05,
+      "ci_task": {
+       "est": 0.38287881460036843,
+       "lo": 0.23954125749821156,
+       "hi": 0.5253438722000803
+      },
+      "control_recovery": 0.12037143608953284,
+      "n_tasks_positive": 25
+     },
+     "a4_cross": {
+      "n_tasks": 28,
+      "t_task": 0.12926362698952668,
+      "flip_task": 0.12904435477822612,
+      "ci_task": {
+       "est": 0.1793647093164599,
+       "lo": -0.1262753145991031,
+       "hi": 0.4701746552887481
+      },
+      "control_recovery": 0.42824527345132624,
+      "n_tasks_positive": 17
+     }
+    },
+    "t_task": 0.12926362698952668,
+    "flip_task": 0.12904435477822612,
+    "per_task_recovery": {
+     "amino_acids": 1.9447894864498168,
+     "ancient_wonders": 0.7725542748155878,
+     "arabian_peninsula": 0.5189190490786502,
+     "asean_members": 0.7981140048054316,
+     "basic_tastes": 0.329060254248659,
+     "beatles": 1.0847658061489358,
+     "brazilian_states": 0.7540537278652286,
+     "card_suits": 0.014988370711248368,
+     "central_american_countries": 0.31491801660130164,
+     "chess_pieces": 0.7803817865140458,
+     "dna_bases": 0.642143524700426,
+     "dwarf_planets": 2.530693655377539,
+     "galilean_moons": 1.1214567461205012,
+     "german_states": 0.9342031114324484,
+     "great_lakes": 0.6782789082728459,
+     "indian_states": 0.22562698750662677,
+     "italian_regions": -0.39851772790316703,
+     "ivy_league": -0.2785364386759688,
+     "japanese_main_islands": 0.3069931149821174,
+     "mexican_states": 0.8337525415705246,
+     "nordic_countries": 0.5008306516598927,
+     "oceans": 0.34040749482893395,
+     "platonic_solids": 0.6417941813610143,
+     "quark_flavors": 1.3634778587156826,
+     "spanish_communities": 0.5013450204440686,
+     "taxonomic_ranks": 0.9584810662395611,
+     "uk_countries": 0.426338550839524,
+     "un_security_council": 0.6845698965188787
+    },
+    "primary": false
+   }
+  },
+  "olmo2_1b": {
+   "n_prompts": 382,
+   "n_tasks": 27,
+   "steer_layer": 7,
+   "a4_layer": 10,
+   "steer": {
+    "recovery": {
+     "est": 0.012128051406786747,
+     "lo": -0.04252948913978938,
+     "hi": 0.07014173746636797
+    },
+    "dvm": -0.007057480504045088,
+    "controls": {
+     "steer_rand": {
+      "n_tasks": 27,
+      "t_task": 0.8806926469684002,
+      "flip_task": 0.879720601396993,
+      "ci_task": {
+       "est": -0.01809261259971999,
+       "lo": -0.047285515939306154,
+       "hi": 0.009475190554111024
+      },
+      "control_recovery": 0.02851314848183909,
+      "n_tasks_positive": 12
+     }
+    },
+    "t_task": 0.8806926469684002,
+    "flip_task": 0.879720601396993,
+    "per_task_recovery": {
+     "amino_acids": 0.10115107665023192,
+     "ancient_wonders": 0.028317136378156353,
+     "arabian_peninsula": -0.5215866096078028,
+     "asean_members": 0.20408498975711464,
+     "basic_tastes": -0.6077696593255509,
+     "brazilian_states": -0.1290497372026949,
+     "card_suits": -0.11080902145140338,
+     "central_american_countries": 0.04338738894338903,
+     "chess_pieces": 0.5934386582177669,
+     "dna_bases": -0.00024590955599639546,
+     "dwarf_planets": 0.019566664647022138,
+     "galilean_moons": -0.3938656226657219,
+     "german_states": -0.17288789849651923,
+     "great_lakes": 0.010176126648051531,
+     "indian_states": 0.19978418099215334,
+     "italian_regions": 0.010320958003755501,
+     "ivy_league": 0.15529451712260028,
+     "japanese_main_islands": 0.2317669008014775,
+     "mexican_states": -0.37859280722183075,
+     "nordic_countries": 0.19225167279964098,
+     "oceans": 0.14669567524953203,
+     "platonic_solids": 0.06985464383677209,
+     "quark_flavors": 0.060791568789329085,
+     "spanish_communities": -0.4831423420161557,
+     "taxonomic_ranks": -0.04093722383397923,
+     "uk_countries": 0.0030381338829772583,
+     "un_security_council": -0.17896142987342478
+    },
+    "primary": false
+   },
+   "a4": {
+    "recovery": {
+     "est": 0.10555763284131857,
+     "lo": 0.022512687990063604,
+     "hi": 0.2042257843798701
+    },
+    "dvm": 0.0036303613673778572,
+    "controls": {
+     "a4_rand": {
+      "n_tasks": 27,
+      "t_task": 0.16085834775406416,
+      "flip_task": 0.16503417482912586,
+      "ci_task": {
+       "est": 0.022205238518982505,
+       "lo": -0.019162146813084886,
+       "hi": 0.06669890980058382
+      },
+      "control_recovery": 0.04756032072671045,
+      "n_tasks_positive": 16
+     },
+     "a4_cross": {
+      "n_tasks": 27,
+      "t_task": 0.47424004794598484,
+      "flip_task": 0.47760261198694004,
+      "ci_task": {
+       "est": 0.004759468067488943,
+       "lo": -0.12404456865272642,
+       "hi": 0.15234475707097495
+      },
+      "control_recovery": 0.16367099762245493,
+      "n_tasks_positive": 11
+     }
+    },
+    "t_task": 0.47424004794598484,
+    "flip_task": 0.47760261198694004,
+    "per_task_recovery": {
+     "amino_acids": 0.07622201133418238,
+     "ancient_wonders": 0.41378369936021797,
+     "arabian_peninsula": -0.4405705858521694,
+     "asean_members": 0.208089712180648,
+     "basic_tastes": -0.5179387742260689,
+     "brazilian_states": 1.5699383366802515,
+     "card_suits": -0.4702769608301003,
+     "central_american_countries": 0.08493810162793494,
+     "chess_pieces": -0.10149011815277716,
+     "dna_bases": -0.11598388432843719,
+     "dwarf_planets": -0.33736342372375844,
+     "galilean_moons": 0.49833059637366295,
+     "german_states": -0.042894442692558245,
+     "great_lakes": -0.3738097866820975,
+     "indian_states": 0.10087120046446285,
+     "italian_regions": -0.03150372069157374,
+     "ivy_league": -0.16078862312145936,
+     "japanese_main_islands": 0.24110182003981,
+     "mexican_states": -0.34421527665075863,
+     "nordic_countries": 0.4146864301805976,
+     "oceans": 0.41588125336613524,
+     "platonic_solids": 0.16648014463656913,
+     "quark_flavors": 0.2762391446655235,
+     "spanish_communities": 0.39509588221279907,
+     "taxonomic_ranks": 0.023142828724053436,
+     "uk_countries": 0.39150862965314026,
+     "un_security_council": 0.2823693721135985
+    },
+    "primary": false
+   }
+  }
+ }
+}

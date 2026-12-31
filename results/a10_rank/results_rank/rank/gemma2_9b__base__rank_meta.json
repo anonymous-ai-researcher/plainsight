@@ -1,0 +1,10 @@
+{
+ "family": "gemma2_9b",
+ "checkpoint": "base",
+ "devices": [
+  "cuda:0",
+  "cuda:1"
+ ],
+ "n_rows": 1862,
+ "seconds": 172.89861178398132
+}

@@ -5,9 +5,9 @@ __pycache__/
 .venv/
 
 # fresh runs write here (the archived results in results/ are never modified)
-results_*/
-logs/
-logs_*/
+/results_*/
+/logs/
+/logs_*/
 
 # LaTeX build files
 paper/*.aux

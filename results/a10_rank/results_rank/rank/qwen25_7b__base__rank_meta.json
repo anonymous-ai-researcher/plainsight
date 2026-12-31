@@ -1,0 +1,7 @@
+{
+ "family": "qwen25_7b",
+ "checkpoint": "base",
+ "devices": "cuda:0",
+ "n_rows": 1862,
+ "seconds": 35.96948266029358
+}

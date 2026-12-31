@@ -1,0 +1,11 @@
+{
+ "family": "olmo3_7b",
+ "post": "instruct_final",
+ "steer_layer": 19,
+ "a4_layer": 26,
+ "steer_norm": 8.426254272460938,
+ "discovery_file": "results_phase1/budget/olmo3_7b__instruct_final__base__discovery.pt",
+ "n_prompts": 560,
+ "n_tasks": 28,
+ "seconds": 166.99272847175598
+}

@@ -307,7 +307,7 @@ names are the three machines (see below).
 `preregistration/` holds the registered documents of A6–A15 and H2, each with its date, design, test, criterion, and
 predictions; results were appended afterwards under a separate heading, leaving the registered text unchanged. Details
 that identify people or machines were removed for this release.
-`H2A_ZH_BACKTRANSLATION.md` was added after the H2a runs (it replaces a registered review that was not made). The pilot criteria (C1–C3) and every amendment (A1–A15,
+`H2A_ZH_BACKTRANSLATION.md` was added after the H2a runs. The pilot criteria (C1–C3) and every amendment (A1–A15,
 "cluster", A6.1, A8.1, A11.1, …) with its reason and status are in Appendix O of the paper, together with two ledger
 tables of all 41 registered predictions and their outcomes, computed by `scripts/make_ledger.py` from the same
 summaries as the tables.
